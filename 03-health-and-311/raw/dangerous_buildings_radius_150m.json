@@ -1,0 +1,13 @@
+{
+ "_meta": {
+  "dataset_id": "ax3m-jhxx",
+  "dataset_url": "https://data.kcmo.org/d/ax3m-jhxx",
+  "api_url": "https://data.kcmo.org/resource/ax3m-jhxx.json?%24limit=50000&%24where=within_circle%28case_location%2C39.1020%2C-94.58514%2C150%29",
+  "where": "within_circle(case_location,39.1020,-94.58514,150)",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:55.261244+00:00",
+  "row_count": 0,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": []
+}

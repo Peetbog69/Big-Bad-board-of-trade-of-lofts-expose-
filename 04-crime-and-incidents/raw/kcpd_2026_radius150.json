@@ -1,0 +1,4530 @@
+{
+ "_meta": {
+  "dataset_id": "f7wj-ckmw",
+  "dataset_url": "https://data.kcmo.org/d/f7wj-ckmw",
+  "api_url": "https://data.kcmo.org/resource/f7wj-ckmw.json?%24limit=50000&%24where=within_circle%28location%2C39.1020%2C-94.58514%2C150%29",
+  "where": "within_circle(location,39.1020,-94.58514,150)",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:47:23.471848+00:00",
+  "row_count": 152
+ },
+ "rows": [
+  {
+   "report": "KC26001726",
+   "report_date": "2026-01-09T11:15:07.000",
+   "reported_time": "11:15",
+   "from_date": "2026-01-09T11:15:00.000",
+   "from_time": "11:15",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90Z",
+   "description": "All Other Offenses",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26000748",
+   "report_date": "2026-01-05T07:22:47.000",
+   "reported_time": "07:22",
+   "from_date": "2026-01-04T22:00:00.000",
+   "from_time": "22:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 11TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64106",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "40",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58424,
+     39.10087
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26015432",
+   "report_date": "2026-03-17T12:22:04.000",
+   "reported_time": "12:22",
+   "from_date": "2026-03-17T16:25:00.000",
+   "from_time": "16:25",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26010178",
+   "report_date": "2026-02-19T19:51:17.000",
+   "reported_time": "19:51",
+   "from_date": "2026-02-19T23:17:00.000",
+   "from_time": "23:17",
+   "offense": "Domestic Violence Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": true,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "27",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26001726",
+   "report_date": "2026-01-09T11:15:07.000",
+   "reported_time": "11:15",
+   "from_date": "2026-01-09T11:15:00.000",
+   "from_time": "11:15",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26013091",
+   "report_date": "2026-03-06T02:54:34.000",
+   "reported_time": "02:54",
+   "from_date": "2026-03-06T02:54:00.000",
+   "from_time": "02:54",
+   "offense": "Felon/Prohibited Person in Possession of a Firearm/Ammunition/Body Armor",
+   "ibrs": "520",
+   "description": "Weapon Law Violations",
+   "beat": "112",
+   "address": "W 11TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64106",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "41",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58424,
+     39.10087
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26015432",
+   "report_date": "2026-03-17T12:22:04.000",
+   "reported_time": "12:22",
+   "from_date": "2026-03-17T16:25:00.000",
+   "from_time": "16:25",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26010178",
+   "report_date": "2026-02-19T19:51:17.000",
+   "reported_time": "19:51",
+   "from_date": "2026-02-19T23:17:00.000",
+   "from_time": "23:17",
+   "offense": "Domestic Violence Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": true,
+   "involvement": "ARR SUS CHA",
+   "race": "W",
+   "sex": "M",
+   "age": "37",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26000480",
+   "report_date": "2026-01-03T15:03:29.000",
+   "reported_time": "15:03",
+   "from_date": "2026-01-03T07:00:00.000",
+   "from_time": "07:00",
+   "to_date": "2026-01-03T11:30:00.000",
+   "to_time": "11:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "36",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26001726",
+   "report_date": "2026-01-09T11:15:07.000",
+   "reported_time": "11:15",
+   "from_date": "2026-01-09T11:15:00.000",
+   "from_time": "11:15",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26015432",
+   "report_date": "2026-03-17T12:22:04.000",
+   "reported_time": "12:22",
+   "from_date": "2026-03-17T16:25:00.000",
+   "from_time": "16:25",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26001726",
+   "report_date": "2026-01-09T11:15:07.000",
+   "reported_time": "11:15",
+   "from_date": "2026-01-09T11:15:00.000",
+   "from_time": "11:15",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90Z",
+   "description": "All Other Offenses",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26023412",
+   "report_date": "2026-04-22T05:32:46.000",
+   "reported_time": "05:32",
+   "from_date": "2026-04-21T18:30:00.000",
+   "from_time": "18:30",
+   "to_date": "2026-04-22T05:20:00.000",
+   "to_time": "05:20",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 11TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64106",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "28",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58424,
+     39.10087
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26028676",
+   "report_date": "2026-05-16T10:05:03.000",
+   "reported_time": "10:05",
+   "from_date": "2026-05-15T14:00:00.000",
+   "from_time": "14:00",
+   "to_date": "2026-05-16T09:40:00.000",
+   "to_time": "09:40",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "37",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26026650",
+   "report_date": "2026-05-06T23:17:14.000",
+   "reported_time": "23:17",
+   "from_date": "2026-05-06T20:07:00.000",
+   "from_time": "20:07",
+   "to_date": "2026-05-06T23:17:00.000",
+   "to_time": "23:17",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "F",
+   "age": "37",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26026650",
+   "report_date": "2026-05-06T23:17:14.000",
+   "reported_time": "23:17",
+   "from_date": "2026-05-06T20:07:00.000",
+   "from_time": "20:07",
+   "to_date": "2026-05-06T23:17:00.000",
+   "to_time": "23:17",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "U",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26044335",
+   "report_date": "2026-07-23T04:57:02.000",
+   "reported_time": "04:57",
+   "from_date": "2026-07-23T04:38:00.000",
+   "from_time": "04:38",
+   "to_date": "2026-07-23T04:43:00.000",
+   "to_time": "04:43",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "34",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26039201",
+   "report_date": "2026-07-01T09:46:22.000",
+   "reported_time": "09:46",
+   "from_date": "2026-06-27T00:01:00.000",
+   "from_time": "00:01",
+   "to_date": "2026-07-01T09:45:00.000",
+   "to_time": "09:45",
+   "offense": "Fraudulent Use of a Credit Device",
+   "ibrs": "26B",
+   "description": "Credit Card / Automatic Teller",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26044335",
+   "report_date": "2026-07-23T04:57:02.000",
+   "reported_time": "04:57",
+   "from_date": "2026-07-23T04:38:00.000",
+   "from_time": "04:38",
+   "to_date": "2026-07-23T04:43:00.000",
+   "to_time": "04:43",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26035425",
+   "report_date": "2026-06-15T00:11:48.000",
+   "reported_time": "00:11",
+   "from_date": "2026-06-15T00:11:00.000",
+   "from_time": "00:11",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": true,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "26",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26032103",
+   "report_date": "2026-05-31T14:37:25.000",
+   "reported_time": "14:37",
+   "from_date": "2026-05-30T19:30:00.000",
+   "from_time": "19:30",
+   "to_date": "2026-05-31T11:00:00.000",
+   "to_time": "11:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "32",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26035425",
+   "report_date": "2026-06-15T00:11:48.000",
+   "reported_time": "00:11",
+   "from_date": "2026-06-15T00:11:00.000",
+   "from_time": "00:11",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": true,
+   "involvement": "CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "39",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26047665",
+   "report_date": "2026-08-07T17:17:22.000",
+   "reported_time": "17:17",
+   "from_date": "2026-08-07T17:18:00.000",
+   "from_time": "17:18",
+   "offense": "Domestic Violence Robbery (Armed)",
+   "ibrs": "120",
+   "description": "Robbery",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": true,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "24",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26052693",
+   "report_date": "2026-08-30T15:54:17.000",
+   "reported_time": "15:54",
+   "from_date": "2026-08-30T15:00:00.000",
+   "from_time": "15:00",
+   "to_date": "2026-08-30T17:27:00.000",
+   "to_time": "17:27",
+   "offense": "Burglary (Non-Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "35",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26052693",
+   "report_date": "2026-08-30T15:54:17.000",
+   "reported_time": "15:54",
+   "from_date": "2026-08-30T15:00:00.000",
+   "from_time": "15:00",
+   "to_date": "2026-08-30T17:27:00.000",
+   "to_time": "17:27",
+   "offense": "Burglary (Non-Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "U",
+   "sex": "F",
+   "age": "26",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26050782",
+   "report_date": "2026-08-21T19:24:23.000",
+   "reported_time": "19:24",
+   "from_date": "2026-08-21T19:29:00.000",
+   "from_time": "19:29",
+   "to_date": "2026-08-21T21:30:00.000",
+   "to_time": "21:30",
+   "offense": "Alcohol Influence Report",
+   "ibrs": "90D",
+   "description": "Driving Under the Influence",
+   "beat": "112",
+   "address": "W 11TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64106",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "33",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58424,
+     39.10087
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26047665",
+   "report_date": "2026-08-07T17:17:22.000",
+   "reported_time": "17:17",
+   "from_date": "2026-08-07T17:18:00.000",
+   "from_time": "17:18",
+   "offense": "Domestic Violence Robbery (Armed)",
+   "ibrs": "120",
+   "description": "Robbery",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": true,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "22",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26606138",
+   "report_date": "2026-11-04T23:22:00.000",
+   "reported_time": "23:22",
+   "from_date": "2026-11-04T22:30:00.000",
+   "from_time": "22:30",
+   "to_date": "2026-11-04T22:30:00.000",
+   "to_time": "22:30",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "49",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26605779",
+   "report_date": "2026-10-20T09:16:00.000",
+   "reported_time": "09:16",
+   "from_date": "2026-10-19T18:00:00.000",
+   "from_time": "18:00",
+   "offense": "OCR - Vehicular Non-injury Hit and Run",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "U",
+   "sex": "M",
+   "age": "25",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26066877",
+   "report_date": "2026-11-03T04:34:21.000",
+   "reported_time": "04:34",
+   "from_date": "2026-11-01T17:40:00.000",
+   "from_time": "17:40",
+   "to_date": "2026-11-01T18:00:00.000",
+   "to_time": "18:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "F",
+   "age": "37",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26063603",
+   "report_date": "2026-10-19T01:51:51.000",
+   "reported_time": "01:51",
+   "from_date": "2026-10-19T01:49:00.000",
+   "from_time": "01:49",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "49",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26601276",
+   "report_date": "2026-02-24T06:56:00.000",
+   "reported_time": "06:56",
+   "from_date": "2026-02-24T05:32:00.000",
+   "from_time": "05:32",
+   "to_date": "2026-02-24T06:11:00.000",
+   "to_time": "06:11",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26066365",
+   "report_date": "2026-10-31T10:52:15.000",
+   "reported_time": "10:52",
+   "from_date": "2026-10-31T07:00:00.000",
+   "from_time": "07:00",
+   "to_date": "2026-10-31T10:50:00.000",
+   "to_time": "10:50",
+   "offense": "Rape",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "U",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26605547",
+   "report_date": "2026-10-08T09:45:00.000",
+   "reported_time": "09:45",
+   "from_date": "2026-10-07T23:00:00.000",
+   "from_time": "23:00",
+   "to_date": "2026-10-07T23:59:00.000",
+   "to_time": "23:59",
+   "offense": "Loss",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "24",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26066365",
+   "report_date": "2026-10-31T10:52:15.000",
+   "reported_time": "10:52",
+   "from_date": "2026-10-31T07:00:00.000",
+   "from_time": "07:00",
+   "to_date": "2026-10-31T10:50:00.000",
+   "to_time": "10:50",
+   "offense": "Rape",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "25",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26066365",
+   "report_date": "2026-10-31T10:52:15.000",
+   "reported_time": "10:52",
+   "from_date": "2026-10-31T07:00:00.000",
+   "from_time": "07:00",
+   "to_date": "2026-10-31T10:50:00.000",
+   "to_time": "10:50",
+   "offense": "Rape",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26063603",
+   "report_date": "2026-10-19T01:51:51.000",
+   "reported_time": "01:51",
+   "from_date": "2026-10-19T01:49:00.000",
+   "from_time": "01:49",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "51",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26601276",
+   "report_date": "2026-02-24T06:56:00.000",
+   "reported_time": "06:56",
+   "from_date": "2026-02-24T05:32:00.000",
+   "from_time": "05:32",
+   "to_date": "2026-02-24T06:11:00.000",
+   "to_time": "06:11",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26066365",
+   "report_date": "2026-10-31T10:52:15.000",
+   "reported_time": "10:52",
+   "from_date": "2026-10-31T07:00:00.000",
+   "from_time": "07:00",
+   "to_date": "2026-10-31T10:50:00.000",
+   "to_time": "10:50",
+   "offense": "Rape",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "U",
+   "sex": "U",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26066365",
+   "report_date": "2026-10-31T10:52:15.000",
+   "reported_time": "10:52",
+   "from_date": "2026-10-31T07:00:00.000",
+   "from_time": "07:00",
+   "to_date": "2026-10-31T10:50:00.000",
+   "to_time": "10:50",
+   "offense": "Rape",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58441,
+     39.10088
+    ]
+   }
+  },
+  {
+   "report": "KC26005257",
+   "report_date": "2026-01-27T21:49:00.000",
+   "reported_time": "21:49",
+   "from_date": "2026-01-27T21:30:00.000",
+   "from_time": "21:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "18",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26008223",
+   "report_date": "2026-02-10T22:23:56.000",
+   "reported_time": "22:23",
+   "from_date": "2026-02-10T22:15:00.000",
+   "from_time": "22:15",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 11TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "24",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58551,
+     39.10091
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26008915",
+   "report_date": "2026-02-13T17:42:16.000",
+   "reported_time": "17:42",
+   "from_date": "2026-02-13T17:42:00.000",
+   "from_time": "17:42",
+   "offense": "Disorderly Conduct",
+   "ibrs": "90C",
+   "description": "Disorderly Conduct",
+   "beat": "112",
+   "address": "W 11TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "34",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58551,
+     39.10091
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26008399",
+   "report_date": "2026-02-11T13:39:02.000",
+   "reported_time": "13:39",
+   "from_date": "2026-02-11T13:30:00.000",
+   "from_time": "13:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "39",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58548,
+     39.10202
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26008223",
+   "report_date": "2026-02-10T22:23:56.000",
+   "reported_time": "22:23",
+   "from_date": "2026-02-10T22:15:00.000",
+   "from_time": "22:15",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 11TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58551,
+     39.10091
+    ]
+   }
+  },
+  {
+   "report": "KC26045114",
+   "report_date": "2026-07-26T23:30:43.000",
+   "reported_time": "23:30",
+   "from_date": "2026-07-26T23:30:00.000",
+   "from_time": "23:30",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "200  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "45",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58564,
+     39.10229
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26035690",
+   "report_date": "2026-06-16T03:14:11.000",
+   "reported_time": "03:14",
+   "from_date": "2026-06-16T03:12:00.000",
+   "from_time": "03:12",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC OTH",
+   "race": "W",
+   "sex": "M",
+   "age": "48",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26035690",
+   "report_date": "2026-06-16T03:14:11.000",
+   "reported_time": "03:14",
+   "from_date": "2026-06-16T03:12:00.000",
+   "from_time": "03:12",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC OTH",
+   "race": "W",
+   "sex": "M",
+   "age": "50",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26040088",
+   "report_date": "2026-07-05T04:24:26.000",
+   "reported_time": "04:24",
+   "from_date": "2026-07-05T03:12:00.000",
+   "from_time": "03:12",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "W 11TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC A02",
+   "race": "B",
+   "sex": "F",
+   "age": "47",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58551,
+     39.10091
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26037198",
+   "report_date": "2026-06-22T12:05:02.000",
+   "reported_time": "12:05",
+   "from_date": "2026-06-20T15:16:00.000",
+   "from_time": "15:16",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   }
+  },
+  {
+   "report": "KC26036499",
+   "report_date": "2026-06-19T10:50:09.000",
+   "reported_time": "10:50",
+   "from_date": "2026-06-19T10:39:00.000",
+   "from_time": "10:39",
+   "offense": "Stealing - Other",
+   "ibrs": "23H",
+   "description": "All Other Larceny",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "61",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26048583",
+   "report_date": "2026-08-12T07:58:14.000",
+   "reported_time": "07:58",
+   "from_date": "2026-08-12T07:22:00.000",
+   "from_time": "07:22",
+   "to_date": "2026-08-12T07:57:00.000",
+   "to_time": "07:57",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   }
+  },
+  {
+   "report": "KC26055353",
+   "report_date": "2026-09-11T09:29:19.000",
+   "reported_time": "09:29",
+   "from_date": "2026-09-10T18:30:00.000",
+   "from_time": "18:30",
+   "to_date": "2026-09-11T09:15:00.000",
+   "to_time": "09:15",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "38",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58552,
+     39.10078
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26070864",
+   "report_date": "2026-11-21T17:27:35.000",
+   "reported_time": "17:27",
+   "from_date": "2026-11-21T17:00:00.000",
+   "from_time": "17:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 11TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "51",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58551,
+     39.10091
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26060903",
+   "report_date": "2026-10-06T08:51:02.000",
+   "reported_time": "08:51",
+   "from_date": "2026-10-05T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2026-10-06T04:30:00.000",
+   "to_time": "04:30",
+   "offense": "Miscellaneous Investigation",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   }
+  },
+  {
+   "report": "KC26066965",
+   "report_date": "2026-11-03T13:09:34.000",
+   "reported_time": "13:09",
+   "from_date": "2026-11-03T11:00:00.000",
+   "from_time": "11:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "89",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   },
+   "age_range": "75+"
+  },
+  {
+   "report": "KC26063230",
+   "report_date": "2026-10-16T23:51:49.000",
+   "reported_time": "23:51",
+   "from_date": "2026-10-16T23:51:00.000",
+   "from_time": "23:51",
+   "offense": "Miscellaneous Investigation",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   }
+  },
+  {
+   "report": "KC26066965",
+   "report_date": "2026-11-03T13:09:34.000",
+   "reported_time": "13:09",
+   "from_date": "2026-11-03T11:00:00.000",
+   "from_time": "11:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   }
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "20",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "21",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26009110",
+   "report_date": "2026-02-14T12:43:33.000",
+   "reported_time": "12:43",
+   "from_date": "2026-02-14T07:17:00.000",
+   "from_time": "07:17",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "36",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26004280",
+   "report_date": "2026-01-22T05:14:50.000",
+   "reported_time": "05:14",
+   "from_date": "2026-01-22T05:14:00.000",
+   "from_time": "05:14",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "52",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26011419",
+   "report_date": "2026-02-26T00:36:29.000",
+   "reported_time": "00:36",
+   "from_date": "2026-02-26T00:36:00.000",
+   "from_time": "00:36",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "55",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26001655",
+   "report_date": "2026-01-09T00:46:56.000",
+   "reported_time": "00:46",
+   "from_date": "2026-01-09T00:40:00.000",
+   "from_time": "00:40",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "30",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26009110",
+   "report_date": "2026-02-14T12:43:33.000",
+   "reported_time": "12:43",
+   "from_date": "2026-02-14T07:17:00.000",
+   "from_time": "07:17",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "25",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26011419",
+   "report_date": "2026-02-26T00:36:29.000",
+   "reported_time": "00:36",
+   "from_date": "2026-02-26T00:36:00.000",
+   "from_time": "00:36",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC OTH",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   }
+  },
+  {
+   "report": "KC26015550",
+   "report_date": "2026-03-18T05:54:20.000",
+   "reported_time": "05:54",
+   "from_date": "2026-03-18T08:00:00.000",
+   "from_time": "08:00",
+   "offense": "City/Municipal Warrant Arrest",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "34",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "59",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26006690",
+   "report_date": "2026-02-04T01:26:12.000",
+   "reported_time": "01:26",
+   "from_date": "2026-02-04T01:26:00.000",
+   "from_time": "01:26",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "38",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26004280",
+   "report_date": "2026-01-22T05:14:50.000",
+   "reported_time": "05:14",
+   "from_date": "2026-01-22T05:14:00.000",
+   "from_time": "05:14",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "21",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26008972",
+   "report_date": "2026-02-13T23:55:19.000",
+   "reported_time": "23:55",
+   "from_date": "2026-02-13T23:55:00.000",
+   "from_time": "23:55",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "200  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58564,
+     39.10229
+    ]
+   }
+  },
+  {
+   "report": "KC26010161",
+   "report_date": "2026-02-19T18:17:43.000",
+   "reported_time": "18:17",
+   "from_date": "2026-02-19T18:17:00.000",
+   "from_time": "18:17",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "F",
+   "age": "22",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26000401",
+   "report_date": "2026-01-03T00:25:24.000",
+   "reported_time": "00:25",
+   "from_date": "2026-01-03T00:25:00.000",
+   "from_time": "00:25",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "U",
+   "sex": "M",
+   "age": "30",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "38",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26006690",
+   "report_date": "2026-02-04T01:26:12.000",
+   "reported_time": "01:26",
+   "from_date": "2026-02-04T01:26:00.000",
+   "from_time": "01:26",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "55",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "59",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26010939",
+   "report_date": "2026-02-23T19:15:23.000",
+   "reported_time": "19:15",
+   "from_date": "2026-02-18T10:30:00.000",
+   "from_time": "10:30",
+   "to_date": "2026-02-23T12:30:00.000",
+   "to_time": "12:30",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "47",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26010852",
+   "report_date": "2026-02-23T12:43:55.000",
+   "reported_time": "12:43",
+   "from_date": "2026-02-02T10:00:00.000",
+   "from_time": "10:00",
+   "to_date": "2026-02-10T17:00:00.000",
+   "to_time": "17:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "24",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26008972",
+   "report_date": "2026-02-13T23:55:19.000",
+   "reported_time": "23:55",
+   "from_date": "2026-02-13T23:55:00.000",
+   "from_time": "23:55",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "200  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "18",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58564,
+     39.10229
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "21",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26009110",
+   "report_date": "2026-02-14T12:43:33.000",
+   "reported_time": "12:43",
+   "from_date": "2026-02-14T07:17:00.000",
+   "from_time": "07:17",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "21",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26010161",
+   "report_date": "2026-02-19T18:17:43.000",
+   "reported_time": "18:17",
+   "from_date": "2026-02-19T18:17:00.000",
+   "from_time": "18:17",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "25",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "20",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26005374",
+   "report_date": "2026-01-28T15:47:18.000",
+   "reported_time": "15:47",
+   "from_date": "2026-01-26T11:00:00.000",
+   "from_time": "11:00",
+   "to_date": "2026-01-28T15:30:00.000",
+   "to_time": "15:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "22",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26012397",
+   "report_date": "2026-03-02T20:02:58.000",
+   "reported_time": "20:02",
+   "from_date": "2026-03-02T20:03:00.000",
+   "from_time": "20:03",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26001655",
+   "report_date": "2026-01-09T00:46:56.000",
+   "reported_time": "00:46",
+   "from_date": "2026-01-09T00:40:00.000",
+   "from_time": "00:40",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC SUS",
+   "race": "B",
+   "sex": "F",
+   "age": "27",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26029985",
+   "report_date": "2026-05-21T22:12:19.000",
+   "reported_time": "22:12",
+   "from_date": "2026-05-21T22:10:00.000",
+   "from_time": "22:10",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26023350",
+   "report_date": "2026-04-21T18:41:58.000",
+   "reported_time": "18:41",
+   "from_date": "2026-04-18T18:30:00.000",
+   "from_time": "18:30",
+   "to_date": "2026-04-21T15:30:00.000",
+   "to_time": "15:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26029985",
+   "report_date": "2026-05-21T22:12:19.000",
+   "reported_time": "22:12",
+   "from_date": "2026-05-21T22:10:00.000",
+   "from_time": "22:10",
+   "offense": "Property Damage",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "39",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26028674",
+   "report_date": "2026-05-16T09:00:12.000",
+   "reported_time": "09:00",
+   "from_date": "2026-05-15T23:00:00.000",
+   "from_time": "23:00",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "40",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26023844",
+   "report_date": "2026-04-24T07:38:31.000",
+   "reported_time": "07:38",
+   "from_date": "2026-04-24T07:38:00.000",
+   "from_time": "07:38",
+   "offense": "Robbery (Strong Armed Street)",
+   "ibrs": "120",
+   "description": "Robbery",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "50",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26019849",
+   "report_date": "2026-04-06T12:34:29.000",
+   "reported_time": "12:34",
+   "from_date": "2026-04-06T11:50:00.000",
+   "from_time": "11:50",
+   "offense": "Rape",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   }
+  },
+  {
+   "report": "KC26028628",
+   "report_date": "2026-05-16T01:25:55.000",
+   "reported_time": "01:25",
+   "from_date": "2026-05-16T01:25:00.000",
+   "from_time": "01:25",
+   "offense": "Vehicular - Injury",
+   "ibrs": "90D",
+   "description": "Driving Under the Influence",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS VDR",
+   "race": "B",
+   "sex": "F",
+   "age": "42",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26028674",
+   "report_date": "2026-05-16T09:00:12.000",
+   "reported_time": "09:00",
+   "from_date": "2026-05-15T23:00:00.000",
+   "from_time": "23:00",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "F",
+   "age": "28",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26027291",
+   "report_date": "2026-05-09T22:42:31.000",
+   "reported_time": "22:42",
+   "from_date": "2026-05-09T22:42:00.000",
+   "from_time": "22:42",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "51",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26019849",
+   "report_date": "2026-04-06T12:34:29.000",
+   "reported_time": "12:34",
+   "from_date": "2026-04-06T11:50:00.000",
+   "from_time": "11:50",
+   "offense": "Rape",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "49",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26029985",
+   "report_date": "2026-05-21T22:12:19.000",
+   "reported_time": "22:12",
+   "from_date": "2026-05-21T22:10:00.000",
+   "from_time": "22:10",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "39",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26029985",
+   "report_date": "2026-05-21T22:12:19.000",
+   "reported_time": "22:12",
+   "from_date": "2026-05-21T22:10:00.000",
+   "from_time": "22:10",
+   "offense": "Property Damage",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26036552",
+   "report_date": "2026-06-19T15:47:06.000",
+   "reported_time": "15:47",
+   "from_date": "2026-06-19T15:47:00.000",
+   "from_time": "15:47",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "F",
+   "age": "23",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26033294",
+   "report_date": "2026-06-05T13:55:33.000",
+   "reported_time": "13:55",
+   "from_date": "2026-06-05T02:45:00.000",
+   "from_time": "02:45",
+   "offense": "Stealing - Pickpocket",
+   "ibrs": "23A",
+   "description": "Pocket-Picking",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   }
+  },
+  {
+   "report": "KC26032292",
+   "report_date": "2026-06-01T11:26:05.000",
+   "reported_time": "11:26",
+   "from_date": "2026-05-29T18:00:00.000",
+   "from_time": "18:00",
+   "to_date": "2026-06-01T08:00:00.000",
+   "to_time": "08:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "56",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26033294",
+   "report_date": "2026-06-05T13:55:33.000",
+   "reported_time": "13:55",
+   "from_date": "2026-06-05T02:45:00.000",
+   "from_time": "02:45",
+   "offense": "Stealing - Pickpocket",
+   "ibrs": "23A",
+   "description": "Pocket-Picking",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "27",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26032857",
+   "report_date": "2026-06-03T18:10:42.000",
+   "reported_time": "18:10",
+   "from_date": "2026-05-31T12:00:00.000",
+   "from_time": "12:00",
+   "to_date": "2026-06-03T17:45:00.000",
+   "to_time": "17:45",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "28",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26043986",
+   "report_date": "2026-07-21T16:43:43.000",
+   "reported_time": "16:43",
+   "from_date": "2025-08-01T09:00:00.000",
+   "from_time": "09:00",
+   "to_date": "2026-07-21T16:43:00.000",
+   "to_time": "16:43",
+   "offense": "Identity Theft",
+   "ibrs": "26F",
+   "description": "Identity Theft",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "56",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26034352",
+   "report_date": "2026-06-10T05:03:02.000",
+   "reported_time": "05:03",
+   "from_date": "2026-06-10T05:01:00.000",
+   "from_time": "05:01",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26036552",
+   "report_date": "2026-06-19T15:47:06.000",
+   "reported_time": "15:47",
+   "from_date": "2026-06-19T15:47:00.000",
+   "from_time": "15:47",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "25",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26034352",
+   "report_date": "2026-06-10T05:03:02.000",
+   "reported_time": "05:03",
+   "from_date": "2026-06-10T05:01:00.000",
+   "from_time": "05:01",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "39",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26045114",
+   "report_date": "2026-07-26T23:30:43.000",
+   "reported_time": "23:30",
+   "from_date": "2026-07-26T23:30:00.000",
+   "from_time": "23:30",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "200  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR SUS CNS",
+   "race": "W",
+   "sex": "M",
+   "age": "56",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58564,
+     39.10229
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26056365",
+   "report_date": "2026-09-15T22:21:08.000",
+   "reported_time": "22:21",
+   "from_date": "2026-09-15T22:21:00.000",
+   "from_time": "22:21",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "53",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26058479",
+   "report_date": "2026-09-24T14:08:44.000",
+   "reported_time": "14:08",
+   "from_date": "2026-09-24T14:08:00.000",
+   "from_time": "14:08",
+   "offense": "Harassment / Intimidation - Domestic Violence",
+   "ibrs": "13C",
+   "description": "Intimidation",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "50",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26058318",
+   "report_date": "2026-09-23T22:25:17.000",
+   "reported_time": "22:25",
+   "from_date": "2026-09-23T10:00:00.000",
+   "from_time": "10:00",
+   "to_date": "2026-09-24T10:00:00.000",
+   "to_time": "10:00",
+   "offense": "Miscellaneous Investigation",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "42",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26048583",
+   "report_date": "2026-08-12T07:58:14.000",
+   "reported_time": "07:58",
+   "from_date": "2026-08-12T07:22:00.000",
+   "from_time": "07:22",
+   "to_date": "2026-08-12T07:57:00.000",
+   "to_time": "07:57",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "71",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "65-74"
+  },
+  {
+   "report": "KC26058382",
+   "report_date": "2026-09-24T14:48:58.000",
+   "reported_time": "14:48",
+   "from_date": "2026-09-24T14:40:00.000",
+   "from_time": "14:40",
+   "offense": "City Weapons Offense",
+   "ibrs": "520",
+   "description": "Weapon Law Violations",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC WIT",
+   "race": "B",
+   "sex": "M",
+   "age": "61",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26049769",
+   "report_date": "2026-08-17T12:37:41.000",
+   "reported_time": "12:37",
+   "from_date": "2026-08-17T12:46:00.000",
+   "from_time": "12:46",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "34",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26048583",
+   "report_date": "2026-08-12T07:58:14.000",
+   "reported_time": "07:58",
+   "from_date": "2026-08-12T07:22:00.000",
+   "from_time": "07:22",
+   "to_date": "2026-08-12T07:57:00.000",
+   "to_time": "07:57",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "27",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26058318",
+   "report_date": "2026-09-23T22:25:17.000",
+   "reported_time": "22:25",
+   "from_date": "2026-09-23T10:00:00.000",
+   "from_time": "10:00",
+   "to_date": "2026-09-24T10:00:00.000",
+   "to_time": "10:00",
+   "offense": "Miscellaneous Investigation",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "50",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26058479",
+   "report_date": "2026-09-24T14:08:44.000",
+   "reported_time": "14:08",
+   "from_date": "2026-09-24T14:08:00.000",
+   "from_time": "14:08",
+   "offense": "Harassment / Intimidation - Domestic Violence",
+   "ibrs": "13C",
+   "description": "Intimidation",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "38",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26060711",
+   "report_date": "2026-10-05T14:20:38.000",
+   "reported_time": "14:20",
+   "from_date": "2026-10-05T13:50:00.000",
+   "from_time": "13:50",
+   "offense": "Driving While Suspended/Revoked (State Offense)",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   }
+  },
+  {
+   "report": "KC26058382",
+   "report_date": "2026-09-24T14:48:58.000",
+   "reported_time": "14:48",
+   "from_date": "2026-09-24T14:40:00.000",
+   "from_time": "14:40",
+   "offense": "City Weapons Offense",
+   "ibrs": "520",
+   "description": "Weapon Law Violations",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "26",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26058318",
+   "report_date": "2026-09-23T22:25:17.000",
+   "reported_time": "22:25",
+   "from_date": "2026-09-23T10:00:00.000",
+   "from_time": "10:00",
+   "to_date": "2026-09-24T10:00:00.000",
+   "to_time": "10:00",
+   "offense": "Miscellaneous Investigation",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26060711",
+   "report_date": "2026-10-05T14:20:38.000",
+   "reported_time": "14:20",
+   "from_date": "2026-10-05T13:50:00.000",
+   "from_time": "13:50",
+   "offense": "Driving While Suspended/Revoked (State Offense)",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "42",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26060708",
+   "report_date": "2026-10-05T13:21:05.000",
+   "reported_time": "13:21",
+   "from_date": "2026-10-05T13:00:00.000",
+   "from_time": "13:00",
+   "to_date": "2026-10-05T14:30:00.000",
+   "to_time": "14:30",
+   "offense": "Disorderly Conduct",
+   "ibrs": "90C",
+   "description": "Disorderly Conduct",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "U",
+   "sex": "F",
+   "age": "23",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26049769",
+   "report_date": "2026-08-17T12:37:41.000",
+   "reported_time": "12:37",
+   "from_date": "2026-08-17T12:46:00.000",
+   "from_time": "12:46",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   }
+  },
+  {
+   "report": "KC26068892",
+   "report_date": "2026-11-12T12:29:42.000",
+   "reported_time": "12:29",
+   "from_date": "2026-11-08T22:50:00.000",
+   "from_time": "22:50",
+   "offense": "Sexual Misconduct",
+   "ibrs": "90C",
+   "description": "Disorderly Conduct",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "U",
+   "sex": "F",
+   "age": "22",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26603486",
+   "report_date": "2026-06-18T17:31:00.000",
+   "reported_time": "17:31",
+   "from_date": "2024-07-07T17:00:00.000",
+   "from_time": "17:00",
+   "to_date": "2024-07-07T17:00:00.000",
+   "to_time": "17:00",
+   "offense": "Abuse of a Child",
+   "ibrs": "11D",
+   "description": "Forcible Fondling",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "U",
+   "sex": "F",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26071446",
+   "report_date": "2026-11-24T20:16:46.000",
+   "reported_time": "20:16",
+   "from_date": "2026-11-24T20:16:00.000",
+   "from_time": "20:16",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "33",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26602037",
+   "report_date": "2026-03-30T10:27:00.000",
+   "reported_time": "10:27",
+   "from_date": "2026-03-28T12:30:00.000",
+   "from_time": "12:30",
+   "offense": "OCR - Vehicular Non-injury Hit and Run",
+   "ibrs": "999",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "40",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26070559",
+   "report_date": "2026-11-19T19:01:29.000",
+   "reported_time": "19:01",
+   "from_date": "2026-11-19T18:00:00.000",
+   "from_time": "18:00",
+   "to_date": "2026-11-19T18:45:00.000",
+   "to_time": "18:45",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "38",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26063388",
+   "report_date": "2026-10-17T20:25:05.000",
+   "reported_time": "20:25",
+   "from_date": "2026-10-17T20:25:00.000",
+   "from_time": "20:25",
+   "offense": "Possession of Drug Paraphernalia",
+   "ibrs": "35B",
+   "description": "Drug Equipment Violations",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "34",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26605174",
+   "report_date": "2026-09-18T17:21:00.000",
+   "reported_time": "17:21",
+   "from_date": "2026-09-17T17:00:00.000",
+   "from_time": "17:00",
+   "to_date": "2026-09-17T18:00:00.000",
+   "to_time": "18:00",
+   "offense": "Burglary (Non-Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "U",
+   "sex": "M",
+   "age": "45",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26066940",
+   "report_date": "2026-11-03T12:02:06.000",
+   "reported_time": "12:02",
+   "from_date": "2026-11-02T23:00:00.000",
+   "from_time": "23:00",
+   "to_date": "2026-11-03T09:15:00.000",
+   "to_time": "09:15",
+   "offense": "Unfounded",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "F",
+   "age": "22",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26071446",
+   "report_date": "2026-11-24T20:16:46.000",
+   "reported_time": "20:16",
+   "from_date": "2026-11-24T20:16:00.000",
+   "from_time": "20:16",
+   "offense": "Trespass of Real Property",
+   "ibrs": "90J",
+   "description": "Trespass of Real Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "55",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report": "KC26064064",
+   "report_date": "2026-10-20T21:59:34.000",
+   "reported_time": "21:59",
+   "from_date": "2026-10-20T21:30:00.000",
+   "from_time": "21:30",
+   "to_date": "2026-10-20T22:36:00.000",
+   "to_time": "22:36",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "29",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26600935",
+   "report_date": "2026-02-06T09:07:00.000",
+   "reported_time": "09:07",
+   "from_date": "2026-02-06T08:27:00.000",
+   "from_time": "08:27",
+   "to_date": "2026-02-06T08:30:00.000",
+   "to_time": "08:30",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26069611",
+   "report_date": "2026-11-16T04:03:46.000",
+   "reported_time": "04:03",
+   "from_date": "2026-11-16T04:03:00.000",
+   "from_time": "04:03",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "35",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26062962",
+   "report_date": "2026-10-15T18:59:36.000",
+   "reported_time": "18:59",
+   "from_date": "2026-10-15T18:59:00.000",
+   "from_time": "18:59",
+   "offense": "Murder",
+   "ibrs": "09A",
+   "description": "Murder",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC DEC",
+   "race": "B",
+   "sex": "M",
+   "age": "27",
+   "firearmusedflag": true,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.5842,
+     39.10223
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26068892",
+   "report_date": "2026-11-12T12:29:42.000",
+   "reported_time": "12:29",
+   "from_date": "2026-11-08T22:50:00.000",
+   "from_time": "22:50",
+   "offense": "Sexual Misconduct",
+   "ibrs": "90C",
+   "description": "Disorderly Conduct",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "18",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26603486",
+   "report_date": "2026-06-18T17:31:00.000",
+   "reported_time": "17:31",
+   "from_date": "2024-07-07T17:00:00.000",
+   "from_time": "17:00",
+   "to_date": "2024-07-07T17:00:00.000",
+   "to_time": "17:00",
+   "offense": "Abuse of a Child",
+   "ibrs": "11D",
+   "description": "Forcible Fondling",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS OTH",
+   "race": "W",
+   "sex": "M",
+   "age": "35",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26600787",
+   "report_date": "2026-02-02T14:51:00.000",
+   "reported_time": "14:51",
+   "from_date": "2026-02-02T07:00:00.000",
+   "from_time": "07:00",
+   "offense": "OCR - Vehicular Non-injury Hit and Run",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "25",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26600592",
+   "report_date": "2026-01-20T09:23:00.000",
+   "reported_time": "09:23",
+   "from_date": "2026-01-18T11:32:00.000",
+   "from_time": "11:32",
+   "to_date": "2026-01-18T15:00:00.000",
+   "to_time": "15:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26069611",
+   "report_date": "2026-11-16T04:03:46.000",
+   "reported_time": "04:03",
+   "from_date": "2026-11-16T04:03:00.000",
+   "from_time": "04:03",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "U",
+   "sex": "U",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58437,
+     39.10224
+    ]
+   }
+  },
+  {
+   "report": "KC26064064",
+   "report_date": "2026-10-20T21:59:34.000",
+   "reported_time": "21:59",
+   "from_date": "2026-10-20T21:30:00.000",
+   "from_time": "21:30",
+   "to_date": "2026-10-20T22:36:00.000",
+   "to_time": "22:36",
+   "offense": "Assault (Aggravated)",
+   "ibrs": "13A",
+   "description": "Aggravated Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "U",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   }
+  },
+  {
+   "report": "KC26071258",
+   "report_date": "2026-11-23T16:02:15.000",
+   "reported_time": "16:02",
+   "from_date": "2026-11-23T16:00:00.000",
+   "from_time": "16:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "F",
+   "age": "22",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58421,
+     39.10209
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC26037198",
+   "report_date": "2026-06-22T12:05:02.000",
+   "reported_time": "12:05",
+   "from_date": "2026-06-20T15:16:00.000",
+   "from_time": "15:16",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   }
+  },
+  {
+   "report": "KC26036499",
+   "report_date": "2026-06-19T10:50:09.000",
+   "reported_time": "10:50",
+   "from_date": "2026-06-19T10:39:00.000",
+   "from_time": "10:39",
+   "offense": "Stealing - Other",
+   "ibrs": "23H",
+   "description": "All Other Larceny",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "F",
+   "age": "41",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26053647",
+   "report_date": "2026-09-03T14:45:02.000",
+   "reported_time": "14:45",
+   "from_date": "2026-09-03T13:45:00.000",
+   "from_time": "13:45",
+   "offense": "Stealing - Other",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "79",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   },
+   "age_range": "75+"
+  },
+  {
+   "report": "KC26052276",
+   "report_date": "2026-08-28T13:33:00.000",
+   "reported_time": "13:33",
+   "from_date": "2026-08-21T11:00:00.000",
+   "from_time": "11:00",
+   "to_date": "2026-08-21T15:00:00.000",
+   "to_time": "15:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26053647",
+   "report_date": "2026-09-03T14:45:02.000",
+   "reported_time": "14:45",
+   "from_date": "2026-09-03T13:45:00.000",
+   "from_time": "13:45",
+   "offense": "Stealing - Other",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "200  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "49",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58595,
+     39.10092
+    ]
+   },
+   "age_range": "45-54"
+  }
+ ]
+}

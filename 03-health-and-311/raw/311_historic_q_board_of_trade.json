@@ -1,0 +1,13 @@
+{
+ "_meta": {
+  "dataset_id": "7at3-sxhp",
+  "dataset_url": "https://data.kcmo.org/d/7at3-sxhp",
+  "api_url": "https://data.kcmo.org/resource/7at3-sxhp.json?%24limit=50000&%24q=Board+of+Trade",
+  "where": null,
+  "q": "Board of Trade",
+  "fetched_at_utc": "2026-12-06T18:41:50.349302+00:00",
+  "row_count": 0,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": []
+}

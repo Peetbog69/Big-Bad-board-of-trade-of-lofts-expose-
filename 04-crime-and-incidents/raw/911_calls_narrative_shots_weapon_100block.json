@@ -1,0 +1,123 @@
+{
+ "_meta": {
+  "dataset_id": "4cef-rqti",
+  "dataset_url": "https://data.kcmo.org/d/4cef-rqti",
+  "api_url": "https://data.kcmo.org/resource/4cef-rqti.json?%24limit=50000&%24where=%28upper%28location%29+like+%27%25100-BLK+W+10TH%25%27+OR+upper%28location%29+like+%27%25W+10TH+ST+%2F+WYANDOTTE+ST%25%27%29+AND+%28upper%28type_description%29+like+%27%25SHOT%25%27+OR+upper%28subtype%29+like+%27%25SHOT%25%27+OR+upper%28type_description%29+like+%27%25WEAPON%25%27+OR+upper%28subtype%29+like+%27%25WEAPON%25%27+OR+upper%28type_description%29+like+%27%25ASSAULT%25%27%29",
+  "where": "(upper(location) like '%100-BLK W 10TH%' OR upper(location) like '%W 10TH ST / WYANDOTTE ST%') AND (upper(type_description) like '%SHOT%' OR upper(subtype) like '%SHOT%' OR upper(type_description) like '%WEAPON%' OR upper(subtype) like '%WEAPON%' OR upper(type_description) like '%ASSAULT%')",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:59.006136+00:00",
+  "row_count": 8,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": [
+  {
+   "incident_number": "260093107",
+   "incident_date": "2026-02-06T20:09:07.000",
+   "incident_dispatch_time": "2026-02-06T20:14:01.000",
+   "officer_arrival_time": "2026-02-06T20:14:54.000",
+   "call_close_time": "2026-02-06T20:21:51.000",
+   "location": "100-BLK W 10TH ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "SOUND OF SHOTS",
+   "disposition": "UNFD",
+   "priority": "1"
+  },
+  {
+   "incident_number": "260100771",
+   "incident_date": "2026-02-09T19:13:00.000",
+   "incident_dispatch_time": "2026-02-09T19:13:54.000",
+   "officer_arrival_time": "2026-02-09T19:14:03.000",
+   "call_close_time": "2026-02-09T19:29:02.000",
+   "location": "100-BLK W 10TH ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "SOUND OF SHOTS",
+   "disposition": "UNFD",
+   "priority": "1"
+  },
+  {
+   "incident_number": "260127480",
+   "incident_date": "2026-02-19T18:17:43.000",
+   "incident_dispatch_time": "2026-02-19T18:18:32.000",
+   "officer_arrival_time": "2026-02-19T18:25:38.000",
+   "call_close_time": "2026-02-19T20:17:57.000",
+   "location": "100-BLK W 10TH ST(509)",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "DISTURBANCE",
+   "subtype": "WEAPON",
+   "disposition": "HBO",
+   "priority": "1"
+  },
+  {
+   "incident_number": "260155337",
+   "incident_date": "2026-03-02T19:58:15.000",
+   "incident_dispatch_time": "2026-03-02T19:59:00.000",
+   "officer_arrival_time": "2026-03-02T20:02:40.000",
+   "call_close_time": "2026-03-02T20:05:32.000",
+   "location": "100-BLK W 10TH ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "SOUND OF SHOTS",
+   "disposition": "DUP",
+   "priority": "1"
+  },
+  {
+   "incident_number": "260332999",
+   "incident_date": "2026-05-09T21:29:43.000",
+   "incident_dispatch_time": "2026-05-09T21:30:32.000",
+   "officer_arrival_time": "2026-05-09T21:34:34.000",
+   "call_close_time": "2026-05-09T22:16:40.000",
+   "location": "W 10TH ST / WYANDOTTE ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "SUSPICIOUS ACTIVITY",
+   "subtype": "WEAPON",
+   "disposition": "UNFD",
+   "priority": "1"
+  },
+  {
+   "incident_number": "260491173",
+   "incident_date": "2026-07-05T02:39:39.000",
+   "incident_dispatch_time": "2026-07-05T02:42:28.000",
+   "officer_arrival_time": "2026-07-05T02:48:19.000",
+   "call_close_time": "2026-07-05T02:49:34.000",
+   "location": "100-BLK W 10TH ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "SUSPICIOUS ACTIVITY",
+   "subtype": "WEAPON",
+   "disposition": "HBO",
+   "priority": "1"
+  },
+  {
+   "incident_number": "260619713",
+   "incident_date": "2026-08-22T17:56:14.000",
+   "incident_dispatch_time": "2026-08-22T17:57:29.000",
+   "officer_arrival_time": "2026-08-22T17:58:31.000",
+   "call_close_time": "2026-08-22T18:27:59.000",
+   "location": "100-BLK W 10TH ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "DISTURBANCE",
+   "subtype": "WEAPON",
+   "disposition": "UNFD",
+   "priority": "1"
+  },
+  {
+   "incident_number": "260723314",
+   "incident_date": "2026-10-01T11:41:40.000",
+   "incident_dispatch_time": "2026-10-01T11:42:48.000",
+   "officer_arrival_time": "2026-10-01T12:02:08.000",
+   "call_close_time": "2026-10-01T12:55:39.000",
+   "location": "100-BLK W 10TH ST(401)",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "DISTURBANCE",
+   "subtype": "WEAPON",
+   "disposition": "HBO",
+   "priority": "1"
+  }
+ ]
+}

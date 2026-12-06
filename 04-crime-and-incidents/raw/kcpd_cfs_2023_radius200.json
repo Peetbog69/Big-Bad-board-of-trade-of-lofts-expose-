@@ -1,0 +1,12 @@
+{
+ "_meta": {
+  "dataset_id": "icgu-nqmt",
+  "dataset_url": "https://data.kcmo.org/d/icgu-nqmt",
+  "api_url": "https://data.kcmo.org/resource/icgu-nqmt.json?%24limit=50000&%24where=within_circle%28coordinates%2C39.1020%2C-94.58514%2C200%29",
+  "where": "within_circle(coordinates,39.1020,-94.58514,200)",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:47:38.968858+00:00",
+  "row_count": 0
+ },
+ "rows": []
+}

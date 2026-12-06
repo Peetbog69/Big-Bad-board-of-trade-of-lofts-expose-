@@ -1,0 +1,164 @@
+{
+ "_meta": {
+  "dataset_id": "d4px-6rwg",
+  "dataset_url": "https://data.kcmo.org/d/d4px-6rwg",
+  "api_url": "https://data.kcmo.org/resource/d4px-6rwg.json?%24limit=50000&%24where=issue_type%3D%27Healthy+Homes%27+AND+upper%28incident_address%29+like+%27%25127+W+10TH%25%27",
+  "where": "issue_type='Healthy Homes' AND upper(incident_address) like '%127 W 10TH%'",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:43.870113+00:00",
+  "row_count": 6,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": [
+  {
+   "reported_issue": "2346508",
+   "current_status": "resolved",
+   "open_date_time": "2024-10-14T12:43:00.000",
+   "resolved_date": "2024-10-16T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Mold\"|\"Is this an apartment complex?\":\"YES\"|\"If yes| provide the name of the complex\":\"Board of Trade Lofts\"|\"If yes| provide the unit number\":\"610\"|\"Has an eviction been filed?\":\"NO\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"YES\"|\"Please verify the correct address\":\"127 West 10th St\"}\"",
+   "last_updated": "2024-10-16T09:31:13.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "1326691",
+   "current_status": "resolved",
+   "open_date_time": "2022-12-28T16:50:00.000",
+   "resolved_date": "2023-01-23T00:00:00.000",
+   "days_to_close": "26",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835619",
+   "longitude": "-94.58517351543",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58517351543,
+     39.10206835619
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Water\"|\"Is this an apartment complex?\":\"Yes\"|\"If yes| provide the name of the complex\":\"Board of trade lofts\"|\"If yes| provide the unit number\":\"916\"|\"Has an eviction been filed?\":\"No\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"Yes\"|\"Please verify the correct address\":\"127 W 10th street\"}\"",
+   "last_updated": "2023-01-23T16:52:53.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "2533874",
+   "current_status": "resolved",
+   "open_date_time": "2025-01-23T16:21:00.000",
+   "resolved_date": "2025-01-31T00:00:00.000",
+   "days_to_close": "8",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 610 Kansas City 64105",
+   "latitude": "39.10197942062258",
+   "longitude": "-94.5851124956129",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851124956129,
+     39.10197942062258
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Mold\"|\"Is this an apartment complex?\":\"YES\"|\"If yes| provide the name of the complex\":\"KCLoftCentral    \"|\"If yes| provide the unit number\":\"610\"|\"Has an eviction been filed?\":\"NO\"|\"Please provide contact information for the property management\":\"816-842-6544  KCLOFTCENTRAL\"|\"Is the property management aware of this issue?\":\"NO\"|\"Please verify the correct address\":\"127 W 10th St  STE 610  \"}\"",
+   "last_updated": "2025-01-31T08:13:56.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "1310066",
+   "current_status": "resolved",
+   "open_date_time": "2022-12-14T08:13:00.000",
+   "resolved_date": "2023-01-12T00:00:00.000",
+   "days_to_close": "29",
+   "report_source": "Android",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 907 Kansas City 64105",
+   "latitude": "39.101943857779",
+   "longitude": "-94.585066780151",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585066780151,
+     39.101943857779
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Pests\"|\"Is this an apartment complex?\":\"No\"|\"If yes| provide the name of the complex\":\"1\"|\"If yes| provide the unit number\":\"1\"|\"Has an eviction been filed?\":\"No\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"No\"|\"Please verify the correct address\":\"127 w 10th st. kcmo\"}\"",
+   "last_updated": "2023-01-12T14:57:01.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1672391",
+   "current_status": "resolved",
+   "open_date_time": "2023-08-19T17:30:00.000",
+   "resolved_date": "2023-08-31T00:00:00.000",
+   "days_to_close": "12",
+   "report_source": "WEB RAI",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.102099070636",
+   "longitude": "-94.585157749003",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585157749003,
+     39.102099070636
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Other\"|\"Is this an apartment complex?\":\"No\"|\"If yes| provide the name of the complex\":\"1\"|\"If yes| provide the unit number\":\"1\"|\"Has an eviction been filed?\":\"No\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"Yes\"|\"Please verify the correct address\":\"127 W 10th St\"}\"",
+   "last_updated": "2023-08-31T18:49:41.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "3467127",
+   "current_status": "resolved",
+   "open_date_time": "2026-10-14T12:16:00.000",
+   "resolved_date": "2026-11-09T00:00:00.000",
+   "days_to_close": "26",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property  Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-201 Kansas City 64105",
+   "latitude": "39.1020149440483",
+   "longitude": "-94.5852039004497",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5852039004497,
+     39.1020149440483
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Kitchen or Bathroom| Heating or Ventilation| Water| Pests| Mold\"|\"Is this an apartment complex?\":\"YES\"|\"If yes| provide the name of the complex\":\"KC Loft Central\"|\"If yes| provide the unit number\":\"702\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"YES\"|\"Please verify the correct address\":\"127 W 10th St| Apt 702| KCMO 64105\"}\"",
+   "last_updated": "2026-11-09T09:37:51.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  }
+ ]
+}

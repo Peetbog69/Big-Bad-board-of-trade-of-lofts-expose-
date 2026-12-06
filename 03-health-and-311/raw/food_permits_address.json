@@ -1,0 +1,13 @@
+{
+ "_meta": {
+  "dataset_id": "sz9c-c5ux",
+  "dataset_url": "https://data.kcmo.org/d/sz9c-c5ux",
+  "api_url": "https://data.kcmo.org/resource/sz9c-c5ux.json?%24limit=50000&%24where=upper%28facility_address%29+like+%27%25127+W+10TH%25%27",
+  "where": "upper(facility_address) like '%127 W 10TH%'",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:55.580921+00:00",
+  "row_count": 0,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": []
+}

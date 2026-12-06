@@ -1,0 +1,4 @@
+report_no,suspect_count,arrestee_count,victim_count,deceased_count,reported_date,reported_time,ibrs,description,location,beat,address,city,zip_code,rep_dist,area,dvflag,firearm_used_flag,offense_type,violent_flag
+190003478,1,0,1,0,2019-01-14T00:00:00.000,13:35:00,23D,NA,NA,112,127 W 10 ST #1401,KANSAS CITY,64105,PJ0950,CPD,False,False,Property,False
+190014493,0,2,4,0,2019-02-26T00:00:00.000,01:40:00,90J,NA,NA,112,127 W 10 ST,KANSAS CITY,64106,PJ0950,CPD,False,False,Class B,False
+190014494,0,1,0,0,2019-02-26T00:00:00.000,01:40:00,13B,NA,NA,112,127 W 10 ST,KANSAS CITY,64108,PJ0950,CPD,False,False,Person,True

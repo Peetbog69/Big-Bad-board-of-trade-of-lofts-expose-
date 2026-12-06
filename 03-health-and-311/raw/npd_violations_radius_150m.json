@@ -1,0 +1,588 @@
+{
+ "_meta": {
+  "dataset_id": "vq3e-m9ge",
+  "dataset_url": "https://data.kcmo.org/d/vq3e-m9ge",
+  "api_url": "https://data.kcmo.org/resource/vq3e-m9ge.json?%24limit=50000&%24where=within_circle%28incident_location%2C39.1020%2C-94.58514%2C150%29",
+  "where": "within_circle(incident_location,39.1020,-94.58514,150)",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:54.376413+00:00",
+  "row_count": 23,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": [
+  {
+   "violationid": "12b4826b-224e-44da-813e-8d558c77648f",
+   "casenumber": "NPD-2022-10671",
+   "case_status": "In-Compliance",
+   "street_address": "924 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove asll litter and trash from the parking lot.",
+   "date_found": "2022-11-28T00:00:00.000",
+   "date_to_comply": "2022-12-08T00:00:00.000",
+   "date_resolved": "2024-03-14T00:00:00.000",
+   "full_address": "924 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122500",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58545,
+     39.10289
+    ]
+   }
+  },
+  {
+   "violationid": "cac8697e-35e4-4b52-9fd4-85abf80c3d5a",
+   "casenumber": "NPD-2021-09063",
+   "case_status": "In-Compliance",
+   "street_address": "924 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove all litter and trash from the parking lot.",
+   "date_found": "2021-07-13T00:00:00.000",
+   "date_to_comply": "2021-07-23T00:00:00.000",
+   "date_resolved": "2021-08-13T00:00:00.000",
+   "full_address": "924 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122500",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58545,
+     39.10289
+    ]
+   }
+  },
+  {
+   "violationid": "fc228602-661d-4712-a149-5d0f2c8922b4",
+   "casenumber": "NPD-2022-16595",
+   "case_status": "In-Compliance",
+   "street_address": "1016 Baltimore Ave",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove the trash located on the south side of the property near the dumpster.",
+   "date_found": "2022-12-28T00:00:00.000",
+   "date_to_comply": "2023-01-07T00:00:00.000",
+   "date_resolved": "2025-04-18T00:00:00.000",
+   "full_address": "1016 Baltimore Ave, Kansas City, MO 64105",
+   "pin": "122535",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58423,
+     39.10151
+    ]
+   }
+  },
+  {
+   "violationid": "38fd5595-9500-4b76-b886-695154959d95",
+   "casenumber": "NPD-2021-06325",
+   "case_status": "In-Compliance",
+   "street_address": "915 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-32",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such [RESIDENTIAL PREMISES/VACANT LOT], did permit the premises to be used for the open storage of [SPECIFY ITEMS], and did permit the items and materials to remain on such premises, a nuisance as defined by Section 48-32, Code of Ordinances of Kansas City, Missouri, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "THIS PROPERTY IS BEING USED FOR THE OPEN STORAGE OF AN ITEM OR ITEMS IN A MANNER WHICH IS IN CONFLICT WITH SECTION 48-32 OF THE KANSAS CITY, MISSOURI MUNICIPAL CODE OF ORDINANCES.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove boxes, boards, carpet and all other unapproved items from the back of the property.",
+   "date_found": "2021-06-01T00:00:00.000",
+   "date_to_comply": "2021-06-11T00:00:00.000",
+   "date_resolved": "2025-06-16T00:00:00.000",
+   "full_address": "915 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122496",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58543,
+     39.1031
+    ]
+   }
+  },
+  {
+   "violationid": "560831dd-f242-4adf-b781-0c21544e85d0",
+   "casenumber": "NPD-2022-10671",
+   "case_status": "In-Compliance",
+   "street_address": "924 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "PLEASE REMOVE ALL LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.",
+   "date_found": "2022-08-02T00:00:00.000",
+   "date_to_comply": "2022-08-12T00:00:00.000",
+   "date_resolved": "2024-03-14T00:00:00.000",
+   "full_address": "924 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122500",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58545,
+     39.10289
+    ]
+   }
+  },
+  {
+   "violationid": "90cea85b-8286-40be-a313-1065a68ca561",
+   "casenumber": "NPD-2023-17658",
+   "case_status": "In-Compliance",
+   "street_address": "928 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-32",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such [RESIDENTIAL PREMISES/VACANT LOT], did permit the premises to be used for the open storage of [SPECIFY ITEMS], and did permit the items and materials to remain on such premises, a nuisance as defined by Section 48-32, Code of Ordinances of Kansas City, Missouri, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "THIS PROPERTY IS BEING USED FOR THE OPEN STORAGE OF AN ITEM OR ITEMS IN A MANNER WHICH IS IN CONFLICT WITH SECTION 48-32 OF THE KANSAS CITY, MISSOURI MUNICIPAL CODE OF ORDINANCES.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "[SPECIFY ITEMS TO BE REMOVED OR STORED DIFFERENTLY] Remove or store properly the buckets, boards and milk crates and any other bulky items in the alley",
+   "date_found": "2023-11-27T00:00:00.000",
+   "date_to_comply": "2023-12-07T00:00:00.000",
+   "date_resolved": "2024-04-24T00:00:00.000",
+   "full_address": "928 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122521",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58566,
+     39.10282
+    ]
+   }
+  },
+  {
+   "violationid": "e3eb7d07-16c4-4231-911b-985912313c83",
+   "casenumber": "NPD-2023-17658",
+   "case_status": "In-Compliance",
+   "street_address": "928 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "[SPECIFY ITEMS TO BE REMOVED] Clean up scattered trash, bags of clothing, bags of trash and any other discarded items in the alley",
+   "date_found": "2023-11-27T00:00:00.000",
+   "date_to_comply": "2023-12-07T00:00:00.000",
+   "date_resolved": "2024-04-24T00:00:00.000",
+   "full_address": "928 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122521",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58566,
+     39.10282
+    ]
+   }
+  },
+  {
+   "violationid": "2e496112-fb05-4ecc-9288-08f104140fe0",
+   "casenumber": "NPD-2021-16331",
+   "case_status": "In-Compliance",
+   "street_address": "918 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "PLEASE REMOVE ALL LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.",
+   "date_found": "2021-12-02T00:00:00.000",
+   "date_to_comply": "2021-12-12T00:00:00.000",
+   "date_resolved": "2022-06-01T00:00:00.000",
+   "full_address": "918 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122499",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58544,
+     39.10302
+    ]
+   }
+  },
+  {
+   "violationid": "bbb6d169-6913-4f14-8da9-3eb62e4d444a",
+   "casenumber": "NPD-2022-10671",
+   "case_status": "In-Compliance",
+   "street_address": "924 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove all litter, trash and rubbish from the premises.",
+   "date_found": "2022-10-07T00:00:00.000",
+   "date_to_comply": "2022-10-17T00:00:00.000",
+   "date_resolved": "2024-03-14T00:00:00.000",
+   "full_address": "924 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122500",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58545,
+     39.10289
+    ]
+   }
+  },
+  {
+   "violationid": "bf8b60e5-5113-48c1-8a28-c73a7bab6136",
+   "casenumber": "NPD-2022-01723",
+   "case_status": "In-Compliance",
+   "street_address": "928 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-32",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such [RESIDENTIAL PREMISES/VACANT LOT], did permit the premises to be used for the open storage of [SPECIFY ITEMS], and did permit the items and materials to remain on such premises, a nuisance as defined by Section 48-32, Code of Ordinances of Kansas City, Missouri, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "THIS PROPERTY IS BEING USED FOR THE OPEN STORAGE OF AN ITEM OR ITEMS IN A MANNER WHICH IS IN CONFLICT WITH SECTION 48-32 OF THE KANSAS CITY, MISSOURI MUNICIPAL CODE OF ORDINANCES.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "PLEASE REMOVE THE BOARD, CHAIR AND ALL OTHER UNAPPROVED STORED ITEMES LOCATED ON THE NORTH SIDE OF THE BUILDING.",
+   "date_found": "2022-03-15T00:00:00.000",
+   "date_to_comply": "2022-03-25T00:00:00.000",
+   "date_resolved": "2025-04-07T00:00:00.000",
+   "full_address": "928 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122521",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58566,
+     39.10282
+    ]
+   }
+  },
+  {
+   "violationid": "190ae40a-af92-46a7-8e2e-d42a34e326de",
+   "casenumber": "NPD-2022-16595",
+   "case_status": "In-Compliance",
+   "street_address": "1016 Baltimore Ave",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-32",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such [RESIDENTIAL PREMISES/VACANT LOT], did permit the premises to be used for the open storage of [SPECIFY ITEMS], and did permit the items and materials to remain on such premises, a nuisance as defined by Section 48-32, Code of Ordinances of Kansas City, Missouri, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "THIS PROPERTY IS BEING USED FOR THE OPEN STORAGE OF AN ITEM OR ITEMS IN A MANNER WHICH IS IN CONFLICT WITH SECTION 48-32 OF THE KANSAS CITY, MISSOURI MUNICIPAL CODE OF ORDINANCES.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove the mattress located on the south side of the property near the dumpster.",
+   "date_found": "2022-12-28T00:00:00.000",
+   "date_to_comply": "2023-01-07T00:00:00.000",
+   "date_resolved": "2025-04-18T00:00:00.000",
+   "full_address": "1016 Baltimore Ave, Kansas City, MO 64105",
+   "pin": "122535",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58423,
+     39.10151
+    ]
+   }
+  },
+  {
+   "violationid": "3d6c69b6-1bbe-43df-9620-080120f7c17d",
+   "casenumber": "NPD-2023-17971",
+   "case_status": "In-Compliance",
+   "street_address": "934 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "[SPECIFY ITEMS TO BE REMOVED] Clean up and maintain the trash and discarded items in the alley around the dumpsters",
+   "date_found": "2023-11-27T00:00:00.000",
+   "date_to_comply": "2023-12-07T00:00:00.000",
+   "date_resolved": "2024-04-24T00:00:00.000",
+   "full_address": "934 Wyandotte St, Kansas City, MO 64105",
+   "pin": "248809",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58546,
+     39.10256
+    ]
+   }
+  },
+  {
+   "violationid": "e80074a7-cf81-4ed7-8cd2-33d403eb9dbd",
+   "casenumber": "NPD-2022-10671",
+   "case_status": "In-Compliance",
+   "street_address": "924 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "CLEAN UP SCATTERED TRASH ON AND AROUND LOT",
+   "date_found": "2023-09-22T00:00:00.000",
+   "date_to_comply": "2023-05-06T00:00:00.000",
+   "date_resolved": "2024-03-14T00:00:00.000",
+   "full_address": "924 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122500",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58545,
+     39.10289
+    ]
+   }
+  },
+  {
+   "violationid": "8e915254-9764-4f2f-958a-062de12bad5d",
+   "casenumber": "NPD-2022-10671",
+   "case_status": "In-Compliance",
+   "street_address": "924 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove all litter, trash and rubbish.",
+   "date_found": "2023-01-27T00:00:00.000",
+   "date_to_comply": "2023-02-06T00:00:00.000",
+   "date_resolved": "2024-03-14T00:00:00.000",
+   "full_address": "924 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122500",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58545,
+     39.10289
+    ]
+   }
+  },
+  {
+   "violationid": "f75e02f5-e5aa-46a9-852a-b8bbbc08766d",
+   "casenumber": "NPD-2021-06325",
+   "case_status": "In-Compliance",
+   "street_address": "915 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove all LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.",
+   "date_found": "2021-06-01T00:00:00.000",
+   "date_to_comply": "2021-06-11T00:00:00.000",
+   "date_resolved": "2025-06-16T00:00:00.000",
+   "full_address": "915 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122496",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58543,
+     39.1031
+    ]
+   }
+  },
+  {
+   "violationid": "03a8e9a2-d861-49bf-bd04-219fe7ad2b94",
+   "casenumber": "NPD-2022-01723",
+   "case_status": "In-Compliance",
+   "street_address": "928 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "PLEASE REMOVE ALL LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.",
+   "date_found": "2022-03-15T00:00:00.000",
+   "date_to_comply": "2022-03-25T00:00:00.000",
+   "date_resolved": "2025-04-07T00:00:00.000",
+   "full_address": "928 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122521",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58566,
+     39.10282
+    ]
+   }
+  },
+  {
+   "violationid": "c0612ece-375a-43bd-8572-fe4dfb32a8fa",
+   "casenumber": "NPD-2021-16331",
+   "case_status": "In-Compliance",
+   "street_address": "918 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove all trash from the parking lot.",
+   "date_found": "2021-08-25T00:00:00.000",
+   "date_to_comply": "2021-09-04T00:00:00.000",
+   "date_resolved": "2022-06-01T00:00:00.000",
+   "full_address": "918 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122499",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58544,
+     39.10302
+    ]
+   }
+  },
+  {
+   "violationid": "f54b3966-9921-4d1c-bd29-fbb2427ffe98",
+   "casenumber": "NPD-2022-01723",
+   "case_status": "In-Compliance",
+   "street_address": "928 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-32",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such [RESIDENTIAL PREMISES/VACANT LOT], did permit the premises to be used for the open storage of [SPECIFY ITEMS], and did permit the items and materials to remain on such premises, a nuisance as defined by Section 48-32, Code of Ordinances of Kansas City, Missouri, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "THIS PROPERTY IS BEING USED FOR THE OPEN STORAGE OF AN ITEM OR ITEMS IN A MANNER WHICH IS IN CONFLICT WITH SECTION 48-32 OF THE KANSAS CITY, MISSOURI MUNICIPAL CODE OF ORDINANCES.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove the orange buckets , crates and all other unapproved stored items.",
+   "date_found": "2022-10-07T00:00:00.000",
+   "date_to_comply": "2022-10-17T00:00:00.000",
+   "date_resolved": "2025-04-07T00:00:00.000",
+   "full_address": "928 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122521",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58566,
+     39.10282
+    ]
+   }
+  },
+  {
+   "violationid": "dcc929f1-3e18-4f43-8f4c-1ba7c619c957",
+   "casenumber": "NPD-2022-10671",
+   "case_status": "In-Compliance",
+   "street_address": "924 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "Closed at Municipal Court",
+   "correctiveaction": "Remove scattered trash and other discarded items [SPECIFY ITEMS TO BE REMOVED]",
+   "date_found": "2024-03-11T00:00:00.000",
+   "date_to_comply": "2023-12-22T00:00:00.000",
+   "date_resolved": "2024-03-14T00:00:00.000",
+   "full_address": "924 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122500",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58545,
+     39.10289
+    ]
+   }
+  },
+  {
+   "violationid": "0cf8ad86-12a9-703b-26a2-05af648ff91e",
+   "casenumber": "NPD-2024-12774",
+   "case_status": "In-Compliance",
+   "street_address": "928 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "MAINTAIN TRASH IN ALLEY AROUND DUMPSTER",
+   "date_found": "2024-09-18T00:00:00.000",
+   "date_to_comply": "2024-09-28T00:00:00.000",
+   "date_resolved": "2025-01-28T00:00:00.000",
+   "full_address": "928 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122521",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58566,
+     39.10282
+    ]
+   }
+  },
+  {
+   "violationid": "38645d5b-3f0b-4ba8-906f-3afce2563400",
+   "casenumber": "NPD-2023-02080",
+   "case_status": "In-Compliance",
+   "street_address": "915 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "Please remove all trash around and under dumpsters in back.",
+   "date_found": "2023-04-05T00:00:00.000",
+   "date_to_comply": "2023-04-15T00:00:00.000",
+   "date_resolved": "2024-09-04T00:00:00.000",
+   "full_address": "915 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122496",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58543,
+     39.1031
+    ]
+   }
+  },
+  {
+   "violationid": "8f103fdb-f9ec-453f-a2b0-095c5a1042ec",
+   "casenumber": "NPD-2022-01723",
+   "case_status": "In-Compliance",
+   "street_address": "928 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-32",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such [RESIDENTIAL PREMISES/VACANT LOT], did permit the premises to be used for the open storage of [SPECIFY ITEMS], and did permit the items and materials to remain on such premises, a nuisance as defined by Section 48-32, Code of Ordinances of Kansas City, Missouri, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "THIS PROPERTY IS BEING USED FOR THE OPEN STORAGE OF AN ITEM OR ITEMS IN A MANNER WHICH IS IN CONFLICT WITH SECTION 48-32 OF THE KANSAS CITY, MISSOURI MUNICIPAL CODE OF ORDINANCES.",
+   "vio_status": "In Compliance",
+   "correctiveaction": "PLEASE REMOVE THE BOARD AND ALL OTHER UNAPPROVED STORED ITEMS LOCATED ON THE NORTH SIDE OF THE PROPERTY.",
+   "date_found": "2022-08-02T00:00:00.000",
+   "date_to_comply": "2022-08-12T00:00:00.000",
+   "date_resolved": "2025-04-07T00:00:00.000",
+   "full_address": "928 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122521",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58566,
+     39.10282
+    ]
+   }
+  },
+  {
+   "violationid": "ff9b6062-fc19-4384-a991-455d33f8bea8",
+   "casenumber": "NPD-2024-00866",
+   "case_status": "Duplicate-Closed",
+   "street_address": "915 Wyandotte St",
+   "postalcode": "64105",
+   "chapter": "48",
+   "ordinance": "48-25",
+   "description": "As [OWNER/OCCUPANT/RESIDENT] of such premises, did cause or permit [TRASH/BRUSH/YARD WASTE/LIMBS/OTHER] to remain on such premises, after notice of the violation had been given and the opportunity to abate had expired.",
+   "ord_text": "LITTER, TRASH, REFUSE AND RUBBISH LOCATED ON THE PREMISES.  THIS MAY INCLUDE CUT LIMBS AND BRUSH.",
+   "vio_status": "In Violation",
+   "correctiveaction": "[SPECIFY ITEMS TO BE REMOVED] trash in the alley around the dumpsters",
+   "date_found": "2024-02-12T00:00:00.000",
+   "date_to_comply": "2024-02-22T00:00:00.000",
+   "full_address": "915 Wyandotte St, Kansas City, MO 64105",
+   "pin": "122496",
+   "incident_location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58543,
+     39.1031
+    ]
+   }
+  }
+ ]
+}

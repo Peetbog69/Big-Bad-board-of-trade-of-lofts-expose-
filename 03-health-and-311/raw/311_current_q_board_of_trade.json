@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "dataset_id": "d4px-6rwg",
+  "dataset_url": "https://data.kcmo.org/d/d4px-6rwg",
+  "api_url": "https://data.kcmo.org/resource/d4px-6rwg.json?%24limit=50000&%24q=Board+of+Trade",
+  "where": null,
+  "q": "Board of Trade",
+  "fetched_at_utc": "2026-12-06T18:41:42.943113+00:00",
+  "row_count": 2,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": [
+  {
+   "reported_issue": "1326691",
+   "current_status": "resolved",
+   "open_date_time": "2022-12-28T16:50:00.000",
+   "resolved_date": "2023-01-23T00:00:00.000",
+   "days_to_close": "26",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835619",
+   "longitude": "-94.58517351543",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58517351543,
+     39.10206835619
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Water\"|\"Is this an apartment complex?\":\"Yes\"|\"If yes| provide the name of the complex\":\"Board of trade lofts\"|\"If yes| provide the unit number\":\"916\"|\"Has an eviction been filed?\":\"No\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"Yes\"|\"Please verify the correct address\":\"127 W 10th street\"}\"",
+   "last_updated": "2023-01-23T16:52:53.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "2346508",
+   "current_status": "resolved",
+   "open_date_time": "2024-10-14T12:43:00.000",
+   "resolved_date": "2024-10-16T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Mold\"|\"Is this an apartment complex?\":\"YES\"|\"If yes| provide the name of the complex\":\"Board of Trade Lofts\"|\"If yes| provide the unit number\":\"610\"|\"Has an eviction been filed?\":\"NO\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"YES\"|\"Please verify the correct address\":\"127 West 10th St\"}\"",
+   "last_updated": "2024-10-16T09:31:13.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  }
+ ]
+}

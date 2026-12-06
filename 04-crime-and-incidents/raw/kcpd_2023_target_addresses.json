@@ -1,0 +1,483 @@
+{
+ "_meta": {
+  "dataset_id": "bfyq-5nh6",
+  "dataset_url": "https://data.kcmo.org/d/bfyq-5nh6",
+  "api_url": "https://data.kcmo.org/resource/bfyq-5nh6.json?%24limit=50000&%24where=%28upper%28address%29+like+%27%25127+W+10%25%27+OR+upper%28address%29+like+%27%25127++W+10%25%27+OR+upper%28address%29+like+%27%25100+W+10TH%25%27+OR+upper%28address%29+like+%27%25100-BLK+W+10TH%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%2F+WYANDOTTE%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%26+WYANDOTTE%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+AND+WYANDOTTE%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%2F+CENTRAL%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%26+CENTRAL%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+AND+CENTRAL%25%27%29",
+  "where": "(upper(address) like '%127 W 10%' OR upper(address) like '%127  W 10%' OR upper(address) like '%100 W 10TH%' OR upper(address) like '%100-BLK W 10TH%' OR upper(address) like '%W 10TH ST / WYANDOTTE%' OR upper(address) like '%W 10TH ST & WYANDOTTE%' OR upper(address) like '%W 10TH ST AND WYANDOTTE%' OR upper(address) like '%W 10TH ST / CENTRAL%' OR upper(address) like '%W 10TH ST & CENTRAL%' OR upper(address) like '%W 10TH ST AND CENTRAL%')",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:47:15.517821+00:00",
+  "row_count": 15
+ },
+ "rows": [
+  {
+   "report": "KC23030480",
+   "report_date": "2023-05-15T06:54:23.000",
+   "reported_time": "06:54",
+   "from_date": "2023-05-14T21:30:00.000",
+   "from_time": "21:30",
+   "to_date": "2023-05-15T06:00:00.000",
+   "to_time": "06:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC A02",
+   "race": "W",
+   "sex": "M",
+   "age": "33",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23018989",
+   "report_date": "2023-03-28T17:06:51.000",
+   "reported_time": "17:06",
+   "from_date": "2023-03-27T20:40:00.000",
+   "from_time": "20:40",
+   "to_date": "2023-03-28T06:42:00.000",
+   "to_time": "06:42",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64106",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "25",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23040286",
+   "report_date": "2023-06-22T18:36:57.000",
+   "reported_time": "18:36",
+   "from_date": "2023-06-20T18:30:00.000",
+   "from_time": "18:30",
+   "to_date": "2023-06-22T18:25:00.000",
+   "to_time": "18:25",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23035521",
+   "report_date": "2023-06-04T13:55:32.000",
+   "reported_time": "13:55",
+   "from_date": "2023-06-04T03:00:00.000",
+   "from_time": "03:00",
+   "to_date": "2023-06-04T12:50:00.000",
+   "to_time": "12:50",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "26",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23050346",
+   "report_date": "2023-07-30T09:21:14.000",
+   "reported_time": "09:21",
+   "from_date": "2023-07-30T09:21:00.000",
+   "from_time": "09:21",
+   "to_date": "2023-07-30T09:42:00.000",
+   "to_time": "09:42",
+   "offense": "Possession of Drug Paraphernalia",
+   "ibrs": "90C",
+   "description": "Disorderly Conduct",
+   "beat": "112",
+   "address": "W 10TH ST and CENTRAL ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0940",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "41",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.586890021,
+     39.102330003
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC23050346",
+   "report_date": "2023-07-30T09:21:14.000",
+   "reported_time": "09:21",
+   "from_date": "2023-07-30T09:21:00.000",
+   "from_time": "09:21",
+   "to_date": "2023-07-30T09:42:00.000",
+   "to_time": "09:42",
+   "offense": "Possession of Drug Paraphernalia",
+   "ibrs": "35B",
+   "description": "Drug Equipment Violations",
+   "beat": "112",
+   "address": "W 10TH ST and CENTRAL ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0940",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "41",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.586890021,
+     39.102330003
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC23050346",
+   "report_date": "2023-07-30T09:21:14.000",
+   "reported_time": "09:21",
+   "from_date": "2023-07-30T09:21:00.000",
+   "from_time": "09:21",
+   "to_date": "2023-07-30T09:42:00.000",
+   "to_time": "09:42",
+   "offense": "Possession of Drug Paraphernalia",
+   "ibrs": "35B",
+   "description": "Drug Equipment Violations",
+   "beat": "112",
+   "address": "W 10TH ST and CENTRAL ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0940",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC OTH",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.586890021,
+     39.102330003
+    ]
+   }
+  },
+  {
+   "report": "KC23050346",
+   "report_date": "2023-07-30T09:21:14.000",
+   "reported_time": "09:21",
+   "from_date": "2023-07-30T09:21:00.000",
+   "from_time": "09:21",
+   "to_date": "2023-07-30T09:42:00.000",
+   "to_time": "09:42",
+   "offense": "Possession of Drug Paraphernalia",
+   "ibrs": "90C",
+   "description": "Disorderly Conduct",
+   "beat": "112",
+   "address": "W 10TH ST and CENTRAL ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0940",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC OTH",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.586890021,
+     39.102330003
+    ]
+   }
+  },
+  {
+   "report": "KC23048249",
+   "report_date": "2023-07-22T09:12:41.000",
+   "reported_time": "09:12",
+   "from_date": "2023-07-21T16:00:00.000",
+   "from_time": "16:00",
+   "to_date": "2023-07-22T09:05:00.000",
+   "to_time": "09:05",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "22",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report": "KC23070178",
+   "report_date": "2023-10-13T09:17:29.000",
+   "reported_time": "09:17",
+   "from_date": "2023-10-12T19:45:00.000",
+   "from_time": "19:45",
+   "to_date": "2023-10-12T22:15:00.000",
+   "to_time": "22:15",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "F",
+   "age": "34",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23055383",
+   "report_date": "2023-08-16T08:16:19.000",
+   "reported_time": "08:16",
+   "from_date": "2023-08-15T22:00:00.000",
+   "from_time": "22:00",
+   "to_date": "2023-08-16T08:00:00.000",
+   "to_time": "08:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "25",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23067530",
+   "report_date": "2023-10-02T11:52:00.000",
+   "reported_time": "11:52",
+   "from_date": "2023-09-29T17:00:00.000",
+   "from_time": "17:00",
+   "to_date": "2023-10-02T10:00:00.000",
+   "to_time": "10:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "W 10TH ST and CENTRAL ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0940",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "27",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.586890021,
+     39.102330003
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23075963",
+   "report_date": "2023-11-06T10:50:49.000",
+   "reported_time": "10:50",
+   "from_date": "2023-11-05T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2023-11-06T07:30:00.000",
+   "to_time": "07:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "31",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23081890",
+   "report_date": "2023-12-02T02:23:40.000",
+   "reported_time": "02:23",
+   "from_date": "2023-12-02T02:15:00.000",
+   "from_time": "02:15",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "30",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC23604897",
+   "report_date": "2023-07-21T09:05:00.000",
+   "reported_time": "09:05",
+   "from_date": "2023-07-21T02:09:00.000",
+   "from_time": "02:09",
+   "to_date": "2023-07-21T07:10:00.000",
+   "to_time": "07:10",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "21",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585469959,
+     39.102290021
+    ]
+   },
+   "age_range": "18-24"
+  }
+ ]
+}

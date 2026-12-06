@@ -1,0 +1,257 @@
+{
+ "_meta": {
+  "dataset_id": "f7wj-ckmw",
+  "dataset_url": "https://data.kcmo.org/d/f7wj-ckmw",
+  "api_url": "https://data.kcmo.org/resource/f7wj-ckmw.json?%24limit=50000&%24where=%28upper%28address%29+like+%27%25127+W+10%25%27+OR+upper%28address%29+like+%27%25127++W+10%25%27+OR+upper%28address%29+like+%27%25100+W+10TH%25%27+OR+upper%28address%29+like+%27%25100-BLK+W+10TH%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%2F+WYANDOTTE%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%26+WYANDOTTE%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+AND+WYANDOTTE%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%2F+CENTRAL%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+%26+CENTRAL%25%27+OR+upper%28address%29+like+%27%25W+10TH+ST+AND+CENTRAL%25%27%29",
+  "where": "(upper(address) like '%127 W 10%' OR upper(address) like '%127  W 10%' OR upper(address) like '%100 W 10TH%' OR upper(address) like '%100-BLK W 10TH%' OR upper(address) like '%W 10TH ST / WYANDOTTE%' OR upper(address) like '%W 10TH ST & WYANDOTTE%' OR upper(address) like '%W 10TH ST AND WYANDOTTE%' OR upper(address) like '%W 10TH ST / CENTRAL%' OR upper(address) like '%W 10TH ST & CENTRAL%' OR upper(address) like '%W 10TH ST AND CENTRAL%')",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:47:23.171165+00:00",
+  "row_count": 8
+ },
+ "rows": [
+  {
+   "report": "KC26028628",
+   "report_date": "2026-05-16T01:25:55.000",
+   "reported_time": "01:25",
+   "from_date": "2026-05-16T01:25:00.000",
+   "from_time": "01:25",
+   "offense": "Vehicular - Injury",
+   "ibrs": "90D",
+   "description": "Driving Under the Influence",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS VDR",
+   "race": "B",
+   "sex": "F",
+   "age": "42",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report": "KC26027291",
+   "report_date": "2026-05-09T22:42:31.000",
+   "reported_time": "22:42",
+   "from_date": "2026-05-09T22:42:00.000",
+   "from_time": "22:42",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "51",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26035690",
+   "report_date": "2026-06-16T03:14:11.000",
+   "reported_time": "03:14",
+   "from_date": "2026-06-16T03:12:00.000",
+   "from_time": "03:12",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC OTH",
+   "race": "W",
+   "sex": "M",
+   "age": "48",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26035690",
+   "report_date": "2026-06-16T03:14:11.000",
+   "reported_time": "03:14",
+   "from_date": "2026-06-16T03:12:00.000",
+   "from_time": "03:12",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC OTH",
+   "race": "W",
+   "sex": "M",
+   "age": "50",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report": "KC26048583",
+   "report_date": "2026-08-12T07:58:14.000",
+   "reported_time": "07:58",
+   "from_date": "2026-08-12T07:22:00.000",
+   "from_time": "07:22",
+   "to_date": "2026-08-12T07:57:00.000",
+   "to_time": "07:57",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   }
+  },
+  {
+   "report": "KC26048583",
+   "report_date": "2026-08-12T07:58:14.000",
+   "reported_time": "07:58",
+   "from_date": "2026-08-12T07:22:00.000",
+   "from_time": "07:22",
+   "to_date": "2026-08-12T07:57:00.000",
+   "to_time": "07:57",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "71",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "65-74"
+  },
+  {
+   "report": "KC26048583",
+   "report_date": "2026-08-12T07:58:14.000",
+   "reported_time": "07:58",
+   "from_date": "2026-08-12T07:22:00.000",
+   "from_time": "07:22",
+   "to_date": "2026-08-12T07:57:00.000",
+   "to_time": "07:57",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "27",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report": "KC26063388",
+   "report_date": "2026-10-17T20:25:05.000",
+   "reported_time": "20:25",
+   "from_date": "2026-10-17T20:25:00.000",
+   "from_time": "20:25",
+   "offense": "Possession of Drug Paraphernalia",
+   "ibrs": "35B",
+   "description": "Drug Equipment Violations",
+   "beat": "112",
+   "address": "W 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zipcode": "64105",
+   "rep_dist": "PJ0856",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "34",
+   "firearmusedflag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.58547,
+     39.10229
+    ]
+   },
+   "age_range": "25-34"
+  }
+ ]
+}

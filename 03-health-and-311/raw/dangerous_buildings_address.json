@@ -1,0 +1,13 @@
+{
+ "_meta": {
+  "dataset_id": "ax3m-jhxx",
+  "dataset_url": "https://data.kcmo.org/d/ax3m-jhxx",
+  "api_url": "https://data.kcmo.org/resource/ax3m-jhxx.json?%24limit=50000&%24where=upper%28address%29+like+%27%25127+W+10TH%25%27",
+  "where": "upper(address) like '%127 W 10TH%'",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:54.618414+00:00",
+  "row_count": 0,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": []
+}

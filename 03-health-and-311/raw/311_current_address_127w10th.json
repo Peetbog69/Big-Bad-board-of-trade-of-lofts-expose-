@@ -1,0 +1,1555 @@
+{
+ "_meta": {
+  "dataset_id": "d4px-6rwg",
+  "dataset_url": "https://data.kcmo.org/d/d4px-6rwg",
+  "api_url": "https://data.kcmo.org/resource/d4px-6rwg.json?%24limit=50000&%24where=upper%28incident_address%29+like+%27%25127+W+10TH%25%27",
+  "where": "upper(incident_address) like '%127 W 10TH%'",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:42.690506+00:00",
+  "row_count": 61,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": [
+  {
+   "reported_issue": "2647973",
+   "workorder_": "309806",
+   "current_status": "canceled",
+   "open_date_time": "2025-03-28T20:51:00.000",
+   "resolved_date": "2025-03-28T00:00:00.000",
+   "days_to_close": "0",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "1 light out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.10209907063582",
+   "longitude": "-94.5851577490028",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851577490028,
+     39.10209907063582
+    ]
+   },
+   "last_updated": "2025-03-28T21:22:37.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2718651",
+   "workorder_": "314832",
+   "current_status": "resolved",
+   "open_date_time": "2025-05-06T23:21:00.000",
+   "resolved_date": "2025-05-08T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "1 light out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St FL 1 Kansas City 64105",
+   "latitude": "39.10218506760607",
+   "longitude": "-94.5852819085121",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5852819085121,
+     39.10218506760607
+    ]
+   },
+   "last_updated": "2025-05-08T00:45:25.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2533874",
+   "current_status": "resolved",
+   "open_date_time": "2025-01-23T16:21:00.000",
+   "resolved_date": "2025-01-31T00:00:00.000",
+   "days_to_close": "8",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 610 Kansas City 64105",
+   "latitude": "39.10197942062258",
+   "longitude": "-94.5851124956129",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851124956129,
+     39.10197942062258
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Mold\"|\"Is this an apartment complex?\":\"YES\"|\"If yes| provide the name of the complex\":\"KCLoftCentral    \"|\"If yes| provide the unit number\":\"610\"|\"Has an eviction been filed?\":\"NO\"|\"Please provide contact information for the property management\":\"816-842-6544  KCLOFTCENTRAL\"|\"Is the property management aware of this issue?\":\"NO\"|\"Please verify the correct address\":\"127 W 10th St  STE 610  \"}\"",
+   "last_updated": "2025-01-31T08:13:56.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "2626513",
+   "workorder_": "308149",
+   "current_status": "resolved",
+   "open_date_time": "2025-03-17T22:25:00.000",
+   "resolved_date": "2025-03-19T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "2 to 4 lights out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.10209907063582",
+   "longitude": "-94.5851577490028",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851577490028,
+     39.10209907063582
+    ]
+   },
+   "last_updated": "2025-03-19T00:30:58.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2659001",
+   "workorder_": "310607",
+   "current_status": "resolved",
+   "open_date_time": "2025-04-03T22:34:00.000",
+   "resolved_date": "2025-04-04T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "1 light out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St C-103 Kansas City 64105",
+   "latitude": "39.102172398226465",
+   "longitude": "-94.5854448925729",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5854448925729,
+     39.102172398226465
+    ]
+   },
+   "last_updated": "2025-04-04T14:09:46.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2662605",
+   "workorder_": "310861",
+   "current_status": "resolved",
+   "open_date_time": "2025-04-07T05:33:00.000",
+   "resolved_date": "2025-05-08T00:00:00.000",
+   "days_to_close": "31",
+   "report_source": "WEB RAI",
+   "issue_type": "A Pothole",
+   "issue_sub_type": "Pothole in the Street",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "additional_questions": "{Number of Potholes\":\"One pothole\"}\"",
+   "last_updated": "2025-05-08T06:10:46.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2952097",
+   "workorder_": "335437",
+   "current_status": "resolved",
+   "open_date_time": "2025-10-03T11:10:00.000",
+   "resolved_date": "2025-10-04T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "2 to 4 lights out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St C-201 Kansas City 64105",
+   "latitude": "39.10201494",
+   "longitude": "-94.5852039004497",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5852039004497,
+     39.10201494
+    ]
+   },
+   "last_updated": "2025-10-04T17:53:36.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "3038014",
+   "workorder_": "14110237",
+   "current_status": "resolved",
+   "open_date_time": "2025-12-15T08:26:00.000",
+   "resolved_date": "2025-12-17T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "WEB RAI",
+   "issue_type": "Water Service",
+   "issue_sub_type": "Hydrant Leak or Issue",
+   "department_work_group": "WSD Leak Investigation",
+   "incident_address": "127 W 10th St STE 1001 Kansas City 64105",
+   "latitude": "39.102050525855915",
+   "longitude": "-94.5852153667268",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5852153667268,
+     39.102050525855915
+    ]
+   },
+   "additional_questions": "{Issue\":\"Damaged hydrant\"|\"Is there any type of nearby repair work?\":\"NO\"}\"",
+   "last_updated": "2025-12-17T09:06:44.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1326691",
+   "current_status": "resolved",
+   "open_date_time": "2022-12-28T16:50:00.000",
+   "resolved_date": "2023-01-23T00:00:00.000",
+   "days_to_close": "26",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835619",
+   "longitude": "-94.58517351543",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58517351543,
+     39.10206835619
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Water\"|\"Is this an apartment complex?\":\"Yes\"|\"If yes| provide the name of the complex\":\"Board of trade lofts\"|\"If yes| provide the unit number\":\"916\"|\"Has an eviction been filed?\":\"No\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"Yes\"|\"Please verify the correct address\":\"127 W 10th street\"}\"",
+   "last_updated": "2023-01-23T16:52:53.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "1310066",
+   "current_status": "resolved",
+   "open_date_time": "2022-12-14T08:13:00.000",
+   "resolved_date": "2023-01-12T00:00:00.000",
+   "days_to_close": "29",
+   "report_source": "Android",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 907 Kansas City 64105",
+   "latitude": "39.101943857779",
+   "longitude": "-94.585066780151",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585066780151,
+     39.101943857779
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Pests\"|\"Is this an apartment complex?\":\"No\"|\"If yes| provide the name of the complex\":\"1\"|\"If yes| provide the unit number\":\"1\"|\"Has an eviction been filed?\":\"No\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"No\"|\"Please verify the correct address\":\"127 w 10th st. kcmo\"}\"",
+   "last_updated": "2023-01-12T14:57:01.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1318629",
+   "workorder_": "195748",
+   "current_status": "resolved",
+   "open_date_time": "2022-12-20T23:47:00.000",
+   "resolved_date": "2022-12-21T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "2 to 4 lights out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St STE 1109 Kansas City 64105",
+   "latitude": "39.1022575281916",
+   "longitude": "-94.5848500728607",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5848500728607,
+     39.1022575281916
+    ]
+   },
+   "last_updated": "2022-12-21T16:23:41.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1330059",
+   "workorder_": "13601840",
+   "current_status": "resolved",
+   "open_date_time": "2022-12-30T18:55:00.000",
+   "resolved_date": "2023-01-11T00:00:00.000",
+   "days_to_close": "12",
+   "report_source": "iOS",
+   "issue_type": "Water Service",
+   "issue_sub_type": "No Water",
+   "department_work_group": "WSD Meter and Field Services",
+   "incident_address": "127 W 10th St STE 1207 Kansas City 64105",
+   "latitude": "39.102039",
+   "longitude": "-94.585126",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585126,
+     39.102039
+    ]
+   },
+   "additional_questions": "{When did you experience the loss of service?\":\"12-30-2022 06:30 PM\"|\"Do you know if others in your area are without water?\":\"1\"}\"",
+   "last_updated": "2023-01-11T12:02:36.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1275292",
+   "current_status": "resolved",
+   "open_date_time": "2022-11-14T16:25:00.000",
+   "resolved_date": "2022-12-05T00:00:00.000",
+   "days_to_close": "21",
+   "report_source": "Android",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Rats",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 907 Kansas City 64105",
+   "latitude": "39.101943857779",
+   "longitude": "-94.585066780151",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585066780151,
+     39.101943857779
+    ]
+   },
+   "additional_questions": "[{caption\":\"Concern\"|\"type\":4|\"sort_order\":1|\"enterdValue\":\"Infestation\"}|{\"caption\":\"Location\"|\"type\":4|\"sort_order\":2|\"enterdValue\":\"Outdoor\"}]\"",
+   "last_updated": "2022-12-05T15:48:59.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "813101",
+   "workorder_": "140656",
+   "current_status": "resolved",
+   "open_date_time": "2021-10-15T18:25:00.000",
+   "resolved_date": "2021-10-20T00:00:00.000",
+   "days_to_close": "5",
+   "report_source": "iOS",
+   "issue_type": "Street Maintenance",
+   "issue_sub_type": "Pothole",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St STE 1109 Kansas City 64105",
+   "latitude": "39.10232",
+   "longitude": "-94.584908",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.584908,
+     39.10232
+    ]
+   },
+   "additional_questions": "{Location\":\"Street\"|\"Number of Potholes\":\"One Pothole\"}\"",
+   "last_updated": "2021-10-20T15:26:12.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1976282",
+   "workorder_": "259571",
+   "current_status": "resolved",
+   "open_date_time": "2024-03-14T08:20:00.000",
+   "resolved_date": "2024-03-21T00:00:00.000",
+   "days_to_close": "7",
+   "report_source": "iOS",
+   "issue_type": "A Pothole",
+   "issue_sub_type": "Pothole in the Street",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St FL 14 Kansas City 64105",
+   "latitude": "39.101867",
+   "longitude": "-94.585482",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585482,
+     39.101867
+    ]
+   },
+   "additional_questions": "{Number of Potholes\":\"One pothole\"}\"",
+   "last_updated": "2024-03-21T18:46:39.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2000919",
+   "workorder_": "261263",
+   "current_status": "resolved",
+   "open_date_time": "2024-03-30T01:25:00.000",
+   "resolved_date": "2024-04-01T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "iOS",
+   "issue_type": "Traffic Signs and Street Markings",
+   "issue_sub_type": "Traffic Sign - Essential",
+   "department_work_group": "PW Signs",
+   "incident_address": "127 W 10th St C-103 Kansas City 64105",
+   "latitude": "39.102296",
+   "longitude": "-94.58549",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58549,
+     39.102296
+    ]
+   },
+   "additional_questions": "{Type of Sign\":\"Stop\"|\"Issue\":\"Damaged\"}\"",
+   "last_updated": "2024-04-01T15:21:54.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "3075249",
+   "current_status": "resolved",
+   "open_date_time": "2026-01-16T09:38:00.000",
+   "resolved_date": "2026-01-20T00:00:00.000",
+   "days_to_close": "4",
+   "report_source": "WEB RAI",
+   "issue_type": "Vehicles and Parking",
+   "issue_sub_type": "Abandoned on Street",
+   "department_work_group": "KCPD Parking Control",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.10209907063582",
+   "longitude": "-94.5851577490028",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851577490028,
+     39.10209907063582
+    ]
+   },
+   "additional_questions": "{Is vehicle damaged?\":\"No\"}\"",
+   "last_updated": "2026-01-20T11:31:43.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1903378",
+   "workorder_": "251368",
+   "current_status": "resolved",
+   "open_date_time": "2024-01-27T08:41:00.000",
+   "resolved_date": "2024-03-21T00:00:00.000",
+   "days_to_close": "54",
+   "report_source": "Android",
+   "issue_type": "A Pothole",
+   "issue_sub_type": "Pothole in the Street",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St STE 302 Kansas City 64105",
+   "latitude": "39.101973669601",
+   "longitude": "-94.58556085825",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58556085825,
+     39.101973669601
+    ]
+   },
+   "additional_questions": "{Number of Potholes\":\"Entire block\"}\"",
+   "last_updated": "2024-03-21T18:47:11.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1615412",
+   "workorder_": "225800",
+   "current_status": "resolved",
+   "open_date_time": "2023-07-17T14:02:00.000",
+   "resolved_date": "2023-07-18T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "iOS",
+   "issue_type": "Trees City Row",
+   "issue_sub_type": "Declining Tree",
+   "department_work_group": "Parks and Recreation - Forestry",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.102396",
+   "longitude": "-94.585197",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585197,
+     39.102396
+    ]
+   },
+   "last_updated": "2023-07-18T15:11:49.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1825756",
+   "current_status": "resolved",
+   "open_date_time": "2023-12-03T07:20:00.000",
+   "resolved_date": "2023-12-04T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "iOS",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 410 Kansas City 64105",
+   "latitude": "39.101979387263",
+   "longitude": "-94.585158180845",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585158180845,
+     39.101979387263
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"12-03-2023 06:00 AM\"|\"Is this an ongoing problem?\":\"0\"|\"Type of noise\":\"Music\"}\"",
+   "last_updated": "2023-12-04T13:03:46.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1903313",
+   "workorder_": "251357",
+   "current_status": "resolved",
+   "open_date_time": "2024-01-27T07:19:00.000",
+   "resolved_date": "2024-01-27T00:00:00.000",
+   "days_to_close": "0",
+   "report_source": "Android",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "5 or more lights out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.10234131",
+   "longitude": "-94.58511628",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58511628,
+     39.10234131
+    ]
+   },
+   "last_updated": "2024-01-27T08:33:00.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1886989",
+   "current_status": "resolved",
+   "open_date_time": "2024-01-19T00:16:00.000",
+   "resolved_date": "2024-01-22T00:00:00.000",
+   "days_to_close": "3",
+   "report_source": "WEB RAI",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 410 Kansas City 64105",
+   "latitude": "39.101979387263",
+   "longitude": "-94.585158180845",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585158180845,
+     39.101979387263
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"01-19-2024 12:15 PM\"|\"Is this an ongoing problem?\":\"No\"|\"Type of noise\":\"Music\"}\"",
+   "last_updated": "2024-01-22T13:10:02.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1877736",
+   "current_status": "resolved",
+   "open_date_time": "2024-01-13T07:29:00.000",
+   "resolved_date": "2024-01-22T00:00:00.000",
+   "days_to_close": "9",
+   "report_source": "WEB RAI",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 409 Kansas City 64105",
+   "latitude": "39.101970444705",
+   "longitude": "-94.585215270319",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585215270319,
+     39.101970444705
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"01-13-2024 06:30 AM\"|\"Is this an ongoing problem?\":\"No\"|\"Type of noise\":\"Music\"}\"",
+   "last_updated": "2024-01-22T13:17:26.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1100772",
+   "workorder_": "174032",
+   "current_status": "resolved",
+   "open_date_time": "2022-06-28T09:40:00.000",
+   "resolved_date": "2022-06-28T00:00:00.000",
+   "days_to_close": "0",
+   "report_source": "Phone Answered",
+   "issue_type": "Traffic Signs and Street Markings",
+   "issue_sub_type": "Pavement Markings",
+   "department_work_group": "PW Signs",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835619",
+   "longitude": "-94.5851735154295",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735154295,
+     39.10206835619
+    ]
+   },
+   "additional_questions": "{Which markings need to be repainted?\":\"Other\"}\"",
+   "last_updated": "2022-06-28T14:41:58.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "1098269",
+   "workorder_": "173803",
+   "current_status": "resolved",
+   "open_date_time": "2022-06-27T07:07:00.000",
+   "resolved_date": "2022-11-10T00:00:00.000",
+   "days_to_close": "136",
+   "report_source": "iOS",
+   "issue_type": "Street Maintenance",
+   "issue_sub_type": "Pothole",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St STE 1109 Kansas City 64105",
+   "latitude": "39.102291",
+   "longitude": "-94.584871",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.584871,
+     39.102291
+    ]
+   },
+   "additional_questions": "[{caption\":\"Number of Potholes\"|\"type\":4|\"sort_order\":1|\"enterdValue\":\"One Pothole\"}|{\"caption\":\"Location\"|\"type\":4|\"sort_order\":2|\"enterdValue\":\"Street\"}]\"",
+   "last_updated": "2022-11-10T12:25:54.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1052832",
+   "current_status": "resolved",
+   "open_date_time": "2022-05-23T15:21:00.000",
+   "resolved_date": "2022-05-24T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "iOS",
+   "issue_type": "Sidewalks and Curbs",
+   "issue_sub_type": "Curb Repair or Replacement",
+   "department_work_group": "PW Sidewalks",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10207",
+   "longitude": "-94.585175",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585175,
+     39.10207
+    ]
+   },
+   "additional_questions": "[{caption\":\"Was this damaged by a City vehicle (snowplow| etc)?\"|\"type\":1|\"sort_order\":1|\"enterdValue\":\"0\"}]\"",
+   "last_updated": "2022-05-24T15:53:02.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "994781",
+   "workorder_": "160829",
+   "current_status": "resolved",
+   "open_date_time": "2022-04-07T17:39:00.000",
+   "resolved_date": "2022-10-06T00:00:00.000",
+   "days_to_close": "182",
+   "report_source": "iOS",
+   "issue_type": "Street Maintenance",
+   "issue_sub_type": "Pothole",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10207",
+   "longitude": "-94.585175",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585175,
+     39.10207
+    ]
+   },
+   "additional_questions": "[{caption\":\"Number of Potholes\"|\"type\":4|\"sort_order\":1|\"enterdValue\":\"One Pothole\"}|{\"caption\":\"Location\"|\"type\":4|\"sort_order\":2|\"enterdValue\":\"Street\"}]\"",
+   "last_updated": "2022-10-06T09:26:44.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "989904",
+   "workorder_": "160176",
+   "current_status": "resolved",
+   "open_date_time": "2022-04-04T18:41:00.000",
+   "resolved_date": "2022-04-28T00:00:00.000",
+   "days_to_close": "24",
+   "report_source": "iOS",
+   "issue_type": "Street Maintenance",
+   "issue_sub_type": "Pothole",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St STE 1109 Kansas City 64105",
+   "latitude": "39.102242",
+   "longitude": "-94.585028",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585028,
+     39.102242
+    ]
+   },
+   "additional_questions": "[{caption\":\"Number of Potholes\"|\"type\":4|\"sort_order\":1|\"enterdValue\":\"One Pothole\"}|{\"caption\":\"Location\"|\"type\":4|\"sort_order\":2|\"enterdValue\":\"Street\"}]\"",
+   "last_updated": "2022-04-29T09:24:27.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2178536",
+   "workorder_": "275656",
+   "current_status": "resolved",
+   "open_date_time": "2024-07-12T00:48:00.000",
+   "resolved_date": "2024-07-12T00:00:00.000",
+   "days_to_close": "0",
+   "report_source": "Android",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "2 to 4 lights out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.102351713832",
+   "longitude": "-94.585258103907",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585258103907,
+     39.102351713832
+    ]
+   },
+   "last_updated": "2024-07-12T14:06:40.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "945908",
+   "current_status": "resolved",
+   "open_date_time": "2022-02-27T10:46:00.000",
+   "resolved_date": "2022-03-02T00:00:00.000",
+   "days_to_close": "3",
+   "report_source": "WEB RAI",
+   "issue_type": "Right-of-Way / Inspections",
+   "issue_sub_type": "Street Plates",
+   "department_work_group": "PW Permits",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835619",
+   "longitude": "-94.58517351543",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58517351543,
+     39.10206835619
+    ]
+   },
+   "additional_questions": "{What is the issue?\":\"Plate Not Covering Hole|Open Hole\"}\"",
+   "last_updated": "2022-03-02T13:50:19.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2152146",
+   "current_status": "resolved",
+   "open_date_time": "2024-06-27T11:21:00.000",
+   "resolved_date": "2024-07-10T00:00:00.000",
+   "days_to_close": "13",
+   "report_source": "Phone Answered",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Swimming Pool/Aquatic Facility",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813",
+   "longitude": "-94.585173513504",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585173513504,
+     39.10206835813
+    ]
+   },
+   "additional_questions": "{Name of Facility\":\"Library Loft\"|\"When did you visit?\":\"06-24-2024 11:00 PM\"|\"Issue Observed\":\"Cleanliness\"|\"Type of facility\":\"Hot tub\"}\"",
+   "last_updated": "2024-07-10T10:17:30.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "3075292",
+   "current_status": "resolved",
+   "open_date_time": "2026-01-16T10:03:00.000",
+   "resolved_date": "2026-01-20T00:00:00.000",
+   "days_to_close": "4",
+   "report_source": "Phone Answered",
+   "issue_type": "Vehicles and Parking",
+   "issue_sub_type": "Abandoned on Street",
+   "department_work_group": "KCPD Parking Control",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "additional_questions": "{Is vehicle damaged?\":\"Yes\"}\"",
+   "last_updated": "2026-01-20T11:32:07.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "656115",
+   "current_status": "resolved",
+   "open_date_time": "2021-06-09T23:29:00.000",
+   "resolved_date": "2021-06-10T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "iOS",
+   "issue_type": "Right-of-Way / Inspections",
+   "issue_sub_type": "Street Utility/Contractor Work Site",
+   "department_work_group": "PW Permits",
+   "incident_address": "127 W 10th St, C-103 Kansas City 64105",
+   "latitude": "39.102288",
+   "longitude": "-94.585302",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585302,
+     39.102288
+    ]
+   },
+   "additional_questions": "{Problem\":\"Cones\\/Signage Issue\"}\"",
+   "last_updated": "2021-06-10T11:45:56.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1140521",
+   "current_status": "resolved",
+   "open_date_time": "2022-07-28T11:26:00.000",
+   "resolved_date": "2022-07-28T00:00:00.000",
+   "days_to_close": "0",
+   "report_source": "Android",
+   "issue_type": "Sidewalks and Curbs",
+   "issue_sub_type": "Curb Repair or Replacement",
+   "department_work_group": "PW Sidewalks",
+   "incident_address": "127 W 10th St STE 1109 Kansas City 64105",
+   "latitude": "39.102220582409",
+   "longitude": "-94.58488997072",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58488997072,
+     39.102220582409
+    ]
+   },
+   "additional_questions": "[{caption\":\"Was this damaged by a City vehicle (snowplow| etc)?\"|\"type\":1|\"sort_order\":1|\"enterdValue\":\"0\"}]\"",
+   "last_updated": "2023-11-09T13:53:20.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2186813",
+   "workorder_": "276331",
+   "current_status": "canceled",
+   "open_date_time": "2024-07-16T20:09:00.000",
+   "resolved_date": "2024-07-16T00:00:00.000",
+   "days_to_close": "0",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "1 light out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "last_updated": "2024-07-16T22:19:25.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "567549",
+   "workorder_": "113875",
+   "current_status": "resolved",
+   "open_date_time": "2021-03-30T16:50:00.000",
+   "resolved_date": "2021-05-10T00:00:00.000",
+   "days_to_close": "41",
+   "report_source": "iOS",
+   "issue_type": "Street Maintenance",
+   "issue_sub_type": "Pothole",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St, STE 1109 Kansas City 64105",
+   "latitude": "39.102268",
+   "longitude": "-94.584867",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.584867,
+     39.102268
+    ]
+   },
+   "additional_questions": "{Location\":\"Street\"|\"Number of Potholes\":\"One Pothole\"}\"",
+   "last_updated": "2021-06-01T16:30:23.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1789355",
+   "current_status": "resolved",
+   "open_date_time": "2023-11-04T01:13:00.000",
+   "resolved_date": "2023-11-13T00:00:00.000",
+   "days_to_close": "9",
+   "report_source": "WEB RAI",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 410 Kansas City 64105",
+   "latitude": "39.101979387263",
+   "longitude": "-94.585158180845",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585158180845,
+     39.101979387263
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"11-04-2023 01:00 AM\"|\"Is this an ongoing problem?\":\"Yes\"|\"Type of noise\":\"Music\"}\"",
+   "last_updated": "2023-11-13T18:07:56.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1936896",
+   "current_status": "resolved",
+   "open_date_time": "2024-02-17T18:09:00.000",
+   "resolved_date": "2024-05-29T00:00:00.000",
+   "days_to_close": "102",
+   "report_source": "WEB RAI",
+   "issue_type": "Sidewalks and Curbs",
+   "issue_sub_type": "Obstruction",
+   "department_work_group": "PW Permits",
+   "incident_address": "127 W 10th St C-103 Kansas City 64105",
+   "latitude": "39.102068319188",
+   "longitude": "-94.585226803129",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585226803129,
+     39.102068319188
+    ]
+   },
+   "additional_questions": "{What is the obstruction?\":\"Other\"|\"Where is the problem?\":\"Sidewalk\"}\"",
+   "last_updated": "2024-05-29T14:11:29.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1749602",
+   "current_status": "resolved",
+   "open_date_time": "2023-10-09T09:48:00.000",
+   "resolved_date": "2023-10-13T00:00:00.000",
+   "days_to_close": "4",
+   "report_source": "iOS",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 410 Kansas City 64105",
+   "latitude": "39.101979387263",
+   "longitude": "-94.585158180845",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585158180845,
+     39.101979387263
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"10-06-2023 02:45 AM\"|\"Is this an ongoing problem?\":\"1\"|\"Type of noise\":\"Music\"}\"",
+   "last_updated": "2023-10-16T07:52:05.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1706085",
+   "current_status": "resolved",
+   "open_date_time": "2023-09-10T11:21:00.000",
+   "resolved_date": "2023-10-11T00:00:00.000",
+   "days_to_close": "31",
+   "report_source": "Android",
+   "issue_type": "Right-of-Way / Inspections",
+   "issue_sub_type": "Obstruction",
+   "department_work_group": "PW Permits",
+   "incident_address": "127 W 10th St STE 1109 Kansas City 64105",
+   "latitude": "39.102068435947",
+   "longitude": "-94.585066925786",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585066925786,
+     39.102068435947
+    ]
+   },
+   "additional_questions": "{What is the obstruction?\":\"Traffic Control Signs\"|\"Where is the problem?\":\"Sidewalk\"}\"",
+   "last_updated": "2023-10-25T09:04:33.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1780157",
+   "current_status": "resolved",
+   "open_date_time": "2023-10-28T22:58:00.000",
+   "resolved_date": "2023-11-02T00:00:00.000",
+   "days_to_close": "5",
+   "report_source": "WEB RAI",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 410 Kansas City 64105",
+   "latitude": "39.101979387263",
+   "longitude": "-94.585158180845",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585158180845,
+     39.101979387263
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"10-28-2023 10:50 PM\"|\"Is this an ongoing problem?\":\"Yes\"|\"Type of noise\":\"Music\"}\"",
+   "last_updated": "2023-11-02T15:43:20.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1789401",
+   "current_status": "resolved",
+   "open_date_time": "2023-11-04T08:12:00.000",
+   "resolved_date": "2023-11-13T00:00:00.000",
+   "days_to_close": "9",
+   "report_source": "iOS",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St STE 410 Kansas City 64105",
+   "latitude": "39.101979387263",
+   "longitude": "-94.585158180845",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585158180845,
+     39.101979387263
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"11-04-2023 06:50 AM\"|\"Is this an ongoing problem?\":\"1\"|\"Type of noise\":\"Music\"}\"",
+   "last_updated": "2023-11-13T15:43:55.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1705396",
+   "current_status": "resolved",
+   "open_date_time": "2023-09-09T11:48:00.000",
+   "resolved_date": "2023-09-27T00:00:00.000",
+   "days_to_close": "18",
+   "report_source": "Android",
+   "issue_type": "Right-of-Way / Inspections",
+   "issue_sub_type": "Obstruction",
+   "department_work_group": "PW Permits",
+   "incident_address": "127 W 10th St FL 1 Kansas City 64105",
+   "latitude": "39.102084741375",
+   "longitude": "-94.585191375482",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585191375482,
+     39.102084741375
+    ]
+   },
+   "additional_questions": "{What is the obstruction?\":\"Traffic Control Signs\"|\"Where is the problem?\":\"Sidewalk\"}\"",
+   "last_updated": "2023-10-25T09:04:33.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1626588",
+   "workorder_": "13703482",
+   "current_status": "closed",
+   "open_date_time": "2023-07-21T22:30:00.000",
+   "resolved_date": "2023-07-24T00:00:00.000",
+   "days_to_close": "3",
+   "report_source": "iOS",
+   "issue_type": "Water Service",
+   "issue_sub_type": "No Water",
+   "department_work_group": "WSD Meter and Field Services",
+   "incident_address": "127 W 10th St FL 3 Kansas City 64105",
+   "latitude": "39.102075",
+   "longitude": "-94.585159",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585159,
+     39.102075
+    ]
+   },
+   "additional_questions": "{When did you experience the loss of service?\":\"07-21-2023 09:01 PM\"|\"Do you know if others in your area are without water?\":\"1\"}\"",
+   "last_updated": "2023-07-24T11:55:41.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1645113",
+   "current_status": "resolved",
+   "open_date_time": "2023-08-02T10:12:00.000",
+   "resolved_date": "2023-08-03T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "iOS",
+   "issue_type": "Sidewalks and Curbs",
+   "issue_sub_type": "Curb Repair or Replacement",
+   "department_work_group": "PW Sidewalks",
+   "incident_address": "127 W 10th St C-103 Kansas City 64105",
+   "latitude": "39.102068319188",
+   "longitude": "-94.585226803129",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585226803129,
+     39.102068319188
+    ]
+   },
+   "additional_questions": "{Was this damaged by a City vehicle (snowplow| etc)?\":\"0\"}\"",
+   "last_updated": "2023-11-09T13:53:20.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1672391",
+   "current_status": "resolved",
+   "open_date_time": "2023-08-19T17:30:00.000",
+   "resolved_date": "2023-08-31T00:00:00.000",
+   "days_to_close": "12",
+   "report_source": "WEB RAI",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St Kansas City 64105",
+   "latitude": "39.102099070636",
+   "longitude": "-94.585157749003",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585157749003,
+     39.102099070636
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Other\"|\"Is this an apartment complex?\":\"No\"|\"If yes| provide the name of the complex\":\"1\"|\"If yes| provide the unit number\":\"1\"|\"Has an eviction been filed?\":\"No\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"Yes\"|\"Please verify the correct address\":\"127 W 10th St\"}\"",
+   "last_updated": "2023-08-31T18:49:41.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1645111",
+   "current_status": "resolved",
+   "open_date_time": "2023-08-02T10:11:00.000",
+   "resolved_date": "2023-08-03T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "iOS",
+   "issue_type": "Sidewalks and Curbs",
+   "issue_sub_type": "Curb Repair or Replacement",
+   "department_work_group": "PW Sidewalks",
+   "incident_address": "127 W 10th St C-103 Kansas City 64105",
+   "latitude": "39.102068319188",
+   "longitude": "-94.585226803129",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585226803129,
+     39.102068319188
+    ]
+   },
+   "additional_questions": "{Was this damaged by a City vehicle (snowplow| etc)?\":\"0\"}\"",
+   "last_updated": "2023-11-09T13:53:20.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "1379169",
+   "workorder_": "200789",
+   "current_status": "resolved",
+   "open_date_time": "2023-02-07T12:04:00.000",
+   "resolved_date": "2023-03-01T00:00:00.000",
+   "days_to_close": "22",
+   "report_source": "Android",
+   "issue_type": "Vehicles and Parking",
+   "issue_sub_type": "Parking Meter",
+   "department_work_group": "PW Parking",
+   "incident_address": "127 W 10th St STE 302 Kansas City 64105",
+   "latitude": "39.101985268631",
+   "longitude": "-94.585226703985",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585226703985,
+     39.101985268631
+    ]
+   },
+   "additional_questions": "[{caption\":\"Issue\"|\"type\":4|\"sort_order\":1|\"enterdValue\":\"Other\"}|{\"caption\":\"Side of Street\"|\"type\":4|\"sort_order\":2|\"enterdValue\":\"Unsure\"}|{\"caption\":\"When was issue observed?\"|\"type\":6|\"sort_order\":3|\"enterdValue\":\"02-07-2023\"}|{\"caption\":\"Parking Meter ID\"|\"type\":3|\"sort_order\":4|\"enterdValue\":\"63120-10\"}]\"",
+   "last_updated": "2023-03-01T09:52:05.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "896177",
+   "current_status": "resolved",
+   "open_date_time": "2022-01-10T08:49:00.000",
+   "resolved_date": "2022-01-11T00:00:00.000",
+   "days_to_close": "1",
+   "report_source": "Phone Voicemail",
+   "issue_type": "Health Code Violations",
+   "issue_sub_type": "Noise",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813",
+   "longitude": "-94.585173513504",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.585173513504,
+     39.10206835813
+    ]
+   },
+   "additional_questions": "{When did this occur?\":\"09-28-2021 05:15 AM\"|\"Is this an ongoing problem?\":\"No\"|\"Type of noise\":\"Trash collection\"}\"",
+   "last_updated": "2022-01-11T09:21:58.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "1381370",
+   "workorder_": "200990",
+   "current_status": "resolved",
+   "open_date_time": "2023-02-08T17:43:00.000",
+   "resolved_date": "2023-02-08T00:00:00.000",
+   "days_to_close": "0",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "5 or more lights out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835619",
+   "longitude": "-94.58517351543",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58517351543,
+     39.10206835619
+    ]
+   },
+   "last_updated": "2023-02-08T19:45:36.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2251580",
+   "workorder_": "280853",
+   "current_status": "resolved",
+   "open_date_time": "2024-08-21T04:28:00.000",
+   "resolved_date": "2024-08-27T00:00:00.000",
+   "days_to_close": "6",
+   "report_source": "WEB RAI",
+   "issue_type": "A Pothole",
+   "issue_sub_type": "Pothole in the Street",
+   "department_work_group": "PW Streets",
+   "incident_address": "127 W 10th St FL 14 Kansas City 64105",
+   "latitude": "39.10194375",
+   "longitude": "-94.58522665",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58522665,
+     39.10194375
+    ]
+   },
+   "additional_questions": "{Number of Potholes\":\"Multiple pothole\"}\"",
+   "last_updated": "2024-08-27T09:25:00.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "3455520",
+   "workorder_": "NAS-2026-12821",
+   "current_status": "received",
+   "open_date_time": "2026-10-06T10:30:00.000",
+   "days_to_close": "6",
+   "report_source": "Phone Voicemail",
+   "issue_type": "Animal Services",
+   "issue_sub_type": "Stray Confined",
+   "department_work_group": "Animal Services",
+   "incident_address": "127 W 10th St 9TH N Kansas City 64105",
+   "latitude": "39.1019438054494",
+   "longitude": "-94.5851467146085",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851467146085,
+     39.1019438054494
+    ]
+   },
+   "additional_questions": "{Description of the animal(s)\":\"medium black mutt collar with no tag\"|\"Address or Intersection where animal was last seen\":\"127 W 10th St\"}\"",
+   "last_updated": "2026-10-06T11:48:18.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "2346508",
+   "current_status": "resolved",
+   "open_date_time": "2024-10-14T12:43:00.000",
+   "resolved_date": "2024-10-16T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property - Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Mold\"|\"Is this an apartment complex?\":\"YES\"|\"If yes| provide the name of the complex\":\"Board of Trade Lofts\"|\"If yes| provide the unit number\":\"610\"|\"Has an eviction been filed?\":\"NO\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"YES\"|\"Please verify the correct address\":\"127 West 10th St\"}\"",
+   "last_updated": "2024-10-16T09:31:13.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "2423570",
+   "workorder_": "290211",
+   "current_status": "resolved",
+   "open_date_time": "2024-11-30T23:10:00.000",
+   "resolved_date": "2024-12-02T00:00:00.000",
+   "days_to_close": "2",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "1 light out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St STE 1001 Kansas City 64105",
+   "latitude": "39.102050525855915",
+   "longitude": "-94.5852153667268",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5852153667268,
+     39.102050525855915
+    ]
+   },
+   "last_updated": "2024-12-16T12:46:46.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "3467127",
+   "current_status": "resolved",
+   "open_date_time": "2026-10-14T12:16:00.000",
+   "resolved_date": "2026-11-09T00:00:00.000",
+   "days_to_close": "26",
+   "report_source": "Phone Answered",
+   "issue_type": "Healthy Homes",
+   "issue_sub_type": "Rental Property  Healthy Homes Rental Inspection",
+   "department_work_group": "Health Environmental Services",
+   "incident_address": "127 W 10th St C-201 Kansas City 64105",
+   "latitude": "39.1020149440483",
+   "longitude": "-94.5852039004497",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5852039004497,
+     39.1020149440483
+    ]
+   },
+   "additional_questions": "{What issues are the inside the home?\":\"Kitchen or Bathroom| Heating or Ventilation| Water| Pests| Mold\"|\"Is this an apartment complex?\":\"YES\"|\"If yes| provide the name of the complex\":\"KC Loft Central\"|\"If yes| provide the unit number\":\"702\"|\"Please provide contact information for the property management\":\"1\"|\"Is the property management aware of this issue?\":\"YES\"|\"Please verify the correct address\":\"127 W 10th St| Apt 702| KCMO 64105\"}\"",
+   "last_updated": "2026-11-09T09:37:51.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "2396700",
+   "workorder_": "288913",
+   "current_status": "resolved",
+   "open_date_time": "2024-11-13T13:58:00.000",
+   "resolved_date": "2024-12-16T00:00:00.000",
+   "days_to_close": "33",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "1 light out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "last_updated": "2024-12-16T12:42:35.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "3259932",
+   "current_status": "resolved",
+   "open_date_time": "2026-06-02T13:07:00.000",
+   "resolved_date": "2026-09-02T00:00:00.000",
+   "days_to_close": "92",
+   "report_source": "iOS",
+   "issue_type": "Illegal Dumping",
+   "issue_sub_type": "Dumping in the Alley",
+   "department_work_group": "PW Solid Waste",
+   "incident_address": "127 W 10th St STE 907 Kansas City 64105",
+   "latitude": "39.1019438638011",
+   "longitude": "-94.5850667760772",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5850667760772,
+     39.1019438638011
+    ]
+   },
+   "additional_questions": "{Please select items that were dumped\":\"Other\"|\"Did you see the dumping occur?\":\"NO\"}\"",
+   "last_updated": "2026-09-02T08:35:00.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2216336",
+   "workorder_": "NPD-2024-10498",
+   "current_status": "resolved",
+   "open_date_time": "2024-08-01T14:12:00.000",
+   "resolved_date": "2024-08-21T00:00:00.000",
+   "days_to_close": "20",
+   "report_source": "iOS",
+   "issue_type": "Property Violations",
+   "issue_sub_type": "Other Property Maintenance Issues",
+   "department_work_group": "NHS Preservation",
+   "incident_address": "127 W 10th St STE 907 Kansas City 64105",
+   "latitude": "39.101741",
+   "longitude": "-94.58486",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58486,
+     39.101741
+    ]
+   },
+   "additional_questions": "{Is this private property (not owned by the City| Land Bank| or Homesteading Authority)?\":\"1\"|\"Please describe the property issues at this location\":\"The back door to my apartment buildong which is a emergency fire exit is being partially blocked by dumpsters placed there.\"}\"",
+   "last_updated": "2024-08-21T16:36:50.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2426567",
+   "workorder_": "290307",
+   "current_status": "resolved",
+   "open_date_time": "2024-12-02T18:00:00.000",
+   "resolved_date": "2024-12-16T00:00:00.000",
+   "days_to_close": "14",
+   "report_source": "WEB RAI",
+   "issue_type": "Streetlights",
+   "issue_sub_type": "2 to 4 lights out",
+   "department_work_group": "PW Streetlights",
+   "incident_address": "127 W 10th St C-201 Kansas City 64105",
+   "latitude": "39.10201494404839",
+   "longitude": "-94.5852039004497",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5852039004497,
+     39.10201494404839
+    ]
+   },
+   "last_updated": "2024-12-16T12:37:33.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  },
+  {
+   "reported_issue": "2353278",
+   "workorder_": "291480",
+   "current_status": "resolved",
+   "open_date_time": "2024-10-17T14:25:00.000",
+   "resolved_date": "2025-02-05T00:00:00.000",
+   "days_to_close": "111",
+   "report_source": "Phone Answered",
+   "issue_type": "Traffic Calming or Concerns",
+   "issue_sub_type": "Request Traffic Calming",
+   "department_work_group": "PW Traffic Study Group",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.5851735135041",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.5851735135041,
+     39.10206835813023
+    ]
+   },
+   "additional_questions": "{Please describe the location and reason for the traffic calming request.\":\"People are doing donuts in cars at this intersection.\"}\"",
+   "last_updated": "2025-02-05T10:49:17.000",
+   "council_district": "4",
+   "source_category": "Staff (Internal)"
+  },
+  {
+   "reported_issue": "2809266",
+   "current_status": "new",
+   "open_date_time": "2025-06-27T14:19:00.000",
+   "days_to_close": "49",
+   "report_source": "WEB RAI",
+   "issue_type": "Graffiti",
+   "issue_sub_type": "Public Property",
+   "department_work_group": "Abatement Contractor",
+   "incident_address": "127 W 10th St C-101 Kansas City 64105",
+   "latitude": "39.10206835813023",
+   "longitude": "-94.58517351350412",
+   "lat_long": {
+    "type": "Point",
+    "coordinates": [
+     -94.58517351350412,
+     39.10206835813023
+    ]
+   },
+   "additional_questions": "{Does the graffiti contain hate speech or obscenities?\":\"NO\"}\"",
+   "last_updated": "2025-06-27T14:19:58.000",
+   "council_district": "4",
+   "source_category": "Public (External)"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "_meta": {
+  "dataset_id": "4cef-rqti",
+  "dataset_url": "https://data.kcmo.org/d/4cef-rqti",
+  "api_url": "https://data.kcmo.org/resource/4cef-rqti.json?%24limit=50000&%24select=min%28incident_date%29+as+min_date%2Cmax%28incident_date%29+as+max_date%2Ccount%28%2A%29+as+n",
+  "where": null,
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:47:43.372462+00:00",
+  "row_count": 1
+ },
+ "rows": [
+  {
+   "min_date": "2026-01-01T00:00:37.000",
+   "max_date": "2026-11-05T04:33:48.000",
+   "n": "162097"
+  }
+ ]
+}

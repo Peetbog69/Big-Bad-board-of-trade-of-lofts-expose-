@@ -1,0 +1,110 @@
+{
+ "_meta": {
+  "dataset_id": "4cef-rqti",
+  "dataset_url": "https://data.kcmo.org/d/4cef-rqti",
+  "api_url": "https://data.kcmo.org/resource/4cef-rqti.json?%24limit=50000&%24where=upper%28location%29+like+%27%25W+10TH+ST+%2F+CENTRAL+ST%25%27",
+  "where": "upper(location) like '%W 10TH ST / CENTRAL ST%'",
+  "q": null,
+  "fetched_at_utc": "2026-12-06T18:41:58.239568+00:00",
+  "row_count": 7,
+  "note": "Public Socrata SoQL extract; see dataset metadata for update cadence."
+ },
+ "rows": [
+  {
+   "incident_number": "260004960",
+   "incident_date": "2026-01-03T00:39:29.000",
+   "incident_dispatch_time": "2026-01-03T00:41:10.000",
+   "officer_arrival_time": "2026-01-03T00:43:28.000",
+   "call_close_time": "2026-01-03T01:25:16.000",
+   "location": "W 10TH ST / CENTRAL ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "DISTURBANCE",
+   "disposition": "HBO",
+   "priority": "2"
+  },
+  {
+   "incident_number": "260077998",
+   "incident_date": "2026-02-01T02:00:35.000",
+   "incident_dispatch_time": "2026-02-01T02:36:43.000",
+   "officer_arrival_time": "2026-02-01T02:43:24.000",
+   "call_close_time": "2026-02-01T02:53:51.000",
+   "location": "W 10TH ST / CENTRAL ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "ACCIDENT",
+   "subtype": "NON-INJURY",
+   "disposition": "REPT",
+   "priority": "3"
+  },
+  {
+   "incident_number": "260151967",
+   "incident_date": "2026-03-01T12:58:19.000",
+   "incident_dispatch_time": "2026-03-01T13:13:55.000",
+   "officer_arrival_time": "2026-03-01T13:14:51.000",
+   "call_close_time": "2026-03-01T14:03:54.000",
+   "location": "W 10TH ST / CENTRAL ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "WELFARE CHECK",
+   "disposition": "HBO",
+   "priority": "3"
+  },
+  {
+   "incident_number": "260650167",
+   "incident_date": "2026-09-03T08:33:51.000",
+   "incident_dispatch_time": "2026-09-03T08:35:03.000",
+   "officer_arrival_time": "2026-09-03T08:54:17.000",
+   "call_close_time": "2026-09-03T09:18:36.000",
+   "location": "W 10TH ST / CENTRAL ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "AUTO",
+   "subtype": "ILLEGALLY PARKED AUTO",
+   "disposition": "TKT",
+   "priority": "4"
+  },
+  {
+   "incident_number": "260671059",
+   "incident_date": "2026-09-11T08:41:24.000",
+   "incident_dispatch_time": "2026-09-11T09:18:21.000",
+   "officer_arrival_time": "2026-09-11T10:38:45.000",
+   "call_close_time": "2026-09-11T10:48:01.000",
+   "location": "W 10TH ST / CENTRAL ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "AUTO",
+   "subtype": "ILLEGALLY PARKED AUTO",
+   "disposition": "TKT",
+   "priority": "5"
+  },
+  {
+   "incident_number": "260722857",
+   "incident_date": "2026-10-01T08:02:09.000",
+   "incident_dispatch_time": "2026-10-01T08:15:15.000",
+   "officer_arrival_time": "2026-10-01T08:36:46.000",
+   "call_close_time": "2026-10-01T08:43:48.000",
+   "location": "W 10TH ST / CENTRAL ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "AUTO",
+   "subtype": "ILLEGALLY PARKED AUTO",
+   "disposition": "ABAN",
+   "priority": "5"
+  },
+  {
+   "incident_number": "260744497",
+   "incident_date": "2026-10-09T14:44:31.000",
+   "incident_dispatch_time": "2026-10-09T14:47:19.000",
+   "officer_arrival_time": "2026-10-09T15:21:41.000",
+   "call_close_time": "2026-10-09T16:07:47.000",
+   "location": "W 10TH ST / CENTRAL ST",
+   "division": "CPD",
+   "beat": "112",
+   "type_description": "AUTO",
+   "subtype": "ILLEGALLY PARKED AUTO",
+   "disposition": "ABAN",
+   "priority": "5"
+  }
+ ]
+}
