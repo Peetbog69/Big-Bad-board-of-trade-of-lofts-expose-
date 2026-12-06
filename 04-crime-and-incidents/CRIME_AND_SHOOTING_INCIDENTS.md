@@ -162,131 +162,131 @@ KCPD's public statement that the 2026-10-15 homicide victim was to be relocated 
 
 | Reported | Report # | Address | Offense | Firearm | Involvement | Dataset |
 |---|---|---|---|---|---|---|
-| 2020-02-24 | KC20014085 | W 10TH ST and WYANDOTTE ST | Property Damage |  | VIC | 2020 |
-| 2020-02-24 | KC20014076 | W 10TH ST and CENTRAL ST | Property Damage |  | VIC | 2020 |
-| 2020-02-17 | KC20012067 | W 10TH ST and WYANDOTTE ST | Property Damage |  | VIC | 2020 |
-| 2020-06-20 | KC20040708 | W 10TH ST and CENTRAL ST | Stolen Auto |  | CMP VIC | 2020 |
-| 2020-06-20 | KC20040929 | W 10TH ST and WYANDOTTE ST | Assault (Non-Aggravated) |  | VIC | 2020 |
-| 2020-08-15 | KC20054979 | W 10TH ST and WYANDOTTE ST | Assault (Non-Aggravated) |  | SUS | 2020 |
-| 2020-08-17 | KC20055530 | W 10TH ST and CENTRAL ST | Stolen Auto |  | VIC | 2020 |
-| 2020-09-30 | KC20066944 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | 2020 |
-| 2020-09-02 | KC20059900 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | 2020 |
+| 2020-02-24 | KC20014085 | W 10TH ST and WYANDOTTE ST | Property Damage | False | VIC | 2020 |
+| 2020-02-24 | KC20014076 | W 10TH ST and CENTRAL ST | Property Damage | False | VIC | 2020 |
+| 2020-02-17 | KC20012067 | W 10TH ST and WYANDOTTE ST | Property Damage | False | VIC | 2020 |
+| 2020-06-20 | KC20040708 | W 10TH ST and CENTRAL ST | Stolen Auto | False | CMP VIC | 2020 |
+| 2020-06-20 | KC20040929 | W 10TH ST and WYANDOTTE ST | Assault (Non-Aggravated) | False | VIC | 2020 |
+| 2020-08-15 | KC20054979 | W 10TH ST and WYANDOTTE ST | Assault (Non-Aggravated) | False | SUS | 2020 |
+| 2020-08-17 | KC20055530 | W 10TH ST and CENTRAL ST | Stolen Auto | False | VIC | 2020 |
+| 2020-09-30 | KC20066944 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | 2020 |
+| 2020-09-02 | KC20059900 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | 2020 |
 | 2021-03-16 | KC21016945 | W 10TH ST and CENTRAL ST | Stealing from Auto (Theft from Auto) | — | VIC | 2021 |
 | 2021-04-09 | KC21022433 | W 10TH ST and CENTRAL ST | Recovered Property | — | VIC | 2021 |
 | 2021-03-24 | KC21018740 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | — | VIC | 2021 |
-| 2021-11-28 | KC22600974 | W 10TH ST and WYANDOTTE ST | Stealing - Other |  | CMP VIC | 2022 |
-| 2022-05-07 | KC22030271 | W 10TH ST and CENTRAL ST | Property Damage |  | VIC | 2022 |
-| 2022-05-24 | KC22034460 | W 10TH ST and CENTRAL ST | Property Damage |  | VIC | 2022 |
-| 2022-12-17 | KC22084206 | W 10TH ST and WYANDOTTE ST | Alcohol Influence Report |  | ARR CHA SUS | 2022 |
-| 2022-12-28 | KC22086365 | W 10TH ST and CENTRAL ST | Stealing from Auto (Auto Part or Accessory) |  | VIC | 2022 |
-| 2023-05-15 | KC23030480 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC A02 | 2023 |
-| 2023-03-28 | KC23018989 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Auto Part or Accessory) |  | VIC | 2023 |
-| 2023-06-22 | KC23040286 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2023 |
-| 2023-06-04 | KC23035521 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2023 |
-| 2023-07-30 | KC23050346 | W 10TH ST and CENTRAL ST | Possession of Drug Paraphernalia |  | ARR CHA SUS | 2023 |
-| 2023-07-22 | KC23048249 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | 2023 |
-| 2023-10-13 | KC23070178 | W 10TH ST and WYANDOTTE ST | Property Damage |  | VIC | 2023 |
-| 2023-08-16 | KC23055383 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2023 |
-| 2023-10-02 | KC23067530 | W 10TH ST and CENTRAL ST | Stealing from Auto (Theft from Auto) |  | VIC | 2023 |
-| 2023-11-06 | KC23075963 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | 2023 |
-| 2023-12-02 | KC23081890 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2023 |
-| 2023-07-21 | KC23604897 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | CMP VIC | 2023 |
-| 2024-02-16 | KC24010359 | W 10TH ST and CENTRAL ST | Stolen Auto |  | VIC | 2024 |
-| 2024-05-18 | KC24031741 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2024 |
-| 2024-06-16 | KC24039093 | W 10TH ST and CENTRAL ST | Stolen Auto |  | VIC A02 | 2024 |
-| 2024-06-09 | KC24037356 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2024 |
-| 2024-07-22 | KC24056955 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2024 |
-| 2024-07-30 | KC24058925 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC A01 | 2024 |
-| 2024-10-12 | KC24077306 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2024 |
-| 2024-09-24 | KC24072850 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2024 |
-| 2024-10-14 | KC24077739 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2024 |
-| 2024-10-24 | KC24080206 | W 10TH ST and WYANDOTTE ST | Assault (Aggravated) |  | SUS | 2024 |
-| 2024-10-10 | KC24076667 | W 10TH ST and CENTRAL ST | Property Damage |  | VIC | 2024 |
-| 2024-10-07 | KC24076067 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | 2024 |
-| 2025-01-03 | KC25000579 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2025 |
-| 2025-04-23 | KC25024913 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | 2025 |
-| 2025-06-02 | KC25034394 | W 10TH ST and WYANDOTTE ST | Burning or Exploding |  | VIC | 2025 |
-| 2025-10-23 | KC25067732 | W 10TH ST and CENTRAL ST | Outside State Warrant Arrest |  | ARR CHA SUS | 2025 |
-| 2025-10-21 | KC25067203 | W 10TH ST and WYANDOTTE ST | Obstructing and Resisting an Officer |  | ARR CHA SUS | 2025 |
-| 2025-11-18 | KC25073576 | W 10TH ST and WYANDOTTE ST | Alcohol Influence Report |  | ARR CHA SUS | 2025 |
-| 2025-10-22 | KC25067445 | W 10TH ST and CENTRAL ST | Property Damage |  | SUS | 2025 |
-| 2025-10-21 | KC25607497 | W 10TH ST and WYANDOTTE ST | Property Damage |  | CMP VIC | 2025 |
-| 2026-05-16 | KC26028628 | W 10TH ST and WYANDOTTE ST | Vehicular - Injury |  | ARR CHA SUS VDR | 2026 |
-| 2026-05-09 | KC26027291 | W 10TH ST and WYANDOTTE ST | Property Damage |  | VIC | 2026 |
-| 2026-06-16 | KC26035690 | W 10TH ST and WYANDOTTE ST | Assault (Non-Aggravated) |  | VIC OTH | 2026 |
-| 2026-08-12 | KC26048583 | W 10TH ST and WYANDOTTE ST | Property Damage |  | SUS | 2026 |
-| 2026-10-17 | KC26063388 | W 10TH ST and WYANDOTTE ST | Possession of Drug Paraphernalia |  | ARR CHA SUS | 2026 |
-| 2021-03-16 | KC21016945 | W 10TH ST and CENTRAL ST | Stealing from Auto (Theft from Auto) |  | VIC | combined_2019_2024 |
-| 2021-04-09 | KC21022433 | W 10TH ST and CENTRAL ST | Recovered Property |  | VIC | combined_2019_2024 |
-| 2021-03-24 | KC21018740 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | combined_2019_2024 |
-| 2023-05-15 | KC23030480 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC A02 | combined_2019_2024 |
-| 2023-03-28 | KC23018989 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Auto Part or Accessory) |  | VIC | combined_2019_2024 |
-| 2023-06-04 | KC23035521 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | combined_2019_2024 |
-| 2023-06-22 | KC23040286 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | combined_2019_2024 |
-| 2023-07-30 | KC23050346 | W 10TH ST and CENTRAL ST | Possession of Drug Paraphernalia |  | VIC OTH | combined_2019_2024 |
-| 2023-07-22 | KC23048249 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | combined_2019_2024 |
-| 2023-10-02 | KC23067530 | W 10TH ST and CENTRAL ST | Stealing from Auto (Theft from Auto) |  | VIC | combined_2019_2024 |
-| 2024-02-16 | KC24010359 | W 10TH ST and CENTRAL ST | Stolen Auto |  | VIC | combined_2019_2024 |
-| 2023-07-21 | KC23604897 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | CMP VIC | combined_2019_2024 |
-| 2021-11-28 | KC22600974 | W 10TH ST and WYANDOTTE ST | Stealing - Other |  | CMP VIC | combined_2019_2024 |
-| 2022-05-07 | KC22030271 | W 10TH ST and CENTRAL ST | Property Damage |  | VIC | combined_2019_2024 |
-| 2022-05-24 | KC22034460 | W 10TH ST and CENTRAL ST | Property Damage |  | VIC | combined_2019_2024 |
-| 2022-12-17 | KC22084206 | W 10TH ST and WYANDOTTE ST | Alcohol Influence Report |  | ARR CHA SUS | combined_2019_2024 |
-| 2022-12-28 | KC22086365 | W 10TH ST and CENTRAL ST | Stealing from Auto (Auto Part or Accessory) |  | VIC | combined_2019_2024 |
-| 2019-04-21 | KC19029022 | W 10TH ST and WYANDOTTE ST | Domestic Violence Assault (Non-Aggravated) |  | VIC A02 VPA | combined_2019_2024 |
-| 2019-04-09 | KC19025901 | W 10TH ST and CENTRAL ST | City/Municipal Warrant Arrest |  | ARR CHA SUS | combined_2019_2024 |
-| 2019-06-07 | KC19042527 | W 10TH ST and CENTRAL ST | Stealing from Auto (Auto Part or Accessory) |  | VIC | combined_2019_2024 |
-| 2019-12-30 | KC19098571 | W 10TH ST and CENTRAL ST | Domestic Violence Assault (Non-Aggravated) |  | SUS | combined_2019_2024 |
-| 2019-09-16 | KC19070858 | W 10TH ST and CENTRAL ST | Outside State Warrant Arrest |  | ARR CHA SUS | combined_2019_2024 |
-| 2019-10-28 | KC19082784 | W 10TH ST and WYANDOTTE ST | Property Damage |  | VIC | combined_2019_2024 |
-| 2019-09-22 | KC19072444 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Auto Part or Accessory) |  | VIC | combined_2019_2024 |
-| 2019-01-14 | 190003478 | 127 W 10 ST #1401 | Stealing from Buildi |  | VIC | combined_2019_2024 |
-| 2019-02-26 | 190014493 | 127 W 10 ST | Trespassing |  | ARR | combined_2019_2024 |
-| 2019-02-26 | 190014493 | 127 W 10 ST | Resisting an Officer |  | VIC | combined_2019_2024 |
-| 2019-02-26 | 190014494 | 127 W 10 ST | Non Aggravated Assau |  | ARR | combined_2019_2024 |
-| 2023-11-06 | KC23075963 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) |  | VIC | combined_2019_2024 |
-| 2023-08-16 | KC23055383 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | combined_2019_2024 |
-| 2023-10-13 | KC23070178 | W 10TH ST and WYANDOTTE ST | Property Damage |  | VIC | combined_2019_2024 |
-| 2023-12-02 | KC23081890 | W 10TH ST and WYANDOTTE ST | Stolen Auto |  | VIC | combined_2019_2024 |
-| 2019-01-14 | 190003478 | 127 W 10 ST #1401 | NA |  | S1/V1/D0 | combined_since2015 |
-| 2019-02-26 | 190014493 | 127 W 10 ST | NA |  | S0/V4/D0 | combined_since2015 |
-| 2019-02-26 | 190014494 | 127 W 10 ST | NA |  | S0/V0/D0 | combined_since2015 |
-| 2019-04-09 | KC19025901 | W 10TH ST and CENTRAL ST | NA |  | S1/V0/D0 | combined_since2015 |
-| 2019-04-21 | KC19029022 | W 10TH ST and WYANDOTTE ST | Simple Assault |  | S1/V1/D0 | combined_since2015 |
-| 2019-06-07 | KC19042527 | W 10TH ST and CENTRAL ST | Theft of Vehicle Parts and Accessories |  | S0/V1/D0 | combined_since2015 |
-| 2019-09-16 | KC19070858 | W 10TH ST and CENTRAL ST | NA |  | S1/V0/D0 | combined_since2015 |
-| 2019-09-22 | KC19072444 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2019-10-28 | KC19082784 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2019-12-30 | KC19098571 | W 10TH ST and CENTRAL ST | Aggravated Assault |  | S1/V1/D0 | combined_since2015 |
-| 2020-02-17 | KC20012067 | W 10TH ST and WYANDOTTE ST | Vandalism/Destruction of Property |  | S0/V1/D0 | combined_since2015 |
-| 2020-02-24 | KC20014076 | W 10TH ST and CENTRAL ST | Vandalism/Destruction of Property |  | S0/V1/D0 | combined_since2015 |
-| 2020-02-24 | KC20014085 | W 10TH ST and WYANDOTTE ST | Vandalism/Destruction of Property |  | S0/V1/D0 | combined_since2015 |
-| 2020-06-20 | KC20040929 | W 10TH ST and WYANDOTTE ST | Simple Assault |  | S0/V2/D0 | combined_since2015 |
-| 2020-06-20 | KC20040708 | W 10TH ST and CENTRAL ST | Motor Vehicle Theft |  | S0/V1/D0 | combined_since2015 |
-| 2020-08-15 | KC20054979 | W 10TH ST and WYANDOTTE ST | Simple Assault |  | S2/V1/D0 | combined_since2015 |
-| 2020-08-17 | KC20055530 | W 10TH ST and CENTRAL ST | Motor Vehicle Theft |  | S0/V1/D0 | combined_since2015 |
-| 2020-09-02 | KC20059900 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2020-09-30 | KC20066944 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2021-03-16 | KC21016945 | W 10TH ST and CENTRAL ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2021-03-24 | KC21018740 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2021-04-09 | KC21022433 | W 10TH ST and CENTRAL ST | NA |  | S0/V1/D0 | combined_since2015 |
-| 2021-11-28 | KC22600974 | W 10TH ST and WYANDOTTE ST | All Other Larceny |  | S0/V1/D0 | combined_since2015 |
-| 2022-05-07 | KC22030271 | W 10TH ST and CENTRAL ST | Vandalism/Destruction of Property |  | S0/V1/D0 | combined_since2015 |
-| 2022-05-24 | KC22034460 | W 10TH ST and CENTRAL ST | Vandalism/Destruction of Property |  | S0/V1/D0 | combined_since2015 |
-| 2022-12-17 | KC22084206 | W 10TH ST and WYANDOTTE ST | Driving Under the Influence |  | S1/V0/D0 | combined_since2015 |
-| 2022-12-28 | KC22086365 | W 10TH ST and CENTRAL ST | Theft of Vehicle Parts and Accessories |  | S0/V1/D0 | combined_since2015 |
-| 2023-03-28 | KC23018989 | W 10TH ST and WYANDOTTE ST | Theft of Vehicle Parts and Accessories |  | S0/V1/D0 | combined_since2015 |
-| 2023-05-15 | KC23030480 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft |  | S0/V1/D0 | combined_since2015 |
-| 2023-06-04 | KC23035521 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft |  | S0/V1/D0 | combined_since2015 |
-| 2023-06-22 | KC23040286 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft |  | S0/V1/D0 | combined_since2015 |
-| 2023-07-21 | KC23604897 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2023-07-22 | KC23048249 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2023-07-30 | KC23050346 | W 10TH ST and CENTRAL ST | Disorderly Conduct |  | S2/V2/D0 | combined_since2015 |
-| 2023-08-16 | KC23055383 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft |  | S0/V1/D0 | combined_since2015 |
-| 2023-10-02 | KC23067530 | W 10TH ST and CENTRAL ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2023-10-13 | KC23070178 | W 10TH ST and WYANDOTTE ST | Vandalism/Destruction of Property |  | S0/V1/D0 | combined_since2015 |
-| 2023-11-06 | KC23075963 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle |  | S0/V1/D0 | combined_since2015 |
-| 2023-12-02 | KC23081890 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft |  | S0/V1/D0 | combined_since2015 |
+| 2021-11-28 | KC22600974 | W 10TH ST and WYANDOTTE ST | Stealing - Other | False | CMP VIC | 2022 |
+| 2022-05-07 | KC22030271 | W 10TH ST and CENTRAL ST | Property Damage | False | VIC | 2022 |
+| 2022-05-24 | KC22034460 | W 10TH ST and CENTRAL ST | Property Damage | False | VIC | 2022 |
+| 2022-12-17 | KC22084206 | W 10TH ST and WYANDOTTE ST | Alcohol Influence Report | False | ARR CHA SUS | 2022 |
+| 2022-12-28 | KC22086365 | W 10TH ST and CENTRAL ST | Stealing from Auto (Auto Part or Accessory) | False | VIC | 2022 |
+| 2023-05-15 | KC23030480 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC A02 | 2023 |
+| 2023-03-28 | KC23018989 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Auto Part or Accessory) | False | VIC | 2023 |
+| 2023-06-22 | KC23040286 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2023 |
+| 2023-06-04 | KC23035521 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2023 |
+| 2023-07-30 | KC23050346 | W 10TH ST and CENTRAL ST | Possession of Drug Paraphernalia | False | ARR CHA SUS | 2023 |
+| 2023-07-22 | KC23048249 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | 2023 |
+| 2023-10-13 | KC23070178 | W 10TH ST and WYANDOTTE ST | Property Damage | False | VIC | 2023 |
+| 2023-08-16 | KC23055383 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2023 |
+| 2023-10-02 | KC23067530 | W 10TH ST and CENTRAL ST | Stealing from Auto (Theft from Auto) | False | VIC | 2023 |
+| 2023-11-06 | KC23075963 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | 2023 |
+| 2023-12-02 | KC23081890 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2023 |
+| 2023-07-21 | KC23604897 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | CMP VIC | 2023 |
+| 2024-02-16 | KC24010359 | W 10TH ST and CENTRAL ST | Stolen Auto | False | VIC | 2024 |
+| 2024-05-18 | KC24031741 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2024 |
+| 2024-06-16 | KC24039093 | W 10TH ST and CENTRAL ST | Stolen Auto | False | VIC A02 | 2024 |
+| 2024-06-09 | KC24037356 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2024 |
+| 2024-07-22 | KC24056955 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2024 |
+| 2024-07-30 | KC24058925 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC A01 | 2024 |
+| 2024-10-12 | KC24077306 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2024 |
+| 2024-09-24 | KC24072850 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2024 |
+| 2024-10-14 | KC24077739 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2024 |
+| 2024-10-24 | KC24080206 | W 10TH ST and WYANDOTTE ST | Assault (Aggravated) | False | SUS | 2024 |
+| 2024-10-10 | KC24076667 | W 10TH ST and CENTRAL ST | Property Damage | False | VIC | 2024 |
+| 2024-10-07 | KC24076067 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | 2024 |
+| 2025-01-03 | KC25000579 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2025 |
+| 2025-04-23 | KC25024913 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | 2025 |
+| 2025-06-02 | KC25034394 | W 10TH ST and WYANDOTTE ST | Burning or Exploding | False | VIC | 2025 |
+| 2025-10-23 | KC25067732 | W 10TH ST and CENTRAL ST | Outside State Warrant Arrest | False | ARR CHA SUS | 2025 |
+| 2025-10-21 | KC25067203 | W 10TH ST and WYANDOTTE ST | Obstructing and Resisting an Officer | False | ARR CHA SUS | 2025 |
+| 2025-11-18 | KC25073576 | W 10TH ST and WYANDOTTE ST | Alcohol Influence Report | False | ARR CHA SUS | 2025 |
+| 2025-10-22 | KC25067445 | W 10TH ST and CENTRAL ST | Property Damage | False | SUS | 2025 |
+| 2025-10-21 | KC25607497 | W 10TH ST and WYANDOTTE ST | Property Damage | False | CMP VIC | 2025 |
+| 2026-05-16 | KC26028628 | W 10TH ST and WYANDOTTE ST | Vehicular - Injury | False | ARR CHA SUS VDR | 2026 |
+| 2026-05-09 | KC26027291 | W 10TH ST and WYANDOTTE ST | Property Damage | False | VIC | 2026 |
+| 2026-06-16 | KC26035690 | W 10TH ST and WYANDOTTE ST | Assault (Non-Aggravated) | False | VIC OTH | 2026 |
+| 2026-08-12 | KC26048583 | W 10TH ST and WYANDOTTE ST | Property Damage | False | SUS | 2026 |
+| 2026-10-17 | KC26063388 | W 10TH ST and WYANDOTTE ST | Possession of Drug Paraphernalia | False | ARR CHA SUS | 2026 |
+| 2021-03-16 | KC21016945 | W 10TH ST and CENTRAL ST | Stealing from Auto (Theft from Auto) | False | VIC | combined_2019_2024 |
+| 2021-04-09 | KC21022433 | W 10TH ST and CENTRAL ST | Recovered Property | False | VIC | combined_2019_2024 |
+| 2021-03-24 | KC21018740 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | combined_2019_2024 |
+| 2023-05-15 | KC23030480 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC A02 | combined_2019_2024 |
+| 2023-03-28 | KC23018989 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Auto Part or Accessory) | False | VIC | combined_2019_2024 |
+| 2023-06-04 | KC23035521 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | combined_2019_2024 |
+| 2023-06-22 | KC23040286 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | combined_2019_2024 |
+| 2023-07-30 | KC23050346 | W 10TH ST and CENTRAL ST | Possession of Drug Paraphernalia | False | VIC OTH | combined_2019_2024 |
+| 2023-07-22 | KC23048249 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | combined_2019_2024 |
+| 2023-10-02 | KC23067530 | W 10TH ST and CENTRAL ST | Stealing from Auto (Theft from Auto) | False | VIC | combined_2019_2024 |
+| 2024-02-16 | KC24010359 | W 10TH ST and CENTRAL ST | Stolen Auto | False | VIC | combined_2019_2024 |
+| 2023-07-21 | KC23604897 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | CMP VIC | combined_2019_2024 |
+| 2021-11-28 | KC22600974 | W 10TH ST and WYANDOTTE ST | Stealing - Other | False | CMP VIC | combined_2019_2024 |
+| 2022-05-07 | KC22030271 | W 10TH ST and CENTRAL ST | Property Damage | False | VIC | combined_2019_2024 |
+| 2022-05-24 | KC22034460 | W 10TH ST and CENTRAL ST | Property Damage | False | VIC | combined_2019_2024 |
+| 2022-12-17 | KC22084206 | W 10TH ST and WYANDOTTE ST | Alcohol Influence Report | False | ARR CHA SUS | combined_2019_2024 |
+| 2022-12-28 | KC22086365 | W 10TH ST and CENTRAL ST | Stealing from Auto (Auto Part or Accessory) | False | VIC | combined_2019_2024 |
+| 2019-04-21 | KC19029022 | W 10TH ST and WYANDOTTE ST | Domestic Violence Assault (Non-Aggravated) | False | VIC A02 VPA | combined_2019_2024 |
+| 2019-04-09 | KC19025901 | W 10TH ST and CENTRAL ST | City/Municipal Warrant Arrest | False | ARR CHA SUS | combined_2019_2024 |
+| 2019-06-07 | KC19042527 | W 10TH ST and CENTRAL ST | Stealing from Auto (Auto Part or Accessory) | False | VIC | combined_2019_2024 |
+| 2019-12-30 | KC19098571 | W 10TH ST and CENTRAL ST | Domestic Violence Assault (Non-Aggravated) | False | SUS | combined_2019_2024 |
+| 2019-09-16 | KC19070858 | W 10TH ST and CENTRAL ST | Outside State Warrant Arrest | False | ARR CHA SUS | combined_2019_2024 |
+| 2019-10-28 | KC19082784 | W 10TH ST and WYANDOTTE ST | Property Damage | False | VIC | combined_2019_2024 |
+| 2019-09-22 | KC19072444 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Auto Part or Accessory) | False | VIC | combined_2019_2024 |
+| 2019-01-14 | 190003478 | 127 W 10 ST #1401 | Stealing from Buildi | False | VIC | combined_2019_2024 |
+| 2019-02-26 | 190014493 | 127 W 10 ST | Trespassing | False | ARR | combined_2019_2024 |
+| 2019-02-26 | 190014493 | 127 W 10 ST | Resisting an Officer | False | VIC | combined_2019_2024 |
+| 2019-02-26 | 190014494 | 127 W 10 ST | Non Aggravated Assau | False | ARR | combined_2019_2024 |
+| 2023-11-06 | KC23075963 | W 10TH ST and WYANDOTTE ST | Stealing from Auto (Theft from Auto) | False | VIC | combined_2019_2024 |
+| 2023-08-16 | KC23055383 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | combined_2019_2024 |
+| 2023-10-13 | KC23070178 | W 10TH ST and WYANDOTTE ST | Property Damage | False | VIC | combined_2019_2024 |
+| 2023-12-02 | KC23081890 | W 10TH ST and WYANDOTTE ST | Stolen Auto | False | VIC | combined_2019_2024 |
+| 2019-01-14 | 190003478 | 127 W 10 ST #1401 | NA | False | S1/V1/D0 | combined_since2015 |
+| 2019-02-26 | 190014493 | 127 W 10 ST | NA | False | S0/V4/D0 | combined_since2015 |
+| 2019-02-26 | 190014494 | 127 W 10 ST | NA | False | S0/V0/D0 | combined_since2015 |
+| 2019-04-09 | KC19025901 | W 10TH ST and CENTRAL ST | NA | False | S1/V0/D0 | combined_since2015 |
+| 2019-04-21 | KC19029022 | W 10TH ST and WYANDOTTE ST | Simple Assault | False | S1/V1/D0 | combined_since2015 |
+| 2019-06-07 | KC19042527 | W 10TH ST and CENTRAL ST | Theft of Vehicle Parts and Accessories | False | S0/V1/D0 | combined_since2015 |
+| 2019-09-16 | KC19070858 | W 10TH ST and CENTRAL ST | NA | False | S1/V0/D0 | combined_since2015 |
+| 2019-09-22 | KC19072444 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2019-10-28 | KC19082784 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2019-12-30 | KC19098571 | W 10TH ST and CENTRAL ST | Aggravated Assault | False | S1/V1/D0 | combined_since2015 |
+| 2020-02-17 | KC20012067 | W 10TH ST and WYANDOTTE ST | Vandalism/Destruction of Property | False | S0/V1/D0 | combined_since2015 |
+| 2020-02-24 | KC20014076 | W 10TH ST and CENTRAL ST | Vandalism/Destruction of Property | False | S0/V1/D0 | combined_since2015 |
+| 2020-02-24 | KC20014085 | W 10TH ST and WYANDOTTE ST | Vandalism/Destruction of Property | False | S0/V1/D0 | combined_since2015 |
+| 2020-06-20 | KC20040929 | W 10TH ST and WYANDOTTE ST | Simple Assault | False | S0/V2/D0 | combined_since2015 |
+| 2020-06-20 | KC20040708 | W 10TH ST and CENTRAL ST | Motor Vehicle Theft | False | S0/V1/D0 | combined_since2015 |
+| 2020-08-15 | KC20054979 | W 10TH ST and WYANDOTTE ST | Simple Assault | False | S2/V1/D0 | combined_since2015 |
+| 2020-08-17 | KC20055530 | W 10TH ST and CENTRAL ST | Motor Vehicle Theft | False | S0/V1/D0 | combined_since2015 |
+| 2020-09-02 | KC20059900 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2020-09-30 | KC20066944 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2021-03-16 | KC21016945 | W 10TH ST and CENTRAL ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2021-03-24 | KC21018740 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2021-04-09 | KC21022433 | W 10TH ST and CENTRAL ST | NA | False | S0/V1/D0 | combined_since2015 |
+| 2021-11-28 | KC22600974 | W 10TH ST and WYANDOTTE ST | All Other Larceny | False | S0/V1/D0 | combined_since2015 |
+| 2022-05-07 | KC22030271 | W 10TH ST and CENTRAL ST | Vandalism/Destruction of Property | False | S0/V1/D0 | combined_since2015 |
+| 2022-05-24 | KC22034460 | W 10TH ST and CENTRAL ST | Vandalism/Destruction of Property | False | S0/V1/D0 | combined_since2015 |
+| 2022-12-17 | KC22084206 | W 10TH ST and WYANDOTTE ST | Driving Under the Influence | False | S1/V0/D0 | combined_since2015 |
+| 2022-12-28 | KC22086365 | W 10TH ST and CENTRAL ST | Theft of Vehicle Parts and Accessories | False | S0/V1/D0 | combined_since2015 |
+| 2023-03-28 | KC23018989 | W 10TH ST and WYANDOTTE ST | Theft of Vehicle Parts and Accessories | False | S0/V1/D0 | combined_since2015 |
+| 2023-05-15 | KC23030480 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft | False | S0/V1/D0 | combined_since2015 |
+| 2023-06-04 | KC23035521 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft | False | S0/V1/D0 | combined_since2015 |
+| 2023-06-22 | KC23040286 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft | False | S0/V1/D0 | combined_since2015 |
+| 2023-07-21 | KC23604897 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2023-07-22 | KC23048249 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2023-07-30 | KC23050346 | W 10TH ST and CENTRAL ST | Disorderly Conduct | False | S2/V2/D0 | combined_since2015 |
+| 2023-08-16 | KC23055383 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft | False | S0/V1/D0 | combined_since2015 |
+| 2023-10-02 | KC23067530 | W 10TH ST and CENTRAL ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2023-10-13 | KC23070178 | W 10TH ST and WYANDOTTE ST | Vandalism/Destruction of Property | False | S0/V1/D0 | combined_since2015 |
+| 2023-11-06 | KC23075963 | W 10TH ST and WYANDOTTE ST | Theft From Motor Vehicle | False | S0/V1/D0 | combined_since2015 |
+| 2023-12-02 | KC23081890 | W 10TH ST and WYANDOTTE ST | Motor Vehicle Theft | False | S0/V1/D0 | combined_since2015 |
 
 ## Sources
 
