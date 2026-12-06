@@ -1,0 +1,163 @@
+{
+  "id" : "6js9-krgw",
+  "name" : "Parcels",
+  "assetType" : "map",
+  "averageRating" : 0,
+  "createdAt" : 1703926081,
+  "description" : "",
+  "diciBackend" : false,
+  "displayType" : "visualization_canvas_map",
+  "downloadCount" : 95,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "modifyingViewUid" : "6g4y-sh3m",
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41759647,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1764104193,
+  "publicationGroup" : 19414399,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1703926217,
+  "tableId" : 19414399,
+  "totalTimesRated" : 0,
+  "viewCount" : 7099,
+  "viewLastModified" : 1764104194,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1703926082,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7218997,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1703926082,
+    "targetAudience" : "public",
+    "workflowId" : 855,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1703926082,
+      "failureCount" : 0,
+      "startedAt" : 1703926082,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ft46-kupe",
+      "displayName" : "ArcGIS Connector"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "displayFormat" : {
+    "visualizationCanvasMetadata" : {
+      "vifs" : [ {
+        "configuration" : {
+          "viewSourceDataLink" : true,
+          "mapCenterAndZoom" : {
+            "center" : {
+              "lng" : -94.575568262587,
+              "lat" : 39.090557397996506
+            },
+            "zoom" : 8
+          },
+          "basemapOptions" : {
+            "maxClusteringZoomLevel" : 8,
+            "searchBoundaryLowerRightLongitude" : -94.385490557826,
+            "searchBoundaryUpperLeftLongitude" : -94.765645967348,
+            "searchBoundaryUpperLeftLatitude" : 39.356398967669,
+            "navigationControl" : true,
+            "basemapStyle" : "mapbox://styles/mapbox/basic-v9",
+            "geoCoderControl" : false,
+            "geoLocateControl" : true,
+            "searchBoundaryLowerRightLatitude" : 38.824715828324
+          },
+          "mapPitchAndBearing" : {
+            "bearing" : 0,
+            "pitch" : 0
+          },
+          "datasetMetadata" : false,
+          "panAndZoom" : true,
+          "locateUser" : false
+        },
+        "series" : [ {
+          "visible" : true,
+          "color" : {
+            "primary" : "#000000"
+          },
+          "mapOptions" : {
+            "shapeOutlineColor" : "#004da8",
+            "simplificationLevel" : "1",
+            "mapFlyoutTitleColumnName" : "kivapin",
+            "shapeFillOpacity" : 0,
+            "mapType" : "boundaryMap",
+            "shapeFillColor" : "#000000",
+            "shapeOutlineWidth" : 1.2,
+            "additionalFlyoutColumns" : [ "parceltype", "kivapin", "apn", "platname", "lot", "block", "tract", "own_name", "own_name2", "own_addr", "own_addr2", "own_city", "own_state", "own_zip", "address", "addr", "fraction", "prefix", "street", "street_type", "suite", "landusecode", "assessed_land_value", "assessed_improve_value", "exempt_land_value", "exempt_improve_value", "assessment_effective_date", "legal", "shape_len" ]
+          },
+          "showLegend" : true,
+          "type" : "map",
+          "dataSource" : {
+            "measure" : {
+              "aggregationFunction" : "count"
+            },
+            "domain" : "data.kcmo.org",
+            "name" : "Parcels",
+            "source" : "Parcels",
+            "type" : "socrata.soql",
+            "datasetUid" : "6g4y-sh3m",
+            "dimension" : {
+              "columnName" : "the_geom"
+            }
+          },
+          "primary" : true
+        } ],
+        "origin" : {
+          "type" : "visualization_canvas",
+          "url" : "https://data.kcmo.org/d/6g4y-sh3m"
+        },
+        "format" : {
+          "type" : "visualization_interchange_format",
+          "version" : 3
+        },
+        "description" : "",
+        "id" : "a114bd4f-6420-42e2-a8b2-a03e8a3de938",
+        "title" : ""
+      } ]
+    }
+  },
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "arcgis_connection" : {
+      "url" : "https://maps5.kcmo.org/kcgis/rest/services/Socrata/MapServer/28"
+    },
+    "availableDisplayTypes" : [ "visualization" ]
+  },
+  "owner" : {
+    "id" : "ft46-kupe",
+    "displayName" : "ArcGIS Connector",
+    "screenName" : "ArcGIS Connector",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ft46-kupe",
+    "displayName" : "ArcGIS Connector",
+    "screenName" : "ArcGIS Connector",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

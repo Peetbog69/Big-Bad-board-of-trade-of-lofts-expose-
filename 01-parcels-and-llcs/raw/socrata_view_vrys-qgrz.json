@@ -1,0 +1,2280 @@
+{
+  "id" : "vrys-qgrz",
+  "name" : "Parcel Data",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "category" : "Land Use",
+  "createdAt" : 1488490932,
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 15455,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1524176064,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 28533839,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1524171032,
+  "publicationGroup" : 14068174,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1524170431,
+  "tableId" : 15051919,
+  "totalTimesRated" : 0,
+  "viewCount" : 13243,
+  "viewLastModified" : 1626106437,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1524171032,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 373400,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1524171032,
+    "targetAudience" : "public",
+    "workflowId" : 855,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "dhmf-r2xt",
+      "displayName" : "K. Mesa"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 355774890,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406898,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "208308",
+      "non_null" : "208018",
+      "average" : "104018.8391004625",
+      "null" : "0",
+      "top" : [ {
+        "item" : "165443",
+        "count" : "1"
+      }, {
+        "item" : "201395",
+        "count" : "1"
+      }, {
+        "item" : "174466",
+        "count" : "1"
+      }, {
+        "item" : "163069",
+        "count" : "1"
+      }, {
+        "item" : "65792",
+        "count" : "1"
+      }, {
+        "item" : "189314",
+        "count" : "1"
+      }, {
+        "item" : "157469",
+        "count" : "1"
+      }, {
+        "item" : "187197",
+        "count" : "1"
+      }, {
+        "item" : "180429",
+        "count" : "1"
+      }, {
+        "item" : "198304",
+        "count" : "1"
+      }, {
+        "item" : "114416",
+        "count" : "1"
+      }, {
+        "item" : "197041",
+        "count" : "1"
+      }, {
+        "item" : "150054",
+        "count" : "1"
+      }, {
+        "item" : "171533",
+        "count" : "1"
+      }, {
+        "item" : "99817",
+        "count" : "1"
+      }, {
+        "item" : "85687",
+        "count" : "1"
+      }, {
+        "item" : "92845",
+        "count" : "1"
+      }, {
+        "item" : "108093",
+        "count" : "1"
+      }, {
+        "item" : "104177",
+        "count" : "1"
+      }, {
+        "item" : "190336",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "not_null" : "208018",
+      "count" : "208018",
+      "sum" : "21637790872",
+      "cardinality" : "208018"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774891,
+    "name" : "PARCELID",
+    "dataTypeName" : "number",
+    "fieldName" : "parcelid",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406899,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "10041374",
+      "non_null" : "194237",
+      "average" : "686569.4608184846",
+      "null" : "13781",
+      "top" : [ {
+        "item" : "10031020",
+        "count" : "63"
+      }, {
+        "item" : "82014",
+        "count" : "51"
+      }, {
+        "item" : "10017625",
+        "count" : "47"
+      }, {
+        "item" : "10027799",
+        "count" : "44"
+      }, {
+        "item" : "10026627",
+        "count" : "41"
+      }, {
+        "item" : "10041358",
+        "count" : "38"
+      }, {
+        "item" : "10024636",
+        "count" : "34"
+      }, {
+        "item" : "10002005",
+        "count" : "30"
+      }, {
+        "item" : "7440",
+        "count" : "29"
+      }, {
+        "item" : "10035939",
+        "count" : "28"
+      }, {
+        "item" : "10023979",
+        "count" : "28"
+      }, {
+        "item" : "10036217",
+        "count" : "26"
+      }, {
+        "item" : "102489",
+        "count" : "26"
+      }, {
+        "item" : "89283",
+        "count" : "23"
+      }, {
+        "item" : "10012740",
+        "count" : "21"
+      }, {
+        "item" : "10016448",
+        "count" : "20"
+      }, {
+        "item" : "89284",
+        "count" : "19"
+      }, {
+        "item" : "10039163",
+        "count" : "18"
+      }, {
+        "item" : "170547",
+        "count" : "16"
+      }, {
+        "item" : "10026122",
+        "count" : "16"
+      } ],
+      "smallest" : "6",
+      "not_null" : "194237",
+      "count" : "208018",
+      "sum" : "133357192361",
+      "cardinality" : "192561"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774892,
+    "name" : "KIVAPIN",
+    "dataTypeName" : "number",
+    "fieldName" : "kivapin",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406900,
+    "width" : 184,
+    "cachedContents" : {
+      "largest" : "2582801",
+      "non_null" : "208017",
+      "average" : "115105.1017657211",
+      "null" : "1",
+      "top" : [ {
+        "item" : "165443",
+        "count" : "1"
+      }, {
+        "item" : "163069",
+        "count" : "1"
+      }, {
+        "item" : "65792",
+        "count" : "1"
+      }, {
+        "item" : "157469",
+        "count" : "1"
+      }, {
+        "item" : "114416",
+        "count" : "1"
+      }, {
+        "item" : "212959",
+        "count" : "1"
+      }, {
+        "item" : "150054",
+        "count" : "1"
+      }, {
+        "item" : "226229",
+        "count" : "1"
+      }, {
+        "item" : "171533",
+        "count" : "1"
+      }, {
+        "item" : "99817",
+        "count" : "1"
+      }, {
+        "item" : "85687",
+        "count" : "1"
+      }, {
+        "item" : "92845",
+        "count" : "1"
+      }, {
+        "item" : "108093",
+        "count" : "1"
+      }, {
+        "item" : "104177",
+        "count" : "1"
+      }, {
+        "item" : "85366",
+        "count" : "1"
+      }, {
+        "item" : "224119",
+        "count" : "1"
+      }, {
+        "item" : "262151",
+        "count" : "1"
+      }, {
+        "item" : "15989",
+        "count" : "1"
+      }, {
+        "item" : "27704",
+        "count" : "1"
+      }, {
+        "item" : "74075",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "not_null" : "208017",
+      "count" : "208018",
+      "sum" : "23943817954",
+      "cardinality" : "208017"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774893,
+    "name" : "ADDRESS",
+    "dataTypeName" : "text",
+    "fieldName" : "address",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 63551787,
+    "width" : 253,
+    "cachedContents" : {
+      "largest" : "9 W Pocahontas Ln",
+      "non_null" : "199201",
+      "null" : "8817",
+      "top" : [ {
+        "item" : "3199 NE 102nd Ter",
+        "count" : "47"
+      }, {
+        "item" : "10499 N Chelsea Ct",
+        "count" : "30"
+      }, {
+        "item" : "6429 NW 70th St",
+        "count" : "11"
+      }, {
+        "item" : "6433 NW 70th St",
+        "count" : "10"
+      }, {
+        "item" : "6437 NW 70th St",
+        "count" : "10"
+      }, {
+        "item" : "918 E 5th St",
+        "count" : "10"
+      }, {
+        "item" : "4921 Wyandotte St",
+        "count" : "8"
+      }, {
+        "item" : "4618 Warwick Blvd 2",
+        "count" : "7"
+      }, {
+        "item" : "4937 Wyandotte St",
+        "count" : "7"
+      }, {
+        "item" : "121 W 48th St",
+        "count" : "7"
+      }, {
+        "item" : "4618 Warwick Blvd 6",
+        "count" : "6"
+      }, {
+        "item" : "4618 Warwick Blvd 4",
+        "count" : "6"
+      }, {
+        "item" : "4618 Warwick Blvd 5",
+        "count" : "6"
+      }, {
+        "item" : "4555 Main St",
+        "count" : "6"
+      }, {
+        "item" : "4618 Warwick Blvd 7",
+        "count" : "6"
+      }, {
+        "item" : "4646 Broadway",
+        "count" : "5"
+      }, {
+        "item" : "1060 Union Ave",
+        "count" : "5"
+      }, {
+        "item" : "4618 Warwick Blvd 1",
+        "count" : "5"
+      }, {
+        "item" : "4618 Warwick Blvd 8",
+        "count" : "4"
+      }, {
+        "item" : "1400 Main St",
+        "count" : "4"
+      } ],
+      "smallest" : "10000 Beacon Ave",
+      "not_null" : "199201",
+      "count" : "208018",
+      "cardinality" : "197015"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774894,
+    "name" : "SUBDIVISION",
+    "dataTypeName" : "text",
+    "fieldName" : "subdivision",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406901,
+    "width" : 233,
+    "cachedContents" : {
+      "largest" : "ZURN ADD",
+      "non_null" : "192328",
+      "null" : "15690",
+      "top" : [ {
+        "item" : " ",
+        "count" : "167985"
+      }, {
+        "item" : "BRIGHTON WOODS",
+        "count" : "170"
+      }, {
+        "item" : "KNOCHE PARK",
+        "count" : "159"
+      }, {
+        "item" : "HUNTERS GLEN NORTH SECOND PLAT",
+        "count" : "153"
+      }, {
+        "item" : "NORTH CREEK VILLAGE",
+        "count" : "150"
+      }, {
+        "item" : "BENSON PLACE TOWNHOMES THIRD PLAT",
+        "count" : "149"
+      }, {
+        "item" : "TIMBERS EAST",
+        "count" : "146"
+      }, {
+        "item" : "THE TOWNHOMES AT ROYAL VIEW MEADOWS",
+        "count" : "144"
+      }, {
+        "item" : "BRIGHTON WOODS NORTH FIRST PLAT",
+        "count" : "142"
+      }, {
+        "item" : "BRIGHTON CROSSING FIRST PLAT",
+        "count" : "138"
+      }, {
+        "item" : "SOMERBROOK THIRD PLAT",
+        "count" : "132"
+      }, {
+        "item" : "KINSLEY FOREST ESTATES FIRST PLAT",
+        "count" : "128"
+      }, {
+        "item" : "THE VILLAGE AT BARRINGTON WOODS",
+        "count" : "120"
+      }, {
+        "item" : "ROBINCREST VILLAGE",
+        "count" : "119"
+      }, {
+        "item" : "BROOKE RIDGE SIXTH PLAT",
+        "count" : "117"
+      }, {
+        "item" : "ESSEX FIRST PLAT",
+        "count" : "110"
+      }, {
+        "item" : "KINGS GATE THIRD PLAT",
+        "count" : "109"
+      }, {
+        "item" : "AUBURNDALE ESTATES SECOND PLAT",
+        "count" : "106"
+      }, {
+        "item" : "ESTATES AT FALCON COURT C.U.P. 2ND PLAT",
+        "count" : "101"
+      }, {
+        "item" : "SOMERSET GARDENS 1ST PLAT",
+        "count" : "97"
+      } ],
+      "smallest" : " ",
+      "not_null" : "192328",
+      "count" : "208018",
+      "cardinality" : "2373"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774895,
+    "name" : "BLOCK",
+    "dataTypeName" : "number",
+    "fieldName" : "block",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406902,
+    "width" : 160,
+    "cachedContents" : {
+      "largest" : "140",
+      "non_null" : "2411",
+      "average" : "9.036914143508917",
+      "null" : "205607",
+      "top" : [ {
+        "item" : "1",
+        "count" : "495"
+      }, {
+        "item" : "2",
+        "count" : "400"
+      }, {
+        "item" : "4",
+        "count" : "228"
+      }, {
+        "item" : "9",
+        "count" : "135"
+      }, {
+        "item" : "5",
+        "count" : "131"
+      }, {
+        "item" : "3",
+        "count" : "122"
+      }, {
+        "item" : "7",
+        "count" : "104"
+      }, {
+        "item" : "6",
+        "count" : "100"
+      }, {
+        "item" : "12",
+        "count" : "82"
+      }, {
+        "item" : "8",
+        "count" : "70"
+      }, {
+        "item" : "13",
+        "count" : "68"
+      }, {
+        "item" : "19",
+        "count" : "63"
+      }, {
+        "item" : "15",
+        "count" : "60"
+      }, {
+        "item" : "10",
+        "count" : "60"
+      }, {
+        "item" : "11",
+        "count" : "48"
+      }, {
+        "item" : "21",
+        "count" : "29"
+      }, {
+        "item" : "20",
+        "count" : "23"
+      }, {
+        "item" : "18",
+        "count" : "18"
+      }, {
+        "item" : "14",
+        "count" : "17"
+      }, {
+        "item" : "31",
+        "count" : "12"
+      } ],
+      "smallest" : "1",
+      "not_null" : "2411",
+      "count" : "208018",
+      "sum" : "21788",
+      "cardinality" : "51"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774896,
+    "name" : "LOT",
+    "dataTypeName" : "text",
+    "fieldName" : "lot",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406903,
+    "width" : 136,
+    "cachedContents" : {
+      "largest" : "W PT33",
+      "non_null" : "34096",
+      "null" : "173922",
+      "top" : [ {
+        "item" : "1",
+        "count" : "1546"
+      }, {
+        "item" : "2",
+        "count" : "956"
+      }, {
+        "item" : "3",
+        "count" : "600"
+      }, {
+        "item" : "4",
+        "count" : "468"
+      }, {
+        "item" : "5",
+        "count" : "393"
+      }, {
+        "item" : "6",
+        "count" : "359"
+      }, {
+        "item" : "7",
+        "count" : "339"
+      }, {
+        "item" : "8",
+        "count" : "332"
+      }, {
+        "item" : "11",
+        "count" : "319"
+      }, {
+        "item" : "10",
+        "count" : "319"
+      }, {
+        "item" : "9",
+        "count" : "311"
+      }, {
+        "item" : "12",
+        "count" : "306"
+      }, {
+        "item" : "R1",
+        "count" : "300"
+      }, {
+        "item" : "14",
+        "count" : "294"
+      }, {
+        "item" : "13",
+        "count" : "288"
+      }, {
+        "item" : "15",
+        "count" : "285"
+      }, {
+        "item" : "16",
+        "count" : "270"
+      }, {
+        "item" : "17",
+        "count" : "256"
+      }, {
+        "item" : "18",
+        "count" : "255"
+      }, {
+        "item" : "19",
+        "count" : "247"
+      } ],
+      "smallest" : "0",
+      "not_null" : "34096",
+      "count" : "208018",
+      "cardinality" : "4992"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774897,
+    "name" : "DATECREATED",
+    "dataTypeName" : "calendar_date",
+    "fieldName" : "datecreated",
+    "position" : 8,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 44406904,
+    "width" : 232,
+    "cachedContents" : {
+      "largest" : "2011-03-31T00:00:00.000",
+      "non_null" : "9637",
+      "null" : "198381",
+      "top" : [ {
+        "item" : "2005-09-26T12:13:26.000",
+        "count" : "153"
+      }, {
+        "item" : "2006-09-01T00:00:00.000",
+        "count" : "129"
+      }, {
+        "item" : "2007-10-03T00:00:00.000",
+        "count" : "116"
+      }, {
+        "item" : "2008-07-28T00:00:00.000",
+        "count" : "111"
+      }, {
+        "item" : "2006-03-24T00:00:00.000",
+        "count" : "110"
+      }, {
+        "item" : "2004-03-15T11:53:47.000",
+        "count" : "106"
+      }, {
+        "item" : "2003-06-13T11:33:42.000",
+        "count" : "105"
+      }, {
+        "item" : "2006-07-21T00:00:00.000",
+        "count" : "103"
+      }, {
+        "item" : "2006-05-15T00:00:00.000",
+        "count" : "102"
+      }, {
+        "item" : "2003-01-09T13:35:36.000",
+        "count" : "92"
+      }, {
+        "item" : "2006-06-29T00:00:00.000",
+        "count" : "92"
+      }, {
+        "item" : "2006-09-06T00:00:00.000",
+        "count" : "90"
+      }, {
+        "item" : "2005-10-05T12:08:08.000",
+        "count" : "88"
+      }, {
+        "item" : "2006-02-28T00:00:00.000",
+        "count" : "87"
+      }, {
+        "item" : "2003-03-20T11:47:20.000",
+        "count" : "86"
+      }, {
+        "item" : "2004-04-29T12:47:12.000",
+        "count" : "86"
+      }, {
+        "item" : "2008-06-13T00:00:00.000",
+        "count" : "80"
+      }, {
+        "item" : "2003-12-03T11:45:30.000",
+        "count" : "80"
+      }, {
+        "item" : "2003-06-05T16:40:42.000",
+        "count" : "79"
+      }, {
+        "item" : "2006-12-28T00:00:00.000",
+        "count" : "78"
+      } ],
+      "smallest" : "0002-01-01T00:00:00.000",
+      "not_null" : "9637",
+      "count" : "208018",
+      "cardinality" : "529"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 355774898,
+    "name" : "LANDUSECODE",
+    "dataTypeName" : "text",
+    "fieldName" : "landusecode",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406905,
+    "width" : 232,
+    "cachedContents" : {
+      "largest" : "9600",
+      "non_null" : "193932",
+      "null" : "14086",
+      "top" : [ {
+        "item" : "1111",
+        "count" : "140774"
+      }, {
+        "item" : "9500",
+        "count" : "15184"
+      }, {
+        "item" : "1122",
+        "count" : "6428"
+      }, {
+        "item" : "0",
+        "count" : "4366"
+      }, {
+        "item" : "2100",
+        "count" : "3705"
+      }, {
+        "item" : "9600",
+        "count" : "3229"
+      }, {
+        "item" : "1121",
+        "count" : "2896"
+      }, {
+        "item" : "3120",
+        "count" : "2647"
+      }, {
+        "item" : "8100",
+        "count" : "2391"
+      }, {
+        "item" : "1125",
+        "count" : "2136"
+      }, {
+        "item" : "5212",
+        "count" : "1552"
+      }, {
+        "item" : "2300",
+        "count" : "972"
+      }, {
+        "item" : "7100",
+        "count" : "821"
+      }, {
+        "item" : "7320",
+        "count" : "796"
+      }, {
+        "item" : "9400",
+        "count" : "736"
+      }, {
+        "item" : "6620",
+        "count" : "720"
+      }, {
+        "item" : "1124",
+        "count" : "586"
+      }, {
+        "item" : "7330",
+        "count" : "564"
+      }, {
+        "item" : "1123",
+        "count" : "541"
+      }, {
+        "item" : "4110",
+        "count" : "322"
+      } ],
+      "smallest" : "0",
+      "not_null" : "193932",
+      "count" : "208018",
+      "cardinality" : "60"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774899,
+    "name" : "APN",
+    "dataTypeName" : "text",
+    "fieldName" : "apn",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406906,
+    "width" : 136,
+    "cachedContents" : {
+      "largest" : "ZPG2 T22.62",
+      "non_null" : "205714",
+      "null" : "2304",
+      "top" : [ {
+        "item" : "CL1070300010030201",
+        "count" : "47"
+      }, {
+        "item" : "CL1071100050080001",
+        "count" : "33"
+      }, {
+        "item" : "PL189030100001040000",
+        "count" : "31"
+      }, {
+        "item" : "ZGP2 T27",
+        "count" : "29"
+      }, {
+        "item" : "PL192003000000001000",
+        "count" : "29"
+      }, {
+        "item" : "JA",
+        "count" : "20"
+      }, {
+        "item" : "ZGP2 T97",
+        "count" : "13"
+      }, {
+        "item" : "PL193005000000001001",
+        "count" : "12"
+      }, {
+        "item" : "T011015.TEMPLT",
+        "count" : "11"
+      }, {
+        "item" : " ",
+        "count" : "8"
+      }, {
+        "item" : "CL1320200010030001",
+        "count" : "5"
+      }, {
+        "item" : "CL1410200030010001",
+        "count" : "5"
+      }, {
+        "item" : "CL1830100010020001",
+        "count" : "4"
+      }, {
+        "item" : "CL0991700020010001",
+        "count" : "4"
+      }, {
+        "item" : "JA47110151301000000",
+        "count" : "4"
+      }, {
+        "item" : "CL1450700010010001",
+        "count" : "4"
+      }, {
+        "item" : "CL1330500010020001",
+        "count" : "4"
+      }, {
+        "item" : "CL1391700050070001",
+        "count" : "4"
+      }, {
+        "item" : "JA30220291800000000",
+        "count" : "4"
+      }, {
+        "item" : "JA67900010101500000",
+        "count" : "4"
+      } ],
+      "smallest" : " ",
+      "not_null" : "205714",
+      "count" : "208018",
+      "cardinality" : "204491"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774900,
+    "name" : "PARCELTYPE",
+    "dataTypeName" : "text",
+    "fieldName" : "parceltype",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406907,
+    "width" : 222,
+    "cachedContents" : {
+      "largest" : "6",
+      "non_null" : "208018",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1",
+        "count" : "199112"
+      }, {
+        "item" : "5",
+        "count" : "8707"
+      }, {
+        "item" : "3",
+        "count" : "140"
+      }, {
+        "item" : "6",
+        "count" : "47"
+      }, {
+        "item" : "4",
+        "count" : "11"
+      }, {
+        "item" : "2",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "not_null" : "208018",
+      "count" : "208018",
+      "cardinality" : "6"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774901,
+    "name" : "STATUS",
+    "dataTypeName" : "text",
+    "fieldName" : "status",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406908,
+    "width" : 172,
+    "cachedContents" : {
+      "largest" : "5",
+      "non_null" : "208018",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2",
+        "count" : "200498"
+      }, {
+        "item" : "4",
+        "count" : "5509"
+      }, {
+        "item" : "1",
+        "count" : "1869"
+      }, {
+        "item" : "5",
+        "count" : "142"
+      } ],
+      "smallest" : "1",
+      "not_null" : "208018",
+      "count" : "208018",
+      "cardinality" : "4"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774902,
+    "name" : "CONDO",
+    "dataTypeName" : "text",
+    "fieldName" : "condo",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406909,
+    "width" : 160,
+    "cachedContents" : {
+      "largest" : "NO",
+      "non_null" : "208018",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "207659"
+      }, {
+        "item" : "C",
+        "count" : "337"
+      }, {
+        "item" : "NO",
+        "count" : "22"
+      } ],
+      "smallest" : "C",
+      "not_null" : "208018",
+      "count" : "208018",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774903,
+    "name" : "PLATNAME",
+    "dataTypeName" : "text",
+    "fieldName" : "platname",
+    "position" : 14,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406910,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "ZONA ROSA 5TH PLAT",
+      "non_null" : "37965",
+      "null" : "170053",
+      "top" : [ {
+        "item" : "WALLSTREET GARAGE CONDOMINIUM",
+        "count" : "667"
+      }, {
+        "item" : "THE METROPOLITAN CONDOMINIUM",
+        "count" : "233"
+      }, {
+        "item" : "THE MANHATTAN CONDOMINIUM",
+        "count" : "225"
+      }, {
+        "item" : "TIMBERS EAST",
+        "count" : "207"
+      }, {
+        "item" : "THE BOARD OF TRADE CONDOMINIUMS",
+        "count" : "176"
+      }, {
+        "item" : "BRIGHTON WOODS NORTH FIRST PLAT",
+        "count" : "176"
+      }, {
+        "item" : "BRIGHTON WOODS",
+        "count" : "170"
+      }, {
+        "item" : "THE TOWNHOMES AT ROYAL VIEW MEADOWS",
+        "count" : "162"
+      }, {
+        "item" : "909 WALNUT CONDOMINIUM 2ND PLAT",
+        "count" : "161"
+      }, {
+        "item" : "BENSON PLACE TOWNHOMES THIRD PLAT",
+        "count" : "153"
+      }, {
+        "item" : "HUNTERS GLEN NORTH SECOND PLAT",
+        "count" : "153"
+      }, {
+        "item" : "NORTH CREEK VILLAGE",
+        "count" : "150"
+      }, {
+        "item" : "THE SULGRAVE CONDOMINIUM",
+        "count" : "147"
+      }, {
+        "item" : "WALLSTREET TOWER CONDOMINIUMS",
+        "count" : "147"
+      }, {
+        "item" : "BRIGHTON CROSSING FIRST PLAT",
+        "count" : "143"
+      }, {
+        "item" : "THE VIEW, A CONDOMINIUM",
+        "count" : "142"
+      }, {
+        "item" : "KINSLEY FOREST ESTATES FIRST PLAT",
+        "count" : "132"
+      }, {
+        "item" : "SOMERBROOK THIRD PLAT",
+        "count" : "132"
+      }, {
+        "item" : "REGENCY HOUSE CONDOMINIUMS",
+        "count" : "129"
+      }, {
+        "item" : "SOHO LOFTS CONDOMINIUM",
+        "count" : "126"
+      } ],
+      "smallest" : "1508 GRAND CONDOMINIUMS",
+      "not_null" : "37965",
+      "count" : "208018",
+      "cardinality" : "2702"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774904,
+    "name" : "FRACTION",
+    "dataTypeName" : "text",
+    "fieldName" : "fraction",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406911,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "N",
+      "non_null" : "435",
+      "null" : "207583",
+      "top" : [ {
+        "item" : "A",
+        "count" : "293"
+      }, {
+        "item" : "B",
+        "count" : "58"
+      }, {
+        "item" : "1/2",
+        "count" : "23"
+      }, {
+        "item" : "C",
+        "count" : "17"
+      }, {
+        "item" : "D",
+        "count" : "15"
+      }, {
+        "item" : "E",
+        "count" : "12"
+      }, {
+        "item" : "F",
+        "count" : "12"
+      }, {
+        "item" : "N",
+        "count" : "3"
+      }, {
+        "item" : "5866",
+        "count" : "1"
+      }, {
+        "item" : "L",
+        "count" : "1"
+      } ],
+      "smallest" : "1/2",
+      "not_null" : "435",
+      "count" : "208018",
+      "cardinality" : "10"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774905,
+    "name" : "PREFIX",
+    "dataTypeName" : "text",
+    "fieldName" : "prefix",
+    "position" : 16,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406912,
+    "width" : 172,
+    "cachedContents" : {
+      "largest" : "W",
+      "non_null" : "109415",
+      "null" : "98603",
+      "top" : [ {
+        "item" : "E",
+        "count" : "35349"
+      }, {
+        "item" : "N",
+        "count" : "32601"
+      }, {
+        "item" : "NE",
+        "count" : "19123"
+      }, {
+        "item" : "NW",
+        "count" : "12192"
+      }, {
+        "item" : "W",
+        "count" : "10131"
+      }, {
+        "item" : "SW",
+        "count" : "11"
+      }, {
+        "item" : "S",
+        "count" : "8"
+      } ],
+      "smallest" : "E",
+      "not_null" : "109415",
+      "count" : "208018",
+      "cardinality" : "7"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774906,
+    "name" : "SUITE",
+    "dataTypeName" : "text",
+    "fieldName" : "suite",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406913,
+    "width" : 160,
+    "cachedContents" : {
+      "largest" : "W 1/2",
+      "non_null" : "7487",
+      "null" : "200531",
+      "top" : [ {
+        "item" : "CE",
+        "count" : "288"
+      }, {
+        "item" : "STE 202",
+        "count" : "88"
+      }, {
+        "item" : "1",
+        "count" : "88"
+      }, {
+        "item" : "STE 201",
+        "count" : "87"
+      }, {
+        "item" : "2",
+        "count" : "85"
+      }, {
+        "item" : "STE 101",
+        "count" : "83"
+      }, {
+        "item" : "STE 301",
+        "count" : "81"
+      }, {
+        "item" : "3",
+        "count" : "80"
+      }, {
+        "item" : "STE 203",
+        "count" : "80"
+      }, {
+        "item" : "STE 302",
+        "count" : "79"
+      }, {
+        "item" : "STE 102",
+        "count" : "79"
+      }, {
+        "item" : "4",
+        "count" : "75"
+      }, {
+        "item" : "STE 204",
+        "count" : "70"
+      }, {
+        "item" : "STE 303",
+        "count" : "70"
+      }, {
+        "item" : "STE 304",
+        "count" : "65"
+      }, {
+        "item" : "STE 103",
+        "count" : "60"
+      }, {
+        "item" : "STE 205",
+        "count" : "52"
+      }, {
+        "item" : "STE 104",
+        "count" : "51"
+      }, {
+        "item" : "STE 305",
+        "count" : "51"
+      }, {
+        "item" : "6",
+        "count" : "50"
+      } ],
+      "smallest" : "001",
+      "not_null" : "7487",
+      "count" : "208018",
+      "cardinality" : "1642"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774907,
+    "name" : "OWN_NAME",
+    "dataTypeName" : "text",
+    "fieldName" : "own_name",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406914,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "Zytkovicz, Steven & Norene M",
+      "non_null" : "204361",
+      "null" : "3657",
+      "top" : [ {
+        "item" : "Land Bank of Kansas City Missouri",
+        "count" : "3874"
+      }, {
+        "item" : "City of Kansas City",
+        "count" : "1598"
+      }, {
+        "item" : "Kansas City Missouri Homesteading Auth",
+        "count" : "515"
+      }, {
+        "item" : "Csma Blt LLC",
+        "count" : "451"
+      }, {
+        "item" : "Kansas City City Of",
+        "count" : "376"
+      }, {
+        "item" : "Quality Hill KC LLC",
+        "count" : "332"
+      }, {
+        "item" : "Housing Authority of KC MO",
+        "count" : "306"
+      }, {
+        "item" : "Hunt Midwest Real Estate Development Inc",
+        "count" : "284"
+      }, {
+        "item" : "Raineth IV Kansas City LLC",
+        "count" : "279"
+      }, {
+        "item" : "Jackson County Missouri",
+        "count" : "251"
+      }, {
+        "item" : "1119 Grand Parking LLC",
+        "count" : "207"
+      }, {
+        "item" : "Tax Increment Financing Commission of KC",
+        "count" : "187"
+      }, {
+        "item" : "Urban Communities Development Corp",
+        "count" : "185"
+      }, {
+        "item" : "Ivanhome",
+        "count" : "179"
+      }, {
+        "item" : "Bot LLC",
+        "count" : "169"
+      }, {
+        "item" : "909 Walnut Tower LLC",
+        "count" : "152"
+      }, {
+        "item" : "Robertson Properties Inc",
+        "count" : "145"
+      }, {
+        "item" : "Kansas City Business Ctr Ent Develp Inc",
+        "count" : "142"
+      }, {
+        "item" : "Sunset Building LLC",
+        "count" : "109"
+      }, {
+        "item" : "Falcon Falls LLC",
+        "count" : "107"
+      } ],
+      "smallest" : "01 the Entrust Group Inc Fbo James Adams",
+      "not_null" : "204361",
+      "count" : "208018",
+      "cardinality" : "148077"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774908,
+    "name" : "OWN_ADDR",
+    "dataTypeName" : "text",
+    "fieldName" : "own_addr",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406915,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "W Po Box 419176",
+      "non_null" : "204316",
+      "null" : "3702",
+      "top" : [ {
+        "item" : "4900 Swope Pkwy",
+        "count" : "3040"
+      }, {
+        "item" : "414 E 12th St",
+        "count" : "1283"
+      }, {
+        "item" : "4900 Swope Pkwy 2nd Flr",
+        "count" : "875"
+      }, {
+        "item" : "414 E 12th",
+        "count" : "433"
+      }, {
+        "item" : "234 S Westgate Ave",
+        "count" : "397"
+      }, {
+        "item" : "8300 NE Underground Dr Ste 100",
+        "count" : "389"
+      }, {
+        "item" : "PO Box 2249",
+        "count" : "357"
+      }, {
+        "item" : "6525 Morrison Blvd Ste 400",
+        "count" : "350"
+      }, {
+        "item" : "2860 NE Kendallwood Pkwy",
+        "count" : "302"
+      }, {
+        "item" : "1100 Walnut St Ste 1700",
+        "count" : "284"
+      }, {
+        "item" : "700 W 47th St Ste 200",
+        "count" : "267"
+      }, {
+        "item" : "PO Box 120088",
+        "count" : "231"
+      }, {
+        "item" : "3700 Woodland Ave",
+        "count" : "227"
+      }, {
+        "item" : "PO Box 10110",
+        "count" : "218"
+      }, {
+        "item" : "301 E Armour Ste 200",
+        "count" : "206"
+      }, {
+        "item" : "244 W Mill St Ste 101",
+        "count" : "206"
+      }, {
+        "item" : "415 E 12th St",
+        "count" : "194"
+      }, {
+        "item" : "PO Box 511196",
+        "count" : "178"
+      }, {
+        "item" : "410 W 8th",
+        "count" : "175"
+      }, {
+        "item" : "414 E 12th St - 16th Floor",
+        "count" : "155"
+      } ],
+      "smallest" : "*",
+      "not_null" : "204316",
+      "count" : "208018",
+      "cardinality" : "137915"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774909,
+    "name" : "OWN_CITY",
+    "dataTypeName" : "text",
+    "fieldName" : "own_city",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406916,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "Zionsville",
+      "non_null" : "204345",
+      "null" : "3673",
+      "top" : [ {
+        "item" : "Kansas City",
+        "count" : "165719"
+      }, {
+        "item" : "Overland Park",
+        "count" : "3161"
+      }, {
+        "item" : "Lee's Summit",
+        "count" : "2394"
+      }, {
+        "item" : "Independence",
+        "count" : "1926"
+      }, {
+        "item" : "Liberty",
+        "count" : "1670"
+      }, {
+        "item" : "Raytown",
+        "count" : "1322"
+      }, {
+        "item" : "Leawood",
+        "count" : "1067"
+      }, {
+        "item" : "Grandview",
+        "count" : "891"
+      }, {
+        "item" : "Gladstone",
+        "count" : "872"
+      }, {
+        "item" : "Blue Springs",
+        "count" : "783"
+      }, {
+        "item" : "Olathe",
+        "count" : "659"
+      }, {
+        "item" : "Los Angeles",
+        "count" : "604"
+      }, {
+        "item" : "Lenexa",
+        "count" : "520"
+      }, {
+        "item" : "Parkville",
+        "count" : "496"
+      }, {
+        "item" : "Shawnee Mission",
+        "count" : "475"
+      }, {
+        "item" : "Prairie Village",
+        "count" : "474"
+      }, {
+        "item" : "Shawnee",
+        "count" : "447"
+      }, {
+        "item" : "Charlotte",
+        "count" : "405"
+      }, {
+        "item" : "St Louis",
+        "count" : "375"
+      }, {
+        "item" : "New York",
+        "count" : "375"
+      } ],
+      "smallest" : "06949 Kirsehir",
+      "not_null" : "204345",
+      "count" : "208018",
+      "cardinality" : "2441"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774910,
+    "name" : "OWN_STATE",
+    "dataTypeName" : "text",
+    "fieldName" : "own_state",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 63551786,
+    "width" : 100,
+    "cachedContents" : {
+      "largest" : "Y7",
+      "non_null" : "204111",
+      "null" : "3907",
+      "top" : [ {
+        "item" : "MO",
+        "count" : "180788"
+      }, {
+        "item" : "KS",
+        "count" : "9837"
+      }, {
+        "item" : "CA",
+        "count" : "3279"
+      }, {
+        "item" : "TX",
+        "count" : "1150"
+      }, {
+        "item" : "CO",
+        "count" : "989"
+      }, {
+        "item" : "FL",
+        "count" : "609"
+      }, {
+        "item" : "GA",
+        "count" : "601"
+      }, {
+        "item" : "NY",
+        "count" : "592"
+      }, {
+        "item" : "AZ",
+        "count" : "591"
+      }, {
+        "item" : "NC",
+        "count" : "522"
+      }, {
+        "item" : "IL",
+        "count" : "518"
+      }, {
+        "item" : "UT",
+        "count" : "428"
+      }, {
+        "item" : "OK",
+        "count" : "283"
+      }, {
+        "item" : "NV",
+        "count" : "269"
+      }, {
+        "item" : "SC",
+        "count" : "268"
+      }, {
+        "item" : "OH",
+        "count" : "232"
+      }, {
+        "item" : "WA",
+        "count" : "189"
+      }, {
+        "item" : "NJ",
+        "count" : "183"
+      }, {
+        "item" : "NE",
+        "count" : "179"
+      }, {
+        "item" : "IN",
+        "count" : "177"
+      } ],
+      "smallest" : "19",
+      "not_null" : "204111",
+      "count" : "208018",
+      "cardinality" : "81"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774911,
+    "name" : "OWN_ZIP",
+    "dataTypeName" : "text",
+    "fieldName" : "own_zip",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 44406917,
+    "width" : 184,
+    "cachedContents" : {
+      "largest" : "XX J4-B 8N",
+      "non_null" : "204168",
+      "null" : "3850",
+      "top" : [ {
+        "item" : "64130",
+        "count" : "11361"
+      }, {
+        "item" : "64114",
+        "count" : "9176"
+      }, {
+        "item" : "64151",
+        "count" : "6678"
+      }, {
+        "item" : "64131",
+        "count" : "6281"
+      }, {
+        "item" : "64133",
+        "count" : "6213"
+      }, {
+        "item" : "64113",
+        "count" : "5799"
+      }, {
+        "item" : "64127",
+        "count" : "5606"
+      }, {
+        "item" : "64134",
+        "count" : "5491"
+      }, {
+        "item" : "64111",
+        "count" : "5343"
+      }, {
+        "item" : "64106",
+        "count" : "4919"
+      }, {
+        "item" : "64110",
+        "count" : "4779"
+      }, {
+        "item" : "64112",
+        "count" : "3767"
+      }, {
+        "item" : "64128",
+        "count" : "3767"
+      }, {
+        "item" : "64109",
+        "count" : "3702"
+      }, {
+        "item" : "64138",
+        "count" : "3653"
+      }, {
+        "item" : "64119",
+        "count" : "3551"
+      }, {
+        "item" : "64108",
+        "count" : "3422"
+      }, {
+        "item" : "64132",
+        "count" : "3339"
+      }, {
+        "item" : "64152",
+        "count" : "3329"
+      }, {
+        "item" : "64155",
+        "count" : "3314"
+      } ],
+      "smallest" : "0",
+      "not_null" : "204168",
+      "count" : "208018",
+      "cardinality" : "16840"
+    },
+    "format" : { }
+  }, {
+    "id" : 355774912,
+    "name" : "BLVDFRONTFRONT",
+    "dataTypeName" : "number",
+    "fieldName" : "blvdfrontfront",
+    "position" : 23,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406918,
+    "width" : 268,
+    "cachedContents" : {
+      "largest" : "3600.54",
+      "non_null" : "7004",
+      "average" : "97.77664563106796",
+      "null" : "201014",
+      "top" : [ {
+        "item" : "50",
+        "count" : "934"
+      }, {
+        "item" : "40",
+        "count" : "332"
+      }, {
+        "item" : "35",
+        "count" : "239"
+      }, {
+        "item" : "60",
+        "count" : "172"
+      }, {
+        "item" : "100",
+        "count" : "160"
+      }, {
+        "item" : "45",
+        "count" : "133"
+      }, {
+        "item" : "0",
+        "count" : "108"
+      }, {
+        "item" : "75",
+        "count" : "92"
+      }, {
+        "item" : "55",
+        "count" : "82"
+      }, {
+        "item" : "65",
+        "count" : "72"
+      }, {
+        "item" : "120",
+        "count" : "61"
+      }, {
+        "item" : "80",
+        "count" : "60"
+      }, {
+        "item" : "37.5",
+        "count" : "58"
+      }, {
+        "item" : "70",
+        "count" : "56"
+      }, {
+        "item" : "30",
+        "count" : "53"
+      }, {
+        "item" : "43",
+        "count" : "45"
+      }, {
+        "item" : "38",
+        "count" : "44"
+      }, {
+        "item" : "150",
+        "count" : "41"
+      }, {
+        "item" : "36",
+        "count" : "40"
+      }, {
+        "item" : "25",
+        "count" : "40"
+      } ],
+      "smallest" : "-2237",
+      "not_null" : "7004",
+      "count" : "208018",
+      "sum" : "684827.626000000004995",
+      "cardinality" : "1831"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774914,
+    "name" : "LASTUPDATE",
+    "dataTypeName" : "calendar_date",
+    "fieldName" : "lastupdate",
+    "position" : 24,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 44406919,
+    "width" : 220,
+    "cachedContents" : {
+      "largest" : "2018-02-02T15:50:48.000",
+      "non_null" : "27056",
+      "null" : "180962",
+      "top" : [ {
+        "item" : "2011-04-05T16:59:46.000",
+        "count" : "656"
+      }, {
+        "item" : "2011-04-05T16:59:36.000",
+        "count" : "654"
+      }, {
+        "item" : "2011-04-05T16:59:41.000",
+        "count" : "651"
+      }, {
+        "item" : "2011-04-05T16:59:39.000",
+        "count" : "651"
+      }, {
+        "item" : "2011-04-05T16:59:45.000",
+        "count" : "649"
+      }, {
+        "item" : "2011-04-05T16:59:42.000",
+        "count" : "649"
+      }, {
+        "item" : "2011-04-05T16:59:51.000",
+        "count" : "648"
+      }, {
+        "item" : "2011-04-05T16:59:50.000",
+        "count" : "647"
+      }, {
+        "item" : "2011-04-05T16:59:43.000",
+        "count" : "646"
+      }, {
+        "item" : "2011-04-05T16:59:48.000",
+        "count" : "645"
+      }, {
+        "item" : "2011-04-05T16:59:49.000",
+        "count" : "640"
+      }, {
+        "item" : "2011-04-05T16:59:47.000",
+        "count" : "638"
+      }, {
+        "item" : "2011-04-05T16:59:44.000",
+        "count" : "635"
+      }, {
+        "item" : "2011-04-05T16:59:35.000",
+        "count" : "633"
+      }, {
+        "item" : "2011-04-05T16:59:37.000",
+        "count" : "633"
+      }, {
+        "item" : "2011-04-05T16:59:38.000",
+        "count" : "631"
+      }, {
+        "item" : "2011-04-05T16:59:40.000",
+        "count" : "624"
+      }, {
+        "item" : "2011-04-05T16:59:52.000",
+        "count" : "621"
+      }, {
+        "item" : "2011-04-05T16:59:53.000",
+        "count" : "456"
+      }, {
+        "item" : "2011-02-28T23:04:31.000",
+        "count" : "243"
+      } ],
+      "smallest" : "2011-02-25T23:08:07.000",
+      "not_null" : "27056",
+      "count" : "208018",
+      "cardinality" : "2703"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 355774915,
+    "name" : "SHAPE_Length",
+    "dataTypeName" : "number",
+    "fieldName" : "shape_length",
+    "position" : 25,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406920,
+    "width" : 244,
+    "cachedContents" : {
+      "largest" : "57511.29502927817",
+      "non_null" : "208018",
+      "average" : "601.6088229671541",
+      "null" : "0",
+      "top" : [ {
+        "item" : "523.315476002884",
+        "count" : "672"
+      }, {
+        "item" : "1497.7682917774769",
+        "count" : "277"
+      }, {
+        "item" : "1093.1438149188148",
+        "count" : "228"
+      }, {
+        "item" : "1211.8077993458476",
+        "count" : "224"
+      }, {
+        "item" : "3562.147773189836",
+        "count" : "204"
+      }, {
+        "item" : "579.0712403552185",
+        "count" : "177"
+      }, {
+        "item" : "1058.142918458549",
+        "count" : "167"
+      }, {
+        "item" : "596.0033061155044",
+        "count" : "160"
+      }, {
+        "item" : "515.5268684153269",
+        "count" : "155"
+      }, {
+        "item" : "1538.9269951776744",
+        "count" : "151"
+      }, {
+        "item" : "1213.0224885812027",
+        "count" : "141"
+      }, {
+        "item" : "894.7056297384563",
+        "count" : "139"
+      }, {
+        "item" : "409.09886710764124",
+        "count" : "134"
+      }, {
+        "item" : "899.7210144022704",
+        "count" : "127"
+      }, {
+        "item" : "693.3851950745014",
+        "count" : "112"
+      }, {
+        "item" : "1207.963159168801",
+        "count" : "111"
+      }, {
+        "item" : "471.4898592135248",
+        "count" : "103"
+      }, {
+        "item" : "2688.796219840222",
+        "count" : "96"
+      }, {
+        "item" : "1856.8840163349848",
+        "count" : "94"
+      }, {
+        "item" : "735.7191528320036",
+        "count" : "91"
+      } ],
+      "smallest" : "0.026493566892446786",
+      "not_null" : "208018",
+      "count" : "208018",
+      "sum" : "125145464.135981460576880086",
+      "cardinality" : "198873"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774917,
+    "name" : "SHAPE_Area",
+    "dataTypeName" : "number",
+    "fieldName" : "shape_area",
+    "position" : 26,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406921,
+    "width" : 220,
+    "cachedContents" : {
+      "largest" : "27492196.467094824",
+      "non_null" : "208018",
+      "average" : "47413.61480049875",
+      "null" : "0",
+      "top" : [ {
+        "item" : "16923.024722090224",
+        "count" : "672"
+      }, {
+        "item" : "107542.00111075927",
+        "count" : "277"
+      }, {
+        "item" : "74868.15327437935",
+        "count" : "228"
+      }, {
+        "item" : "77072.15040981348",
+        "count" : "224"
+      }, {
+        "item" : "581373.4022081995",
+        "count" : "204"
+      }, {
+        "item" : "20947.228229665565",
+        "count" : "177"
+      }, {
+        "item" : "55160.669375257654",
+        "count" : "167"
+      }, {
+        "item" : "19931.848379584168",
+        "count" : "160"
+      }, {
+        "item" : "16389.622569329094",
+        "count" : "156"
+      }, {
+        "item" : "138914.02124955706",
+        "count" : "151"
+      }, {
+        "item" : "63497.053753565895",
+        "count" : "141"
+      }, {
+        "item" : "48318.5631243912",
+        "count" : "139"
+      }, {
+        "item" : "10433.952709654095",
+        "count" : "134"
+      }, {
+        "item" : "40727.50097021403",
+        "count" : "127"
+      }, {
+        "item" : "25404.855373631646",
+        "count" : "112"
+      }, {
+        "item" : "22363.686286663622",
+        "count" : "111"
+      }, {
+        "item" : "11746.597903194479",
+        "count" : "103"
+      }, {
+        "item" : "458158.48475598387",
+        "count" : "96"
+      }, {
+        "item" : "196015.15710927398",
+        "count" : "94"
+      }, {
+        "item" : "26191.530331197733",
+        "count" : "91"
+      } ],
+      "smallest" : "0.000028776043436179455",
+      "not_null" : "208018",
+      "count" : "208018",
+      "sum" : "9862885323.570149062877487520755",
+      "cardinality" : "198862"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774918,
+    "name" : "LATITUDE",
+    "dataTypeName" : "number",
+    "fieldName" : "latitude",
+    "position" : 27,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406922,
+    "width" : 196,
+    "cachedContents" : {
+      "largest" : "39.35486301048507",
+      "non_null" : "208018",
+      "average" : "39.09184973416526",
+      "null" : "0",
+      "top" : [ {
+        "item" : "39.10039795378611",
+        "count" : "672"
+      }, {
+        "item" : "39.03902345382488",
+        "count" : "277"
+      }, {
+        "item" : "39.10469812744674",
+        "count" : "228"
+      }, {
+        "item" : "39.10463978264443",
+        "count" : "224"
+      }, {
+        "item" : "38.93858285299535",
+        "count" : "204"
+      }, {
+        "item" : "39.10199910937026",
+        "count" : "177"
+      }, {
+        "item" : "39.04447508115025",
+        "count" : "167"
+      }, {
+        "item" : "39.10322647153156",
+        "count" : "160"
+      }, {
+        "item" : "39.10080684399998",
+        "count" : "156"
+      }, {
+        "item" : "39.04366523766294",
+        "count" : "151"
+      }, {
+        "item" : "39.10560228281136",
+        "count" : "141"
+      }, {
+        "item" : "39.01181142532211",
+        "count" : "139"
+      }, {
+        "item" : "39.08154536955383",
+        "count" : "134"
+      }, {
+        "item" : "39.104925172960456",
+        "count" : "127"
+      }, {
+        "item" : "39.04717579898882",
+        "count" : "112"
+      }, {
+        "item" : "39.08193210063687",
+        "count" : "111"
+      }, {
+        "item" : "39.08749780791522",
+        "count" : "103"
+      }, {
+        "item" : "38.95258643896756",
+        "count" : "96"
+      }, {
+        "item" : "39.07228872229949",
+        "count" : "94"
+      }, {
+        "item" : "39.04043596223061",
+        "count" : "91"
+      } ],
+      "smallest" : "38.827083529874756",
+      "not_null" : "208018",
+      "count" : "208018",
+      "sum" : "8131808.398001589410409",
+      "cardinality" : "198994"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "5",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774920,
+    "name" : "LONGITUDE",
+    "dataTypeName" : "number",
+    "fieldName" : "longitude",
+    "position" : 28,
+    "renderTypeName" : "number",
+    "tableColumnId" : 44406923,
+    "width" : 208,
+    "cachedContents" : {
+      "largest" : "-94.3861530730444",
+      "non_null" : "208018",
+      "average" : "-94.55225548947298",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-94.5812737281266",
+        "count" : "672"
+      }, {
+        "item" : "-94.58948842920978",
+        "count" : "277"
+      }, {
+        "item" : "-94.57551273884648",
+        "count" : "228"
+      }, {
+        "item" : "-94.5744686965664",
+        "count" : "224"
+      }, {
+        "item" : "-94.59906209737004",
+        "count" : "204"
+      }, {
+        "item" : "-94.58513936257107",
+        "count" : "177"
+      }, {
+        "item" : "-94.58935248347487",
+        "count" : "167"
+      }, {
+        "item" : "-94.58155670961727",
+        "count" : "160"
+      }, {
+        "item" : "-94.58171305017709",
+        "count" : "156"
+      }, {
+        "item" : "-94.58384444811931",
+        "count" : "151"
+      }, {
+        "item" : "-94.57546352076824",
+        "count" : "141"
+      }, {
+        "item" : "-94.59266978537306",
+        "count" : "139"
+      }, {
+        "item" : "-94.58274936995913",
+        "count" : "134"
+      }, {
+        "item" : "-94.58677811326089",
+        "count" : "127"
+      }, {
+        "item" : "-94.58004047123765",
+        "count" : "112"
+      }, {
+        "item" : "-94.58383955409334",
+        "count" : "111"
+      }, {
+        "item" : "-94.58122376605884",
+        "count" : "103"
+      }, {
+        "item" : "-94.57032775927561",
+        "count" : "96"
+      }, {
+        "item" : "-94.59360581828373",
+        "count" : "94"
+      }, {
+        "item" : "-94.58957336286507",
+        "count" : "91"
+      } ],
+      "smallest" : "-94.76316927013468",
+      "not_null" : "208018",
+      "count" : "208018",
+      "sum" : "-19668571.08240919103631",
+      "cardinality" : "198994"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "5",
+      "align" : "right"
+    }
+  }, {
+    "id" : 355774921,
+    "name" : "Location 1",
+    "dataTypeName" : "location",
+    "fieldName" : "location_1",
+    "position" : 29,
+    "renderTypeName" : "location",
+    "tableColumnId" : 44406924,
+    "width" : 220,
+    "format" : { }
+  }, {
+    "id" : 353958586,
+    "name" : "Neighborhood Census",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_kk66_ngf4",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 63551975,
+    "computationStrategy" : {
+      "source_columns" : [ "location_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_kk66-ngf4",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 353958587,
+    "name" : "Council Districts",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_9t2m_phkm",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 63551976,
+    "computationStrategy" : {
+      "source_columns" : [ "location_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_9t2m-phkm",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 353958588,
+    "name" : "County Boundary",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_my34_vmp8",
+    "position" : 36,
+    "renderTypeName" : "number",
+    "tableColumnId" : 63551977,
+    "computationStrategy" : {
+      "source_columns" : [ "location_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_my34-vmp8",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  }, {
+    "id" : 353958589,
+    "name" : "Zip Codes",
+    "dataTypeName" : "number",
+    "fieldName" : ":@computed_region_w4hf_t6bp",
+    "position" : 37,
+    "renderTypeName" : "number",
+    "tableColumnId" : 63551978,
+    "computationStrategy" : {
+      "source_columns" : [ "location_1" ],
+      "type" : "georegion_match_on_point",
+      "parameters" : {
+        "region" : "_w4hf-t6bp",
+        "primary_key" : "_feature_id"
+      }
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "datecreated",
+        "ascending" : false
+      } ]
+    },
+    "rdfClass" : "",
+    "rdfSubject" : "0",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "rowLabel" : "",
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "dhmf-r2xt",
+    "displayName" : "K. Mesa",
+    "profileImageUrlLarge" : "/api/users/dhmf-r2xt/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/dhmf-r2xt/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/dhmf-r2xt/profile_images/TINY",
+    "screenName" : "K. Mesa",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : false,
+      "expression" : {
+        "columnId" : 355774897,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "dhmf-r2xt",
+    "displayName" : "K. Mesa",
+    "profileImageUrlLarge" : "/api/users/dhmf-r2xt/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/dhmf-r2xt/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/dhmf-r2xt/profile_images/TINY",
+    "screenName" : "K. Mesa",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
