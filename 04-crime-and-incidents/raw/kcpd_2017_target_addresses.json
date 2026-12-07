@@ -1,0 +1,10 @@
+{
+ "_meta": {
+  "dataset_id": "98is-shjt",
+  "api": "https://data.kcmo.org/resource/98is-shjt.json",
+  "where": "(upper(address) like '%100  W 10TH%' OR upper(address) like '%100 W 10TH%' OR upper(address) like '%W 10TH ST and WYANDOTTE%' OR upper(address) like '%W 10TH ST and CENTRAL%' OR upper(address) like '%W 10TH ST and BALTIMORE%')",
+  "fetched_at_utc": "2026-12-07",
+  "row_count": 0
+ },
+ "rows": []
+}

@@ -1,0 +1,2856 @@
+{
+ "_meta": {
+  "dataset_id": "w795-ffu6",
+  "where": "within_circle(location,39.1020,-94.58514,150)",
+  "fetched_at_utc": "2026-12-07",
+  "row_count": 94
+ },
+ "rows": [
+  {
+   "report_no": "KC21012891",
+   "report_date": "2021-02-26T13:57:23.000",
+   "report_time": "13:57",
+   "from_date": "2021-01-26T19:00:00.000",
+   "from_time": "19:00",
+   "to_date": "2021-01-26T23:59:00.000",
+   "to_time": "23:59",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "66",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "65-74"
+  },
+  {
+   "report_no": "KC21011305",
+   "report_date": "2021-02-19T15:21:30.000",
+   "report_time": "15:21",
+   "from_date": "2021-02-19T15:21:00.000",
+   "from_time": "15:21",
+   "offense": "Recovered Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   }
+  },
+  {
+   "report_no": "KC21016281",
+   "report_date": "2021-03-13T00:53:36.000",
+   "report_time": "00:53",
+   "from_date": "2021-03-13T00:30:00.000",
+   "from_time": "00:30",
+   "to_date": "2021-03-13T00:53:00.000",
+   "to_time": "00:53",
+   "offense": "Casualty",
+   "beat": "112",
+   "address": "E 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "23",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21004125",
+   "report_date": "2021-01-19T15:02:29.000",
+   "report_time": "15:02",
+   "from_date": "2020-12-20T12:00:00.000",
+   "from_time": "12:00",
+   "to_date": "2021-01-19T14:50:00.000",
+   "to_time": "14:50",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "28",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21000106",
+   "report_date": "2021-01-01T10:15:54.000",
+   "report_time": "10:15",
+   "from_date": "2021-01-01T10:15:00.000",
+   "from_time": "10:15",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   }
+  },
+  {
+   "report_no": "KC21003762",
+   "report_date": "2021-01-18T03:16:30.000",
+   "report_time": "03:16",
+   "from_date": "2021-01-18T03:15:00.000",
+   "from_time": "03:15",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "33",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21003762",
+   "report_date": "2021-01-18T03:16:30.000",
+   "report_time": "03:16",
+   "from_date": "2021-01-18T03:15:00.000",
+   "from_time": "03:15",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR SUS CHA",
+   "race": "B",
+   "sex": "M",
+   "age": "45",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21003749",
+   "report_date": "2021-01-17T22:35:39.000",
+   "report_time": "22:35",
+   "from_date": "2021-01-11T01:22:00.000",
+   "from_time": "01:22",
+   "to_date": "2021-01-11T01:54:00.000",
+   "to_time": "01:54",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "24",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21007645",
+   "report_date": "2021-02-03T18:11:33.000",
+   "report_time": "18:11",
+   "from_date": "2021-02-03T12:00:00.000",
+   "from_time": "12:00",
+   "to_date": "2021-02-03T13:30:00.000",
+   "to_time": "13:30",
+   "offense": "Fraud / Stealing Through Deceit (Scam/Confidence Game)",
+   "ibrs": "26E",
+   "description": "Wire Fraud",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "U",
+   "sex": "F",
+   "age": "32",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21017004",
+   "report_date": "2021-03-16T12:50:28.000",
+   "report_time": "12:50",
+   "from_date": "2021-03-16T12:50:00.000",
+   "from_time": "12:50",
+   "offense": "Burglary (Non-Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   }
+  },
+  {
+   "report_no": "KC21000213",
+   "report_date": "2021-01-02T07:38:05.000",
+   "report_time": "07:38",
+   "from_date": "2021-01-02T02:00:00.000",
+   "from_time": "02:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "24",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21004522",
+   "report_date": "2021-01-21T12:14:21.000",
+   "report_time": "12:14",
+   "from_date": "2021-01-21T02:00:00.000",
+   "from_time": "02:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64106",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   }
+  },
+  {
+   "report_no": "KC21010663",
+   "report_date": "2021-02-16T19:06:48.000",
+   "report_time": "19:06",
+   "from_date": "2021-02-15T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2021-02-16T18:30:00.000",
+   "to_time": "18:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "42",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21003302",
+   "report_date": "2021-01-15T15:33:30.000",
+   "report_time": "15:33",
+   "from_date": "2021-01-15T15:35:00.000",
+   "from_time": "15:35",
+   "offense": "Obstructing and Resisting an Officer",
+   "ibrs": "90C",
+   "description": "Disorderly Conduct",
+   "beat": "112",
+   "address": "W 11TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64106",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR SUS CHA",
+   "race": "W",
+   "sex": "M",
+   "age": "41",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585529,
+     39.100895
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21012891",
+   "report_date": "2021-02-26T13:57:23.000",
+   "report_time": "13:57",
+   "from_date": "2021-01-26T19:00:00.000",
+   "from_time": "19:00",
+   "to_date": "2021-01-26T23:59:00.000",
+   "to_time": "23:59",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "36",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21011305",
+   "report_date": "2021-02-19T15:21:30.000",
+   "report_time": "15:21",
+   "from_date": "2021-02-19T15:21:00.000",
+   "from_time": "15:21",
+   "offense": "Recovered Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "20",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21000960",
+   "report_date": "2021-01-05T16:33:43.000",
+   "report_time": "16:33",
+   "from_date": "2021-01-04T22:30:00.000",
+   "from_time": "22:30",
+   "to_date": "2021-01-05T16:00:00.000",
+   "to_time": "16:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "23",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21003351",
+   "report_date": "2021-01-15T18:42:34.000",
+   "report_time": "18:42",
+   "from_date": "2021-01-15T17:20:00.000",
+   "from_time": "17:20",
+   "offense": "Burglary (Non-Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   }
+  },
+  {
+   "report_no": "KC21003749",
+   "report_date": "2021-01-17T22:35:39.000",
+   "report_time": "22:35",
+   "from_date": "2021-01-11T01:22:00.000",
+   "from_time": "01:22",
+   "to_date": "2021-01-11T01:54:00.000",
+   "to_time": "01:54",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "23",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21026762",
+   "report_date": "2021-04-28T11:58:19.000",
+   "report_time": "11:58",
+   "from_date": "2021-02-01T16:00:00.000",
+   "from_time": "16:00",
+   "to_date": "2021-04-27T21:00:00.000",
+   "to_time": "21:00",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "40",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21027262",
+   "report_date": "2021-04-30T10:39:23.000",
+   "report_time": "10:39",
+   "from_date": "2021-04-29T23:00:00.000",
+   "from_time": "23:00",
+   "to_date": "2021-04-30T06:30:00.000",
+   "to_time": "06:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "39",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21027271",
+   "report_date": "2021-04-30T11:20:55.000",
+   "report_time": "11:20",
+   "from_date": "2021-04-30T00:30:00.000",
+   "from_time": "00:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA INA SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "21",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21035204",
+   "report_date": "2021-06-02T10:57:23.000",
+   "report_time": "10:57",
+   "from_date": "2021-06-02T10:23:00.000",
+   "from_time": "10:23",
+   "offense": "Miscellaneous Investigation",
+   "beat": "112",
+   "address": "WYANDOTTE ST and W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64106",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "27",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21018231",
+   "report_date": "2021-03-22T10:39:58.000",
+   "report_time": "10:39",
+   "from_date": "2021-03-22T03:00:00.000",
+   "from_time": "03:00",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   }
+  },
+  {
+   "report_no": "KC21010030",
+   "report_date": "2021-02-13T17:23:41.000",
+   "report_time": "17:23",
+   "from_date": "2021-02-10T17:30:00.000",
+   "from_time": "17:30",
+   "to_date": "2021-02-11T17:30:00.000",
+   "to_time": "17:30",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "23",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21031528",
+   "report_date": "2021-05-18T07:43:38.000",
+   "report_time": "07:43",
+   "from_date": "2021-05-15T10:00:00.000",
+   "from_time": "10:00",
+   "to_date": "2021-05-18T07:20:00.000",
+   "to_time": "07:20",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "23",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21018028",
+   "report_date": "2021-03-21T11:06:42.000",
+   "report_time": "11:06",
+   "from_date": "2021-03-21T03:00:00.000",
+   "from_time": "03:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "43",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21027480",
+   "report_date": "2021-05-01T03:41:58.000",
+   "report_time": "03:41",
+   "from_date": "2021-05-01T03:41:00.000",
+   "from_time": "03:41",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "F",
+   "age": "30",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21019398",
+   "report_date": "2021-03-27T12:07:19.000",
+   "report_time": "12:07",
+   "from_date": "2021-03-26T20:00:00.000",
+   "from_time": "20:00",
+   "to_date": "2021-03-27T11:55:00.000",
+   "to_time": "11:55",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64106",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "32",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21022885",
+   "report_date": "2021-04-11T15:53:21.000",
+   "report_time": "15:53",
+   "from_date": "2021-04-11T11:00:00.000",
+   "from_time": "11:00",
+   "to_date": "2021-04-11T13:00:00.000",
+   "to_time": "13:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "W 10TH ST and BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64106",
+   "rep_dist": "PJ0865",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "36",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21027480",
+   "report_date": "2021-05-01T03:41:58.000",
+   "report_time": "03:41",
+   "from_date": "2021-05-01T03:41:00.000",
+   "from_time": "03:41",
+   "offense": "Domestic Violence Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "32",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21033994",
+   "report_date": "2021-05-27T20:19:22.000",
+   "report_time": "20:19",
+   "from_date": "2021-05-27T00:20:00.000",
+   "from_time": "00:20",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23H",
+   "description": "All Other Larceny",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "42",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21027271",
+   "report_date": "2021-04-30T11:20:55.000",
+   "report_time": "11:20",
+   "from_date": "2021-04-30T00:30:00.000",
+   "from_time": "00:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA INA SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "30",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21026518",
+   "report_date": "2021-04-27T10:48:49.000",
+   "report_time": "10:48",
+   "from_date": "2021-04-22T21:30:00.000",
+   "from_time": "21:30",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "51",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21027271",
+   "report_date": "2021-04-30T11:20:55.000",
+   "report_time": "11:20",
+   "from_date": "2021-04-30T00:30:00.000",
+   "from_time": "00:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "33",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21023220",
+   "report_date": "2021-04-13T07:32:17.000",
+   "report_time": "07:32",
+   "from_date": "2021-04-12T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2021-04-13T07:00:00.000",
+   "to_time": "07:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "U",
+   "sex": "M",
+   "age": "24",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21025196",
+   "report_date": "2021-04-21T16:55:36.000",
+   "report_time": "16:55",
+   "from_date": "2021-04-21T15:30:00.000",
+   "from_time": "15:30",
+   "to_date": "2021-04-21T16:30:00.000",
+   "to_time": "16:30",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23H",
+   "description": "All Other Larceny",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "39",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21037423",
+   "report_date": "2021-06-10T17:36:51.000",
+   "report_time": "17:36",
+   "from_date": "2021-06-10T17:36:00.000",
+   "from_time": "17:36",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "41",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21049331",
+   "report_date": "2021-07-27T14:56:43.000",
+   "report_time": "14:56",
+   "from_date": "2021-07-26T16:10:00.000",
+   "from_time": "16:10",
+   "to_date": "2021-07-27T14:30:00.000",
+   "to_time": "14:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "E 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "31",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21036979",
+   "report_date": "2021-06-09T04:06:30.000",
+   "report_time": "04:06",
+   "from_date": "2021-06-09T04:06:00.000",
+   "from_time": "04:06",
+   "offense": "Sodomy",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "19",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21049331",
+   "report_date": "2021-07-27T14:56:43.000",
+   "report_time": "14:56",
+   "from_date": "2021-07-26T16:10:00.000",
+   "from_time": "16:10",
+   "to_date": "2021-07-27T14:30:00.000",
+   "to_time": "14:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "E 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   }
+  },
+  {
+   "report_no": "KC21036979",
+   "report_date": "2021-06-09T04:06:30.000",
+   "report_time": "04:06",
+   "from_date": "2021-06-09T04:06:00.000",
+   "from_time": "04:06",
+   "offense": "Sodomy",
+   "ibrs": "11A",
+   "description": "Forcible Rape",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "30",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21048554",
+   "report_date": "2021-07-24T13:39:33.000",
+   "report_time": "13:39",
+   "from_date": "2021-07-23T23:00:00.000",
+   "from_time": "23:00",
+   "to_date": "2021-07-24T08:30:00.000",
+   "to_time": "08:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "33",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21046310",
+   "report_date": "2021-07-15T13:02:30.000",
+   "report_time": "13:02",
+   "from_date": "2021-07-10T15:00:00.000",
+   "from_time": "15:00",
+   "to_date": "2021-07-11T19:00:00.000",
+   "to_time": "19:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "25",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21048554",
+   "report_date": "2021-07-24T13:39:33.000",
+   "report_time": "13:39",
+   "from_date": "2021-07-23T23:00:00.000",
+   "from_time": "23:00",
+   "to_date": "2021-07-24T08:30:00.000",
+   "to_time": "08:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "41",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21048554",
+   "report_date": "2021-07-24T13:39:33.000",
+   "report_time": "13:39",
+   "from_date": "2021-07-23T23:00:00.000",
+   "from_time": "23:00",
+   "to_date": "2021-07-24T08:30:00.000",
+   "to_time": "08:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "25",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21047849",
+   "report_date": "2021-07-21T14:35:49.000",
+   "report_time": "14:35",
+   "from_date": "2021-07-01T14:00:00.000",
+   "from_time": "14:00",
+   "to_date": "2021-07-16T10:00:00.000",
+   "to_time": "10:00",
+   "offense": "Fraud / Stealing Through Deceit (Scam/Confidence Game)",
+   "ibrs": "26A",
+   "description": "False Pretenses / Swindle",
+   "beat": "112",
+   "address": "200  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   }
+  },
+  {
+   "report_no": "KC21037423",
+   "report_date": "2021-06-10T17:36:51.000",
+   "report_time": "17:36",
+   "from_date": "2021-06-10T17:36:00.000",
+   "from_time": "17:36",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "45",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21049331",
+   "report_date": "2021-07-27T14:56:43.000",
+   "report_time": "14:56",
+   "from_date": "2021-07-26T16:10:00.000",
+   "from_time": "16:10",
+   "to_date": "2021-07-27T14:30:00.000",
+   "to_time": "14:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "E 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "60",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report_no": "KC21049546",
+   "report_date": "2021-07-28T12:22:06.000",
+   "report_time": "12:22",
+   "from_date": "2021-07-27T02:00:00.000",
+   "from_time": "02:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "27",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21042562",
+   "report_date": "2021-06-30T15:18:31.000",
+   "report_time": "15:18",
+   "from_date": "2021-06-26T17:00:00.000",
+   "from_time": "17:00",
+   "to_date": "2021-06-27T03:00:00.000",
+   "to_time": "03:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "24",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21060152",
+   "report_date": "2021-09-08T13:09:52.000",
+   "report_time": "13:09",
+   "from_date": "2021-09-08T00:00:00.000",
+   "from_time": "00:00",
+   "to_date": "2021-09-08T10:30:00.000",
+   "to_time": "10:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "22",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21062623",
+   "report_date": "2021-09-17T16:42:20.000",
+   "report_time": "16:42",
+   "from_date": "2021-09-17T16:42:00.000",
+   "from_time": "16:42",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "32",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21065125",
+   "report_date": "2021-09-26T22:52:35.000",
+   "report_time": "22:52",
+   "from_date": "2021-09-26T22:45:00.000",
+   "from_time": "22:45",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "B",
+   "sex": "F",
+   "age": "40",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21060182",
+   "report_date": "2021-09-08T14:20:13.000",
+   "report_time": "14:20",
+   "from_date": "2021-09-08T02:00:00.000",
+   "from_time": "02:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "27",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21062623",
+   "report_date": "2021-09-17T16:42:20.000",
+   "report_time": "16:42",
+   "from_date": "2021-09-17T16:42:00.000",
+   "from_time": "16:42",
+   "offense": "Assault (Non-Aggravated)",
+   "ibrs": "13B",
+   "description": "Simple Assault",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0953",
+   "area": "CPD",
+   "dvflag": true,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "47",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21053597",
+   "report_date": "2021-08-13T18:37:16.000",
+   "report_time": "18:37",
+   "from_date": "2021-08-12T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2021-08-13T15:00:00.000",
+   "to_time": "15:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "40",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21066599",
+   "report_date": "2021-10-02T14:32:06.000",
+   "report_time": "14:32",
+   "from_date": "2021-10-01T23:15:00.000",
+   "from_time": "23:15",
+   "to_date": "2021-10-02T13:00:00.000",
+   "to_time": "13:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "59",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report_no": "KC21053217",
+   "report_date": "2021-08-12T09:36:16.000",
+   "report_time": "09:36",
+   "from_date": "2021-08-11T20:30:00.000",
+   "from_time": "20:30",
+   "to_date": "2021-08-12T06:30:00.000",
+   "to_time": "06:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "51",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21061676",
+   "report_date": "2021-09-14T08:40:52.000",
+   "report_time": "08:40",
+   "from_date": "2021-09-14T08:40:00.000",
+   "from_time": "08:40",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "1000  WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0945",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "68",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585479,
+     39.102117
+    ]
+   },
+   "age_range": "65-74"
+  },
+  {
+   "report_no": "KC21067225",
+   "report_date": "2021-10-05T10:09:20.000",
+   "report_time": "10:09",
+   "from_date": "2021-09-30T16:00:00.000",
+   "from_time": "16:00",
+   "to_date": "2021-10-01T09:00:00.000",
+   "to_time": "09:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "70",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "65-74"
+  },
+  {
+   "report_no": "KC21056060",
+   "report_date": "2021-08-23T14:19:16.000",
+   "report_time": "14:19",
+   "from_date": "2021-08-21T22:00:00.000",
+   "from_time": "22:00",
+   "to_date": "2021-08-22T08:00:00.000",
+   "to_time": "08:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "E 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "55",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report_no": "KC21063835",
+   "report_date": "2021-09-22T09:50:00.000",
+   "report_time": "09:50",
+   "from_date": "2021-09-20T14:30:00.000",
+   "from_time": "14:30",
+   "offense": "Stolen Auto",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "27",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21059664",
+   "report_date": "2021-09-06T11:00:54.000",
+   "report_time": "11:00",
+   "from_date": "2021-09-06T11:00:00.000",
+   "from_time": "11:00",
+   "offense": "Stolen Auto",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "22",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21054483",
+   "report_date": "2021-08-17T15:54:15.000",
+   "report_time": "15:54",
+   "from_date": "2021-08-15T18:30:00.000",
+   "from_time": "18:30",
+   "to_date": "2021-08-16T18:00:00.000",
+   "to_time": "18:00",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "34",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21046861",
+   "report_date": "2021-07-17T15:43:00.000",
+   "report_time": "15:43",
+   "from_date": "2021-07-16T15:30:00.000",
+   "from_time": "15:30",
+   "to_date": "2021-07-17T15:35:00.000",
+   "to_time": "15:35",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "B",
+   "sex": "M",
+   "age": "32",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21077343",
+   "report_date": "2021-11-14T09:36:10.000",
+   "report_time": "09:36",
+   "from_date": "2021-11-14T00:00:00.000",
+   "from_time": "00:00",
+   "to_date": "2021-11-14T09:15:00.000",
+   "to_time": "09:15",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   }
+  },
+  {
+   "report_no": "KC21073757",
+   "report_date": "2021-10-30T10:54:47.000",
+   "report_time": "10:54",
+   "from_date": "2021-10-28T19:30:00.000",
+   "from_time": "19:30",
+   "to_date": "2021-10-29T08:20:00.000",
+   "to_time": "08:20",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "23",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21071929",
+   "report_date": "2021-10-23T12:49:25.000",
+   "report_time": "12:49",
+   "from_date": "2021-10-23T02:00:00.000",
+   "from_time": "02:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "34",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21083631",
+   "report_date": "2021-12-09T17:07:57.000",
+   "report_time": "17:07",
+   "from_date": "2021-11-30T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2021-12-01T21:00:00.000",
+   "to_time": "21:00",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "46",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21080491",
+   "report_date": "2021-11-27T10:20:10.000",
+   "report_time": "10:20",
+   "from_date": "2021-11-24T14:00:00.000",
+   "from_time": "14:00",
+   "to_date": "2021-11-27T09:45:00.000",
+   "to_time": "09:45",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "U",
+   "sex": "F",
+   "age": "67",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "65-74"
+  },
+  {
+   "report_no": "KC21080119",
+   "report_date": "2021-11-25T08:58:56.000",
+   "report_time": "08:58",
+   "from_date": "2021-11-24T19:00:00.000",
+   "from_time": "19:00",
+   "to_date": "2021-11-25T07:30:00.000",
+   "to_time": "07:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA INA VDR",
+   "race": "B",
+   "sex": "F",
+   "age": "29",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585479,
+     39.102117
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21082402",
+   "report_date": "2021-12-04T16:48:20.000",
+   "report_time": "16:48",
+   "from_date": "2021-12-03T19:00:00.000",
+   "from_time": "19:00",
+   "to_date": "2021-12-04T16:30:00.000",
+   "to_time": "16:30",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64106",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "29",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21078283",
+   "report_date": "2021-11-18T07:55:00.000",
+   "report_time": "07:55",
+   "from_date": "2021-11-17T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2021-11-18T07:30:00.000",
+   "to_time": "07:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "20",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21074534",
+   "report_date": "2021-11-02T14:54:15.000",
+   "report_time": "14:54",
+   "from_date": "2021-11-01T15:00:00.000",
+   "from_time": "15:00",
+   "offense": "Property Damage",
+   "ibrs": "290",
+   "description": "Vandalism/Destruction of Property",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "30",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21085577",
+   "report_date": "2021-12-17T14:47:32.000",
+   "report_time": "14:47",
+   "from_date": "2021-12-17T14:00:00.000",
+   "from_time": "14:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   }
+  },
+  {
+   "report_no": "KC21085218",
+   "report_date": "2021-12-16T00:42:50.000",
+   "report_time": "00:42",
+   "from_date": "2021-12-16T00:35:00.000",
+   "from_time": "00:35",
+   "to_date": "2021-12-16T02:15:00.000",
+   "to_time": "02:15",
+   "offense": "Assault (Non-Aggravated)",
+   "beat": "112",
+   "address": "E 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "23",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21078309",
+   "report_date": "2021-11-18T09:23:00.000",
+   "report_time": "09:23",
+   "from_date": "2021-11-18T01:00:00.000",
+   "from_time": "01:00",
+   "to_date": "2021-11-18T05:00:00.000",
+   "to_time": "05:00",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "59",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report_no": "KC21074591",
+   "report_date": "2021-11-02T16:53:41.000",
+   "report_time": "16:53",
+   "from_date": "2021-11-02T16:53:00.000",
+   "from_time": "16:53",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "38",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21073213",
+   "report_date": "2021-10-28T07:35:00.000",
+   "report_time": "07:35",
+   "from_date": "2021-10-28T07:30:00.000",
+   "from_time": "07:30",
+   "offense": "Outside State Warrant Arrest",
+   "ibrs": "90Z",
+   "description": "All Other Offenses",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   }
+  },
+  {
+   "report_no": "KC21080391",
+   "report_date": "2021-11-26T18:49:58.000",
+   "report_time": "18:49",
+   "from_date": "2021-11-24T18:00:00.000",
+   "from_time": "18:00",
+   "to_date": "2021-11-26T18:30:00.000",
+   "to_time": "18:30",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "U",
+   "sex": "F",
+   "age": "28",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21085218",
+   "report_date": "2021-12-16T00:42:50.000",
+   "report_time": "00:42",
+   "from_date": "2021-12-16T00:35:00.000",
+   "from_time": "00:35",
+   "to_date": "2021-12-16T02:15:00.000",
+   "to_time": "02:15",
+   "offense": "Assault (Non-Aggravated)",
+   "beat": "112",
+   "address": "E 10TH ST and WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC SUS",
+   "race": "W",
+   "sex": "F",
+   "age": "21",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585472,
+     39.102287
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21078283",
+   "report_date": "2021-11-18T07:55:00.000",
+   "report_time": "07:55",
+   "from_date": "2021-11-17T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2021-11-18T07:30:00.000",
+   "to_time": "07:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "19",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21077936",
+   "report_date": "2021-11-16T18:15:12.000",
+   "report_time": "18:15",
+   "from_date": "2021-11-13T11:00:00.000",
+   "from_time": "11:00",
+   "to_date": "2021-11-15T16:00:00.000",
+   "to_time": "16:00",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "29",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21073992",
+   "report_date": "2021-10-31T13:26:02.000",
+   "report_time": "13:26",
+   "from_date": "2021-10-31T00:45:00.000",
+   "from_time": "00:45",
+   "to_date": "2021-10-31T13:10:00.000",
+   "to_time": "13:10",
+   "offense": "Stolen Auto",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "28",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "25-34"
+  },
+  {
+   "report_no": "KC21073213",
+   "report_date": "2021-10-28T07:35:00.000",
+   "report_time": "07:35",
+   "from_date": "2021-10-28T07:30:00.000",
+   "from_time": "07:30",
+   "offense": "Outside State Warrant Arrest",
+   "ibrs": "90Z",
+   "description": "All Other Offenses",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0860",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "ARR CHA SUS",
+   "race": "W",
+   "sex": "M",
+   "age": "56",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report_no": "KC21084055",
+   "report_date": "2021-12-11T10:48:23.000",
+   "report_time": "10:48",
+   "from_date": "2021-12-11T03:00:00.000",
+   "from_time": "03:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "1100  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64106",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "38",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21073474",
+   "report_date": "2021-10-29T09:29:12.000",
+   "report_time": "09:29",
+   "from_date": "2021-10-29T01:30:00.000",
+   "from_time": "01:30",
+   "to_date": "2021-10-29T08:30:00.000",
+   "to_time": "08:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "U",
+   "sex": "F",
+   "age": "46",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21079931",
+   "report_date": "2021-11-24T12:05:05.000",
+   "report_time": "12:05",
+   "from_date": "2021-11-23T19:30:00.000",
+   "from_time": "19:30",
+   "to_date": "2021-11-24T11:53:00.000",
+   "to_time": "11:53",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "1000  BALTIMORE AVE",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ0950",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "F",
+   "age": "24",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  },
+  {
+   "report_no": "KC21080119",
+   "report_date": "2021-11-25T08:58:56.000",
+   "report_time": "08:58",
+   "from_date": "2021-11-24T19:00:00.000",
+   "from_time": "19:00",
+   "to_date": "2021-11-25T07:30:00.000",
+   "to_time": "07:30",
+   "offense": "Stolen Auto",
+   "ibrs": "240",
+   "description": "Motor Vehicle Theft",
+   "beat": "112",
+   "address": "1000  WYANDOTTE ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "55",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.585479,
+     39.102117
+    ]
+   },
+   "age_range": "55-64"
+  },
+  {
+   "report_no": "KC21078283",
+   "report_date": "2021-11-18T07:55:00.000",
+   "report_time": "07:55",
+   "from_date": "2021-11-17T21:00:00.000",
+   "from_time": "21:00",
+   "to_date": "2021-11-18T07:30:00.000",
+   "to_time": "07:30",
+   "offense": "Stealing from Auto (Theft from Auto)",
+   "ibrs": "23F",
+   "description": "Theft From Motor Vehicle",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "U",
+   "sex": "M",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   }
+  },
+  {
+   "report_no": "KC21084354",
+   "report_date": "2021-12-12T18:53:32.000",
+   "report_time": "18:53",
+   "from_date": "2021-12-12T11:00:00.000",
+   "from_time": "11:00",
+   "to_date": "2021-12-12T18:00:00.000",
+   "to_time": "18:00",
+   "offense": "Burglary (Residential)",
+   "ibrs": "220",
+   "description": "Burglary/Breaking and Entering",
+   "beat": "112",
+   "address": "100  W 11TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "rep_dist": "PJ1020",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "CMP VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "45",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584257,
+     39.100852
+    ]
+   },
+   "age_range": "45-54"
+  },
+  {
+   "report_no": "KC21085577",
+   "report_date": "2021-12-17T14:47:32.000",
+   "report_time": "14:47",
+   "from_date": "2021-12-17T14:00:00.000",
+   "from_time": "14:00",
+   "offense": "Stealing from Building/Residence",
+   "ibrs": "23D",
+   "description": "Theft From Building",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "SUS",
+   "race": "B",
+   "sex": "M",
+   "age": "41",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "35-44"
+  },
+  {
+   "report_no": "KC21081160",
+   "report_date": "2021-11-29T20:32:04.000",
+   "report_time": "20:32",
+   "from_date": "2021-11-25T18:00:00.000",
+   "from_time": "18:00",
+   "to_date": "2021-11-29T09:00:00.000",
+   "to_time": "09:00",
+   "offense": "Stealing from Auto (Auto Part or Accessory)",
+   "ibrs": "23G",
+   "description": "Theft of Vehicle Parts and Accessories",
+   "beat": "112",
+   "address": "100  W 10TH ST",
+   "city": "KANSAS CITY",
+   "zip_code": "64105",
+   "area": "CPD",
+   "dvflag": false,
+   "involvement": "VIC",
+   "race": "W",
+   "sex": "M",
+   "age": "24",
+   "firearmused_flag": false,
+   "location": {
+    "type": "Point",
+    "coordinates": [
+     -94.584219,
+     39.102243
+    ]
+   },
+   "age_range": "18-24"
+  }
+ ]
+}

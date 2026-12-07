@@ -1,0 +1,4969 @@
+[
+ {
+  "cn": "2216-CV17892",
+  "h": {
+   "style": "BOT LLC V JORDAN MCALLISTER ET AL",
+   "filed": "08/11/2022",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "10/13/2022",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "AGNELLY, JESSICA"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "MCALLISTER, JORDAN",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET, APT 1109 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LERWILL, MATTISON",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET, APT 1109 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV09379",
+  "h": {
+   "style": "BOT LLC V ALVAREZ MCCULLOUGH ET AL",
+   "filed": "03/19/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "04/11/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "MCCULLOUGH, ALVAREZ",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1014 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1014 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV05593",
+  "h": {
+   "style": "BOT LLC V RAPHAEL D MORNES ET AL",
+   "filed": "02/19/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "03/06/2025",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "MORNES, RAPHAEL DANCY",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 513 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "WILLIAMS, ELNORA",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 513 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2216-CV13604",
+  "h": {
+   "style": "BOT LLC V BRIAN WENDELMAN",
+   "filed": "06/17/2022",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "07/14/2022",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "AGNELLY, JESSICA"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH ST | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "WENDELMAN, BRIAN",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APT 1113 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2216-CV05079",
+  "h": {
+   "style": "BOT LLC V DAJA CANADA",
+   "filed": "03/04/2022",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "04/11/2022",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "AGNELLY, JESSICA"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "CANADA, DAJA",
+    "role": "Defendant",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV09359",
+  "h": {
+   "style": "BOT LLC V ALLEN DILLON ET AL",
+   "filed": "03/19/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "06/05/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "DILLON, ALLEN",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1401 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "PHAM, NAM",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1401 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2216-CV17891",
+  "h": {
+   "style": "BOT LLC V MARIA HUNDLEY",
+   "filed": "08/11/2022",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "09/29/2022",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "AGNELLY, JESSICA"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HUNDLEY, MARIA",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET, APT 514 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV05095",
+  "h": {
+   "style": "BOT LLC V KEVAUGHN EASON",
+   "filed": "02/13/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "03/25/2025",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "EASON, KEVAUGHN",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 710 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2116-CV24987",
+  "h": {
+   "style": "BOT LLC V DAMON SUTHERLAND ET AL",
+   "filed": "11/09/2021",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "12/09/2021",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SUTHERLAND, DAMON",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 612 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SUTHERLAND, PENNY",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 612 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2316-CV08498",
+  "h": {
+   "style": "BOT LLC V ASHLEY DUFFY ET AL",
+   "filed": "03/27/2023",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "04/11/2023",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WILLINGHAM, R. TRAVIS"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DUFFY, ASHLEY",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET, APT 715 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DUFFY, DONALD",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET, APT 715 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV05088",
+  "h": {
+   "style": "BOT LLC V BRODERICK B HAYES",
+   "filed": "02/13/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "03/31/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "HAYES, BRODERICK BATESSE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1105 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1816-CV32393",
+  "h": {
+   "style": "BOT, LLC V TRAVIS FREW",
+   "filed": "12/13/2018",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "01/11/2019",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STANDRIDGE, RICHARD T"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "FREW, TRAVIS",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 1101 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1516-CV21234",
+  "h": {
+   "style": "BOT, LLC V WENDELL D EDWARDS ET AL",
+   "filed": "10/07/2015",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "11/05/2015",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STANDRIDGE, RICHARD T"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EDWARDS, WENDELL D JR",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 613 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "STANDLEY, MARTHA",
+    "role": "Defendant",
+    "addr": "11571 WOODRAIL AVENUE | RICHMOND, MO 64085"
+   }
+  ]
+ },
+ {
+  "cn": "1516-CV05543",
+  "h": {
+   "style": "BOT, LLC V THEARTIS NEAL",
+   "filed": "03/13/2015",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "04/09/2015",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STANDRIDGE, RICHARD T"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "NEAL, THEARTIS",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET APT 507 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1816-CV29429",
+  "h": {
+   "style": "BOT, LLC V CECILE SIMMONS",
+   "filed": "11/08/2018",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "12/06/2018",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SIMMONS, CECILE",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 914 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2016-CV25193",
+  "h": {
+   "style": "BOT, LLC V DECOTAS POWELL ET AL",
+   "filed": "12/09/2020",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "03/04/2021",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "POWELL, DECOTAS",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 711 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "FLESHMAN, LINDA",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 711 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2316-CV27193",
+  "h": {
+   "style": "BOT, LLC V LOGAN HUNT",
+   "filed": "10/12/2023",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "11/30/2023",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WILLINGHAM, R. TRAVIS"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET, SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HUNT, LOGAN",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 811 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1716-CV18278",
+  "h": {
+   "style": "BOT, LLC V JOSH KELSO",
+   "filed": "08/02/2017",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "10/10/2017",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "RODECAP, JANETTE KAY"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "KELSO, JOSH",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET APT 716 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1416-CV20375",
+  "h": {
+   "style": "MADELINE MARTIN V BOT, LLC",
+   "filed": "08/26/2014",
+   "ctype": "AC Small Claims over $100",
+   "disp": "Dismissed by Parties",
+   "dispdate": "10/22/2014",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STANDRIDGE, RICHARD T"
+  },
+  "p": [
+   {
+    "name": "MARTIN, MADELINE",
+    "role": "Plaintiff Acting Pro Se",
+    "addr": "4455 MADISON AVE 214S | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "BOT, LLC",
+    "role": "Defendant",
+    "addr": "WS REGISTERED AGENT INC | 4510 BELLEVIEW AVE | STE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "2016-CV25192",
+  "h": {
+   "style": "BOT, LLC V JOHN HELMICK",
+   "filed": "12/09/2020",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "01/28/2021",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HELMICK, JOHN JR",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 412 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2316-CV27198",
+  "h": {
+   "style": "BOT, LLC V KELLYE FRANCIS",
+   "filed": "10/12/2023",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "10/25/2023",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WILLINGHAM, R. TRAVIS"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET, SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "FRANCIS, KELLYE",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 411 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1816-CV29426",
+  "h": {
+   "style": "BOT, LLC V JOHN RICKART",
+   "filed": "11/08/2018",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "12/06/2018",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "RICKART, JOHN",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 1105 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1916-CV24678",
+  "h": {
+   "style": "BOT, LLC V COURTNEY L MANSELL",
+   "filed": "09/11/2019",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "10/10/2019",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STANDRIDGE, RICHARD T"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "MANSELL, COURTNEY L",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 810 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1816-CV14825",
+  "h": {
+   "style": "BOT, LLC V MONET O JACK",
+   "filed": "06/11/2018",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "07/12/2018",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "JACK, MONET O",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET PT 401 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1916-CV22296",
+  "h": {
+   "style": "BOT, LLC V NATHANIEL STOCKDALE",
+   "filed": "08/13/2019",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "09/12/2019",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STANDRIDGE, RICHARD T"
+  },
+  "p": [
+   {
+    "name": "BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "127 W. 10TH STREET | SUITE 201 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "STOCKDALE, NATHANIEL",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 914 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV09345",
+  "h": {
+   "style": "EMBASSY PROPERTIES V KENNETH HARVEY",
+   "filed": "04/13/2007",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "05/17/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HARVEY, KENNETH",
+    "role": "Defendant",
+    "addr": "1004 BALTIMORE #1009 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2316-CV13839",
+  "h": {
+   "style": "EMBASSY PROPERTIES V CORY LAMPKIN ET AL",
+   "filed": "05/23/2023",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "08/03/2023",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Plaintiff",
+    "addr": "4006 CENTRAL ST | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "LAMPKIN, CORY",
+    "role": "Defendant",
+    "addr": "412 W 8TH ST APT 609 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "THOMAS, APRIL",
+    "role": "Defendant",
+    "addr": "412 W 8TH ST APT 609 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "16EX98-000342",
+  "h": {
+   "style": "MERCANTILE BANK V MARK ROBERTS",
+   "filed": "02/20/1998",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "MERCANTILE BANK",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "CV104-001759AC",
+  "h": {
+   "style": "RENT WAY, INC V TODD MCQUADE",
+   "filed": "08/06/2004",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "08/06/2004",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "RENT WAY, INC.",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "MCQUADE, TODD",
+    "role": "Defendant",
+    "addr": "610 W 46TH ST #307 | KANSAS CITY, MO 67105"
+   },
+   {
+    "name": "WESTMARK MANAGEMENT CO",
+    "role": "Garnishee",
+    "addr": "910 PENNSYL.VANIA | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": "410 WEST 8TH | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "RAPHAEL HOTEL",
+    "role": "Garnishee",
+    "addr": "325 WARD PARKWAY | KANSAS CITY, MO 64112"
+   }
+  ]
+ },
+ {
+  "cn": "16EX97-002014",
+  "h": {
+   "style": "MERCANTILE BANK OF ST.  V MARK ROBERTS",
+   "filed": "10/30/1997",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "MERCANTILE BANK OF ST. LOUIS",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "WD87210",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "16EX97-000641",
+  "h": {
+   "style": "VALERIE ROBERTS V MARK ROBERTS",
+   "filed": "04/10/1997",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "ROBERTS, VALERIE M",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK L",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "CV195-002655AC",
+  "h": {
+   "style": "MERCANTILE BANK V MARK ROBERTS",
+   "filed": "05/12/1999",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "05/12/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "MERCANTILE BANK",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK",
+    "role": "Defendant",
+    "addr": "4007 HWY 92 | SMITHVILLE, MO 64089"
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": "712 BROADWAY, STE 700 | KANSAS CITY, MO 64015"
+   }
+  ]
+ },
+ {
+  "cn": "16EX97-002078",
+  "h": {
+   "style": "VALERIE ROBERTS V MARK ROBERTS",
+   "filed": "11/04/1997",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "ROBERTS, VALERIE M",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK L",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "1116-CV14561",
+  "h": {
+   "style": "BRIAN LAORUANGROCH V JOHN BENNETT JR",
+   "filed": "05/27/2011",
+   "ctype": "CC Other Miscellaneous Actions",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "03/05/2012",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "POWELL, W BRENT"
+  },
+  "p": [
+   {
+    "name": "LAORUANGROCH, BRIAN",
+    "role": "Plaintiff Acting Pro Se",
+    "addr": "301 WESTPORT RD | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "STUART HALL LLC",
+    "role": "Defendant",
+    "addr": ""
+   },
+   {
+    "name": "BENNETT JR, JOHN",
+    "role": "Defendant",
+    "addr": "127 W 110 TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "STUART HALL LLC",
+    "role": "Doing Business As",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Doing Business As",
+    "addr": ""
+   },
+   {
+    "name": "KC LOFT CENTRAL",
+    "role": "Doing Business As",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV12446",
+  "h": {
+   "style": "WACHOVIA DEALER SERVICES V KELLY KUERTZEL",
+   "filed": "05/11/2007",
+   "ctype": "AC Breach of Contract",
+   "disp": "Default Judgment",
+   "dispdate": "06/13/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "WACHOVIA DEALER SERVICES INC",
+    "role": "Plaintiff",
+    "addr": "16355 LAGUNA CANYON ROAD | IRVINE, CA 92618"
+   },
+   {
+    "name": "KUERTZEL, KELLY",
+    "role": "Defendant",
+    "addr": "2912 SE 3RD ST | BLUE SPRINGS, MO 64014"
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "CV 197 2115 AC",
+  "h": {
+   "style": "BERLIN WHEELER INC V STEPHEN HARNISH",
+   "filed": "05/31/2000",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "05/31/2000",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "BERLIN WHEELER INCORPORATE",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "HARNISH, STEPHEN",
+    "role": "Defendant",
+    "addr": "1108 SOUTH PRAIRIE | LIBERTY, MO 00000"
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": "410 WEST 8TH | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "CV195-2655AC",
+  "h": {
+   "style": "MERCANTILE BANK OF ST.  V MARK ROBERTS",
+   "filed": "02/27/1998",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "02/27/1998",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": "712 BROADWAY, #700 | KANSAS CITY, MO "
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": "712 BROADWAY, #700 | KANSAS CITY, MO "
+   },
+   {
+    "name": "ROBERTS, MARK",
+    "role": "Defendant",
+    "addr": "4007 HWY 92 | SMITHVILLE, MO 64089"
+   },
+   {
+    "name": "MERCANTILE BANK OF ST. LOUIS",
+    "role": "Plaintiff",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "16EX98-000009",
+  "h": {
+   "style": "VALERIE ROBERTS V MARK ROBERTS",
+   "filed": "01/07/1998",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "ROBERTS, VALERIE M",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK L",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "16EX98-001194",
+  "h": {
+   "style": "MERCANTILE BANK V MARK ROBERTS",
+   "filed": "06/20/1998",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "MERCANTILE BANK",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "2316-CV13835",
+  "h": {
+   "style": "EMBASSY PROPERTIES V LOGAN HUNT",
+   "filed": "05/23/2023",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "07/14/2023",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Plaintiff",
+    "addr": "4006 CENTRAL ST | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "HUNT, LOGAN",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 811 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "16EX97-000877",
+  "h": {
+   "style": "VALERIE ROBERTS V MARK ROBERTS",
+   "filed": "05/21/1997",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "ROBERTS, VALERIE M",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK L",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "16EX97-001467",
+  "h": {
+   "style": "VALARIE ROBERTS V MARK ROBERTS",
+   "filed": "08/13/1997",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "ROBERTS, VALARIE M",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK L",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "16EX97-001069",
+  "h": {
+   "style": "MERCANTILE BANK OF ST L V MARK ROBERTS",
+   "filed": "06/16/1997",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "MERCANTILE BANK OF ST LOUIS",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "16EX97-000634",
+  "h": {
+   "style": "MERCANTILE BANK V MARK ROBERTS",
+   "filed": "04/07/1997",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "MERCANTILE BANK",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "ROBERTS, MARK",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "2316-CV19254",
+  "h": {
+   "style": "EMBASSY PROPERTIES AS AGENT FOR B V RAHIEM JOHNSON",
+   "filed": "07/21/2023",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "09/11/2023",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES AS AGENT FOR BOT LLC",
+    "role": "Plaintiff",
+    "addr": "4006 CENTRAL ST | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "JOHNSON, RAHIEM",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST | APT 1401 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV07267",
+  "h": {
+   "style": "EMBASSY PROPERTIES AS AGENT FOR T V MICAH WILLIAMS",
+   "filed": "03/13/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "05/16/2024",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE STREET | STE 100 | KANSAS CITY, MO 64109"
+   },
+   {
+    "name": "WILLIAMS, MICAH",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST | APT 710 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "22CY-CV01335",
+  "h": {
+   "style": "THEBOARDOFTRUSTEESOFNKCHOSPITAL V STEPHANIE A HASS",
+   "filed": "04/21/2022",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "04/20/2022",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "THE BOARD OF TRUSTEES OF NORTH KANSAS CITY HOSPITAL-NO ADD",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "HASS, STEPHANIE A",
+    "role": "Defendant",
+    "addr": "403 AMESBURY DR | SMITHVILLE, MO 64089"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": "SRV: WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "16CV93-19299",
+  "h": {
+   "style": "ALLRIGHT CARPARK, INC V MASTER MORTGAGE REALTY,",
+   "filed": "09/07/1993",
+   "ctype": "AC Breach of Contract",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "10/04/1993",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "SMITH, ROBERT G"
+  },
+  "p": [
+   {
+    "name": "ALLRIGHT CARPARK, INC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "MASTER MORTGAGE REALTY, INC",
+    "role": "Defendant",
+    "addr": "SRV:CHRISTINE L SCHLOMANN | 4740 GRAND AVE | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "SRV RA:CHRISTINE L | SCHLOMANN | 4740 GRAND AVE | KANSAS CITY, MO 64112"
+   }
+  ]
+ },
+ {
+  "cn": "16CV96-22917",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC V DAPHNE BAKER",
+   "filed": "09/25/1996",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Uncontested",
+   "dispdate": "11/05/1996",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "MCGRAW, PEGGY STEVENS"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Plaintiff",
+    "addr": "DBA KENSINGTON DUPLEXES | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "BAKER, DAPHNE",
+    "role": "Defendant",
+    "addr": "*PRIVATE PROCESS SERVER* | 1527 JACKSON | KANSAS CITY, MO 64127"
+   }
+  ]
+ },
+ {
+  "cn": "0716-MC00936",
+  "h": {
+   "style": "DIV EMP SECURITY V EMBASSY  PROPERTIES INC",
+   "filed": "03/15/2007",
+   "ctype": "CC Transcript Judgment",
+   "disp": "Other Final Disposition",
+   "dispdate": "03/15/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "DAUGHERTY, JAY A"
+  },
+  "p": [
+   {
+    "name": "DES-BPC",
+    "role": "Plaintiff",
+    "addr": "PO BOX 59 | JEFFERSON CITY, MO 65102"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "16CV93-26949",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC V BARBARA TOLON",
+   "filed": "12/03/1993",
+   "ctype": "AC Misc Associate Civil-Other",
+   "disp": "Uncontested",
+   "dispdate": "04/18/1994",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "TOLON, BARBARA",
+    "role": "Defendant",
+    "addr": "ADDRESS UNKNOWN | KANSAS CITY, MO 00000"
+   }
+  ]
+ },
+ {
+  "cn": "0516-CV11696",
+  "h": {
+   "style": "TED R STONE V EMBASSY PROPERTIES INC ET AL",
+   "filed": "05/02/2005",
+   "ctype": "CC Pers Injury-Other",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "02/27/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "CLARK, THOMAS C"
+  },
+  "p": [
+   {
+    "name": "STONE, TED R",
+    "role": "Plaintiff",
+    "addr": "1708 ROCKWATER LANE | KEARNEY, MO 64060"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "4510 BELLVIEW     STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "MASTER REALTY CORP",
+    "role": "Defendant",
+    "addr": "SRV :WS REGISTERED AGENT,  INC | 4510 BELLEVIEW, SUITE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "06CY-CV07137",
+  "h": {
+   "style": "ASSET ACCEPTANCE LLC V ERIC BURTON",
+   "filed": "12/07/2007",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "12/14/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "ASSET ACCEPTANCE LLC",
+    "role": "Plaintiff",
+    "addr": "xx | KANSAS CITY, MO 64106"
+   },
+   {
+    "name": "BURTON, ERIC",
+    "role": "Defendant",
+    "addr": "PO BOX 28821 | KANSAS CITY, MO 64188"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "7CV195001619",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "16CV97-02480",
+  "h": {
+   "style": "CAROL LOPEZ V RIVER MARKET VENTURE I ",
+   "filed": "02/06/1997",
+   "ctype": "CC Pers Injury-Other",
+   "disp": "Dismiss by Ct w/ Prejudice",
+   "dispdate": "07/13/1998",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "SHINN, DAVID W"
+  },
+  "p": [
+   {
+    "name": "LOPEZ, CAROL",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "RIVER MARKET VENTURE I LP DBA",
+    "role": "Defendant",
+    "addr": "RIVER MARKET LOFT | APARTMENTS SRV:MRS | SERIVCE CORP 605 W 47TH | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "SRV:MRS SERVICE CORP | 605 W 47TH ST STE 350 | KANSAS CITY, MO 64112"
+   }
+  ]
+ },
+ {
+  "cn": "07CY--CV02025",
+  "h": {
+   "style": "FORD MOTOR CREDIT CO V SANDRA K MALOTT",
+   "filed": "05/02/2009",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "05/02/2009",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "FORD MOTOR CREDIT COMPANY",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "DICK SMITH FORD INC.",
+    "role": "Assignee",
+    "addr": "9505 E 350 HWY | KANSAS CITY, MO 64133"
+   },
+   {
+    "name": "MALOTT, SANDRA K",
+    "role": "Defendant",
+    "addr": "28406 NE 174TH ST | LAWSON, MO 64062"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": "WS REGISTERED AGENT, INC | 4510 BELLVIEW SUITE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "16EX99-000162",
+  "h": {
+   "style": "FIRST NATION BK S.D. V STEVE HARNISH",
+   "filed": "01/28/1999",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "FIRST NATION BK S.D.",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "HARNISH, STEVE R",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "1116-CV05751",
+  "h": {
+   "style": "ATRIUMS AT SOHO WEST  V NEW HISTORIC SUITES P ET A",
+   "filed": "03/01/2011",
+   "ctype": "CC Contract-Other",
+   "disp": "Other Final Disposition",
+   "dispdate": "06/09/2011",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "MIDKIFF, SANDRA C."
+  },
+  "p": [
+   {
+    "name": "ATRIUMS AT SOHO WEST CONDOMINIUM ASSOCIATION",
+    "role": "Plaintiff",
+    "addr": "612 CENTRAL STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "NEW HISTORIC SUITES PARTNERS LP",
+    "role": "Defendant",
+    "addr": "SRV: WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "MASTER REALTY CORP",
+    "role": "Defendant",
+    "addr": "SRV: WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "SRV: WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "BENNETT, JOHN J",
+    "role": "Defendant",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOES 1-2",
+    "role": "Defendant",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "04CV223283",
+  "h": {
+   "style": "DLS KENSINGTON PRTNRS LP V TAMISHA BRIGGS",
+   "filed": "08/11/2004",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "08/18/2004",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BEAIRD, BOB"
+  },
+  "p": [
+   {
+    "name": "DLS KENSINGTON PARTNERS LP",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Doing Business As",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "BRIGGS, TAMISHA",
+    "role": "Defendant",
+    "addr": "1633 JACKSON | KANSAS CITY, MO 64127"
+   }
+  ]
+ },
+ {
+  "cn": "02CV206361",
+  "h": {
+   "style": "AMANDA D MYERS V EMBASSY PROPERTIES INC ETAL",
+   "filed": "03/05/2002",
+   "ctype": "AC Small Claims over $100",
+   "disp": "Tried by Court-Civil",
+   "dispdate": "04/10/2002",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "ROMANO, ANTHONY J"
+  },
+  "p": [
+   {
+    "name": "MYERS, AMANDA D",
+    "role": "Plaintiff Acting Pro Se",
+    "addr": "8300 E 111TH STREET | KANSAS CITY, MO 64134"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "WS REGISTERED AGENT, INC | 4510 BELLVIEW SUITE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "SUNSET SECURITY INC",
+    "role": "Defendant",
+    "addr": "R/A JOSEPH SPINELLO III | 5313 NW 86TH TERR | KANSAS CITY, MO 64154"
+   }
+  ]
+ },
+ {
+  "cn": "7CV196001393",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "01CV206925",
+  "h": {
+   "style": "EMBASSY PROP0ERTIES V MTGE MARKETING",
+   "filed": "03/21/2001",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "10/31/2001",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "TROUT, ROBERT L"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Plaintiff",
+    "addr": "40 PLAZA CENTER | INDEPENDENCE, MO 00000"
+   },
+   {
+    "name": "MORTGAGE MARKETING SERVICES",
+    "role": "Defendant",
+    "addr": "11004 E 40 HWY #102 | INDEPENDENCE, MO 64055"
+   }
+  ]
+ },
+ {
+  "cn": "16CV93-23607",
+  "h": {
+   "style": "ALLRIGHT CARPARK, INC. V MASTER MORTGAGE REALTY ",
+   "filed": "10/21/1993",
+   "ctype": "AC Breach of Contract",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "11/09/1994",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "KROHN, ANDREW A"
+  },
+  "p": [
+   {
+    "name": "ALLRIGHT CARPARK, INC.",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "MASTER MORTGAGE REALTY INC",
+    "role": "Defendant",
+    "addr": "SRV RA:CHRISTINE L | SCHLOMANN | 4740 GRAND AVE | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "SRV RA:CHRISTINE L | SCHLOMANN | 4740 GRAND AVE | KANSAS CITY, MO 64112"
+   }
+  ]
+ },
+ {
+  "cn": "1116-CV35120",
+  "h": {
+   "style": "LANCE HENDRICKSON V EMBASSY PROPERTIES INC ET AL",
+   "filed": "12/29/2011",
+   "ctype": "CC Other Tort",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "04/30/2014",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "MESSINA, EDITH L"
+  },
+  "p": [
+   {
+    "name": "HENDRICKSON, LANCE",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "C/O WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "MASTER REALTY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "C/O WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Defendant",
+    "addr": "C/O WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "ZIEGLER, BECKY",
+    "role": "Defendant",
+    "addr": "ORGANIZER OF LIBRARY LOFTS | WEST LLC | 2682 SW REGAL DRIVE | LEES SUMMIT, MO 64082"
+   },
+   {
+    "name": "SHIPP, CINDY",
+    "role": "Defendant",
+    "addr": "REALTOR | 7881 NW ROANRIDGE RD # J | KANSAS CITY, MO 64151"
+   },
+   {
+    "name": "BENNETT, JOHN J",
+    "role": "Defendant",
+    "addr": "MASTER REALTY PROPERTIES INC | 410 WEST 8TH STREET | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "TRESPASSER NAME UNKNOWN AN AGENT OF DEFENDANTS",
+    "role": "Defendant",
+    "addr": ""
+   },
+   {
+    "name": "DOES, JOHN",
+    "role": "Defendant",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "06CY-CV03582",
+  "h": {
+   "style": "THE NEW LIBERTY HOSPITAL V JUSTIN BARRETT",
+   "filed": "12/07/2007",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "12/14/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "THE NEW LIBERTY HOSPITAL",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "BARRETT, JUSTIN",
+    "role": "Defendant",
+    "addr": "11020 NORTHEAST 131ST | LIBERTY, MO 64068"
+   },
+   {
+    "name": "LINCOLN PROPERTIES LTD",
+    "role": "Garnishee",
+    "addr": "701 WESTPORT RD | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": "SRV: WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "16EX98-002021",
+  "h": {
+   "style": "FIRST NATIONAL BANK S.D V STEVE HARNISH",
+   "filed": "10/20/1998",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "FIRST NATIONAL BANK S.D.",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "HARNISH, STEVE R",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "31303AC7848",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "16EX98-001407",
+  "h": {
+   "style": "FIRST NATIONAL BANK S.D V STEVE HARNISH",
+   "filed": "07/22/1998",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "FIRST NATIONAL BANK S.D.",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "HARNISH, STEVE R",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "13AC-TJ02061",
+  "h": {
+   "style": "DIVISION OF EMPLOYMENT SECURITY  V  EDDIE WATTS",
+   "filed": "03/24/2021",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "03/22/2021",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "DEPARTMENT OF LABOR",
+    "role": "Plaintiff",
+    "addr": "1100 MAIN STE 720 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "WATTS, EDDIE",
+    "role": "Defendant",
+    "addr": "636 NW CANDLETREE DR | BLUE SPRINGS, MO 64015"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Garnishee",
+    "addr": "SRV: WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "04CV205338",
+  "h": {
+   "style": "MICHAEL L ROBERTSON V EMBASSY PROPERTIES INC",
+   "filed": "03/02/2004",
+   "ctype": "AC Small Claims over $100",
+   "disp": "Tried by Court-Civil",
+   "dispdate": "04/15/2004",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "ROBERTSON, MICHAEL L",
+    "role": "Plaintiff Acting Pro Se",
+    "addr": "200 MAIN ST  #107 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Defendant",
+    "addr": "410 W. 8TH ST | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "04CV220101",
+  "h": {
+   "style": "OLD TOWN PARTNERS II LP V DANIEL HERRERAS",
+   "filed": "07/14/2004",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "08/10/2004",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BEAIRD, BOB"
+  },
+  "p": [
+   {
+    "name": "OLD TOWN PARTNERS II LP",
+    "role": "Plaintiff",
+    "addr": "xx | KANSAS CITY, MO 64106"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC",
+    "role": "Doing Business As",
+    "addr": ""
+   },
+   {
+    "name": "HERRERAS, DANIEL",
+    "role": "Defendant",
+    "addr": "6 W 3RD ST #202 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0916-CV18856",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC V BANKCARD CENTRAL INC",
+   "filed": "06/17/2009",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/10/2009",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "SAUER, MARGARET L"
+  },
+  "p": [
+   {
+    "name": "RIVER MARKET VENTURE I L P",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC (SUCCESSOR IN INTREST)",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "BANKCARD CEMTRAL INC",
+    "role": "Defendant",
+    "addr": "SRV MNG OR PIC | 105 E. 5TH ST STE. 500-501 | KANSAS CITY, MO 64106"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV29624",
+  "h": {
+   "style": "JOHNNIE MORTON V EMBASSY PROPERTIES INC",
+   "filed": "10/10/2007",
+   "ctype": "CC Other Tort",
+   "disp": "Removed to Fed Court",
+   "dispdate": "11/16/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "O'MALLEY, JOHN R"
+  },
+  "p": [
+   {
+    "name": "MORTON, JOHNNIE",
+    "role": "Plaintiff",
+    "addr": "2606 NORTH 43RD | KANSAS CITY, KS 66104"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC - A CORPORATION",
+    "role": "Defendant",
+    "addr": "SRV RA: WS REGISTERED AGT INC | 4510 BELLEVIEW #300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "07CY-CV02025",
+  "h": {
+   "style": "FORD MOTOR CREDIT CO ET AL V GENE P MALOTT ET AL",
+   "filed": "07/10/2008",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "07/14/2008",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "FORD MOTOR CREDIT COMPANY",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "DICK SMITH FORD INC",
+    "role": "Assignee",
+    "addr": "R/A | 9237 WARD PARKWAY SUITE 240 | KANSAS CITY, MO 64114"
+   },
+   {
+    "name": "MALOTT, GENE P",
+    "role": "Defendant",
+    "addr": "28406 NE 174TH ST | LAWSON, MO 64062"
+   },
+   {
+    "name": "MALOTT, SANDRA K",
+    "role": "Defendant",
+    "addr": "28406 NE 174TH ST | LAWSON, MO 64062"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC - A CORPORATION",
+    "role": "Garnishee",
+    "addr": "SRV RA: WS REGISTERED AGT INC | 4510 BELLEVIEW #300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV23185",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC  V JOHN OLDHAM",
+   "filed": "08/16/2007",
+   "ctype": "CC Property Damage",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "12/22/2009",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "DEL MURO, JUSTINE E"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC D/B/A",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "OLDHAM, JOHN",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST #511 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LIBRARY LOFTS WEST L P",
+    "role": "Doing Business As",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "16CV97-28730",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC  V GEORGE PARKER",
+   "filed": "11/10/1997",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Uncontested",
+   "dispdate": "12/17/1997",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC DBA",
+    "role": "Plaintiff",
+    "addr": "KENSINGTON DUPLEXES | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "PARKER, GEORGE",
+    "role": "Defendant",
+    "addr": "*PRIVATE PROCESS SERVER* | 1631 JACKSON | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "16CV97-18839",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC  V MARIAN CRUMPTON",
+   "filed": "07/25/1997",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Uncontested",
+   "dispdate": "08/27/1997",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC DBA",
+    "role": "Plaintiff",
+    "addr": "KENSINGTON DUPLEXES | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "CRUMPTON, MARIAN",
+    "role": "Defendant",
+    "addr": "*PRIVATE PROCESS SERVER* | 1633 JACKSON | KANSAS CITY, MO 64127"
+   }
+  ]
+ },
+ {
+  "cn": "16CV96-29064",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC  V WENDELL CAPLES",
+   "filed": "11/27/1996",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "01/14/1997",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "MCGRAW, PEGGY STEVENS"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC DBA",
+    "role": "Plaintiff",
+    "addr": "KENSINGTON DUPLEXES | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "CAPLES, WENDELL",
+    "role": "Defendant",
+    "addr": "*PRIVATE PROCESS SERVER* | 1617 JACKSON | KANSAS CITY, MO 64127"
+   }
+  ]
+ },
+ {
+  "cn": "16CV96-29062",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC  V GEORGE PARKER",
+   "filed": "11/27/1996",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Uncontested",
+   "dispdate": "01/14/1997",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "MCGRAW, PEGGY STEVENS"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC DBA",
+    "role": "Plaintiff",
+    "addr": "KENSINGTON DUPLEXES | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "PARKER, GEORGE",
+    "role": "Defendant",
+    "addr": "*PRIVATE PROCESS SERVER* | 1631 JACKSON | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "16CV96-29063",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC  V MARIAN CRUMPTON",
+   "filed": "11/27/1996",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "01/14/1997",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "MCGRAW, PEGGY STEVENS"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC DBA",
+    "role": "Plaintiff",
+    "addr": "KENSINGTON DUPLEXES | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "CRUMPTON, MARIAN",
+    "role": "Defendant",
+    "addr": "*PRIVATE PROCESS SERVER* | 1633 JACKSON | KANSAS CITY, MO 64127"
+   }
+  ]
+ },
+ {
+  "cn": "00CV206442",
+  "h": {
+   "style": "EMBASSY PROPERTIES V FARON BRANDES",
+   "filed": "03/15/2000",
+   "ctype": "AC Breach of Contract",
+   "disp": "Default Judgment",
+   "dispdate": "04/25/2000",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC DBA RIVER MARKET APTS",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "BRANDES, FARON",
+    "role": "Defendant",
+    "addr": "722 WALNUT  APT 101 | KANSAS CITY, MO 64106"
+   }
+  ]
+ },
+ {
+  "cn": "16CV90-17147",
+  "h": {
+   "style": "GLYNN BROWN DESIGN, INC V ROGER BUFORD ET AL",
+   "filed": "06/25/1990",
+   "ctype": "AC Breach of Contract",
+   "disp": "Dismiss by Ct w/ Prejudice",
+   "dispdate": "07/30/1991",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROMANO, ANTHONY J"
+  },
+  "p": [
+   {
+    "name": "GLYNN BROWN DESIGN, INC.",
+    "role": "Plaintiff",
+    "addr": "A CORPORATION | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "BUFORD, ROGER E",
+    "role": "Defendant",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "BENNETT, JOHN J",
+    "role": "Defendant",
+    "addr": "10500 BARKLEY-STE 200 | OVERLAND PARK, KS 66212"
+   },
+   {
+    "name": "BOLT, BENJAMIN F",
+    "role": "Defendant",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC.",
+    "role": "Defendant",
+    "addr": "A CORPORATION | SRV ROGER E. BUFORD | 410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DESIGN ASSOCIATES LIMITED",
+    "role": "Defendant",
+    "addr": "PARTNERSHIP | SRV ROGER E. BUFORD | 410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1916-CV03477",
+  "h": {
+   "style": "SCOTT IRISH V SOHO CENTER, L.P. ET AL",
+   "filed": "02/06/2019",
+   "ctype": "AC Contract-Other",
+   "disp": "Dismissed by Parties",
+   "dispdate": "03/11/2019",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "IRISH, SCOTT",
+    "role": "Plaintiff",
+    "addr": "910 PENNSYLVANIA AVENUE | APT. 110 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SOHO CENTER, L.P.",
+    "role": "Defendant",
+    "addr": "RA:  WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC.",
+    "role": "Defendant",
+    "addr": "RA:  WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "KC LOFT CENTRAL",
+    "role": "Defendant",
+    "addr": "WS REGISTERED AGENT INC | 4510 BELLEVIEW STE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "16CV90-17148",
+  "h": {
+   "style": "TRIDEX CORPORATION V ROGER BUFORD ET AL",
+   "filed": "06/25/1990",
+   "ctype": "AC Breach of Contract",
+   "disp": "Tried by Court-Civil",
+   "dispdate": "12/11/1990",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "ROMANO, ANTHONY J"
+  },
+  "p": [
+   {
+    "name": "TRIDEX CORPORATION",
+    "role": "Plaintiff",
+    "addr": "A CORPORATION | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "BUFORD, ROGER E",
+    "role": "Defendant",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "BENNETT, JOHN J",
+    "role": "Defendant",
+    "addr": "10500 BARKLEY, STE 200 | OVERLAND PARK, KS 66212"
+   },
+   {
+    "name": "BOLT, BENJAMIN F",
+    "role": "Defendant",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EMBASSY PROPERTIES INC.",
+    "role": "Defendant",
+    "addr": "A CORPORATION | SRV ROGER E. BUFORD | 410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DESIGN ASSOCIATES LIMITED",
+    "role": "Defendant",
+    "addr": "PARTNERSHIP | SRV ROGER E. BUFORD | 410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "16CV97-00806",
+  "h": {
+   "style": "EMBASSY PROPERTIES INC. V DAVID ALFORD",
+   "filed": "01/06/1997",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Uncontested",
+   "dispdate": "02/19/1997",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES INC. DBA",
+    "role": "Plaintiff",
+    "addr": "APARTMENTS | SOHO V & VI LOFT | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "ALFORD, DAVID",
+    "role": "Defendant",
+    "addr": "*PRIVATE PROCESS SERVER* | 706 BROADWAY BLDG VI, APT | 205VI | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "7CV186000933",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "7TJ195006556",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "16CV96-16578",
+  "h": {
+   "style": "EMBASSY PROPERTIES NORT V SHEAR EXPRESSIONS INC",
+   "filed": "07/19/1996",
+   "ctype": "AC Breach of Contract",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "07/26/1996",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "SLAYTON, ALAN B"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES NORTH",
+    "role": "Plaintiff",
+    "addr": "L.P. BY & THROUGH AGENT | EMBASSY PROPERTIES INC, A | CORP | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "SHEAR EXPRESSIONS INC",
+    "role": "Defendant",
+    "addr": "PRES: MICHAEL SCHUVER | 7801 N STODDARD | KANSAS CITY, MO 64152"
+   },
+   {
+    "name": "SCHUVER, MICHAEL",
+    "role": "Defendant",
+    "addr": "7801 N STODDARD | KANSAS CITY, MO 64152"
+   },
+   {
+    "name": "PLATTNER, JANICE L",
+    "role": "Defendant",
+    "addr": "6634 RED OAK DR | SHAWNEE, KS 66217"
+   }
+  ]
+ },
+ {
+  "cn": "0692AC02117",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "0695AC00655",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "7CV189005592",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "7CV185001433",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "0689AC00500",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "16EX96-001986",
+  "h": {
+   "style": "EMBASSY PROPERTIES NORT V MORRIS HORNADAY",
+   "filed": "12/03/1996",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES NORTH L.P.",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "HORNADAY, MORRIS G",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "CRITTERS",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "7CV189000109",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "7CV188005762",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "00CV82682",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "0695AC02166",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "7CV185002147",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "7CV191005298",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "16CV91-23344",
+  "h": {
+   "style": "EMBASSY PROPERTIES NORT V FAST TRACK INC ET AL",
+   "filed": "09/06/1991",
+   "ctype": "AC Landlord Complaint",
+   "disp": "Dismiss by Ct w/ Prejudice",
+   "dispdate": "06/10/1992",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROMANO, ANTHONY J"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES NORTH LP",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "BENNETT, JOHN",
+    "role": "Plaintiff",
+    "addr": "G.P. | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "FAST TRACK INC",
+    "role": "Defendant",
+    "addr": "R/A:BARRY D MARTIN ESQ. | 201 N. CHERRY | OLATHE, KS 66061"
+   },
+   {
+    "name": "LANE, BERT",
+    "role": "Defendant",
+    "addr": "7121 NW BARRY RD | KANSAS CITY, MO 64152"
+   }
+  ]
+ },
+ {
+  "cn": "0690AC00197",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "16EX96-000386",
+  "h": {
+   "style": "EMBASSY PROPERTIES NORT V CRITTERS,INC.",
+   "filed": "03/04/1996",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "09/13/1999",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES NORTH, L.P",
+    "role": "Creditor",
+    "addr": ""
+   },
+   {
+    "name": "HORNADAY, DBA, MORRIS G",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "CRITTERS,INC.",
+    "role": "Debtor",
+    "addr": ""
+   },
+   {
+    "name": "UMB BANK",
+    "role": "Garnishee",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "069688TJ",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "0696AC01440",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "0697AC02313",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "0694CC01472",
+  "h": {
+   "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+  },
+  "p": [
+   {
+    "err": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON"
+   }
+  ]
+ },
+ {
+  "cn": "1416-CV00758",
+  "h": {
+   "style": "FETZ CLEANING AND RESTOR V LITITZ MUTUAL INSURANCE",
+   "filed": "01/10/2014",
+   "ctype": "CC Breach of Contract",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/24/2015",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "MIDKIFF, SANDRA C."
+  },
+  "p": [
+   {
+    "name": "FETZ CLEANING AND RESTORATION, LLC",
+    "role": "Plaintiff",
+    "addr": "13006 RAYTOWN ROAD | KANSAS CITY, MO 64149"
+   },
+   {
+    "name": "LITITZ MUTUAL INSURANCE COMPANY",
+    "role": "Defendant",
+    "addr": "C/O DIRECTOR OF INSURANCE | 301 W. HIGH STREET | ROOM 350 | JEFFERSON CITY, MO 65101"
+   },
+   {
+    "name": "EMBASSY PROPERTIES, INC",
+    "role": "Defendant",
+    "addr": "C/O WS REGISTERED AGENT, INC. | 4510 BELLEVIEW, STE 300 | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "GREAT AMERICAN INSURANCE COMPANY OF NEW YORK",
+    "role": "Defendant",
+    "addr": "C/O DIRECTOR OF INSURANCE | 301 W HIGH STREET, ROOM 350 | JEFFERSON CITY, MO 65101"
+   },
+   {
+    "name": "BOYER, CARRIE",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "THE MANHATTAN CONDOMINIUM ASSOCIATION",
+    "role": "Defendant",
+    "addr": "C/O REGISTERED AGENT LTD | EMBASSY PROPERTIES | 410 W 8TH ST | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV41127",
+  "h": {
+   "style": "EMBASSY PROPERTIES V DORIS EATMON ET AL",
+   "filed": "11/19/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Not Disposed",
+   "dispdate": null,
+   "disposed": false,
+   "dismissed": "F",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE STREET | SUITE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "EATMON, DORIS",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST | APT 702 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST | APT 702 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV40848",
+  "h": {
+   "style": "EMBASSY PROPERTIES, INC V JOSHUA HILL ET AL",
+   "filed": "11/17/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Not Disposed",
+   "dispdate": null,
+   "disposed": false,
+   "dismissed": "F",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "HILL, JOSHUA",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1114 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1114 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV39879",
+  "h": {
+   "style": "EMBASSY PROPERTIES, INC V LINDA HERNANDEZ BURY",
+   "filed": "11/10/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "11/12/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "BURY, LINDA HERNANDEZ",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1103 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV36879",
+  "h": {
+   "style": "EMBASSY PROPERTIES, INC V HELAINE BROWN",
+   "filed": "10/19/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Not Disposed",
+   "dispdate": null,
+   "disposed": false,
+   "dismissed": "F",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "BROWN, HELAINE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1115 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV36880",
+  "h": {
+   "style": "EMBASSY PROPERTIES, INC V ERIN STEUTERMANN",
+   "filed": "10/19/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "11/09/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "STEUTERMANN, ERIN",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1009 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "16CV92-18199",
+  "h": {
+   "style": "EMBASSY PROPERTIES, INC V ELLEN BRODERICK",
+   "filed": "08/05/1992",
+   "ctype": "AC Breach of Contract",
+   "disp": "Dismiss by Ct w/ Prejudice",
+   "dispdate": "10/19/1992",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "IANNONE, ROBERT A"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC.",
+    "role": "Plaintiff",
+    "addr": "A CORPORATION | DBA WELLINGTON CLUB APTS. | KANSAS CITY, MO 00000"
+   },
+   {
+    "name": "BRODERICK, ELLEN",
+    "role": "Defendant",
+    "addr": "SRV AT:KLSI | STE 460 | 3101 BROADWAY | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV26078",
+  "h": {
+   "style": "EMBASSY PROPERTIES, INC. AS  V THOMAS HOWELL ET AL",
+   "filed": "09/11/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "11/04/2024",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC. AS AGENT FOR THE OWNER NEW YORKER",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "HOWELL, THOMAS",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE APT 602 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HOWELL, BERNARD",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE APT 602 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE APT 602 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV29295",
+  "h": {
+   "style": "EMBASSY PROPERTIES, INC. AS AGENT FOR V CHRIS BIRD",
+   "filed": "09/10/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "10/16/2025",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "EMBASSY PROPERTIES, INC. AS AGENT FOR THE OWNER PREM K & VIJ",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "BIRD, CHRIS",
+    "role": "Defendant",
+    "addr": "600 ADMIRAL BLVD APT 1106 | KANSAS CITY, MO 64106"
+   }
+  ]
+ },
+ {
+  "cn": "20CY-CV09680",
+  "h": {
+   "style": "EASY CASH ASAP,LLC VS JAMIE SEIB",
+   "filed": "06/30/2021",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "02/10/2004",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "EASY CASH ASAP LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "SEIB, JAMIE",
+    "role": "Defendant",
+    "addr": "1006 S MCCOY ST | INDEPENDENCE, MO 64055"
+   },
+   {
+    "name": "EMBASSY PROPERTIES-4510 BELLEVIEW",
+    "role": "Garnishee",
+    "addr": "4510 BELLEVIEW  SUITE 300 | WS RA INC | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "CENTRAL BANK",
+    "role": "Garnishee",
+    "addr": "609 NE 291 HWY | LEES SUMMIT, MO 64086"
+   }
+  ]
+ },
+ {
+  "cn": "CV 197-2115 AC",
+  "h": {
+   "style": "BERLIN WHEELER INC V STEPHEN HARNISH",
+   "filed": "01/25/2000",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "01/25/2000",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "BERLIN WHEELER INC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "HARNISH, STEPHEN",
+    "role": "Defendant",
+    "addr": "1108 SOUTH PRAIRIE | LIBERTY, MO NA"
+   },
+   {
+    "name": "EMBASSY PROPERTIES-4510 BELLEVIEW",
+    "role": "Garnishee",
+    "addr": "4510 BELLEVIEW  SUITE 300 | WS RA INC | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "SARATOGA MANOR",
+    "role": "Garnishee",
+    "addr": "410 SUPERIOR | EXCELSIOR SPRINGS, MO 64024"
+   }
+  ]
+ },
+ {
+  "cn": "15CY-CV06555",
+  "h": {
+   "style": "TERESA THOMPSON V ANDREA KEEFER",
+   "filed": "04/10/2017",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "04/07/2017",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "THOMPSON, TERESA",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "KEEFER, ANDREA",
+    "role": "Defendant",
+    "addr": ""
+   },
+   {
+    "name": "KC LOFT CENTRAL",
+    "role": "Garnishee",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV14625",
+  "h": {
+   "style": "KC LOFT CENTRAL LLC V JENNIFER E PHILLIPS",
+   "filed": "05/09/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "06/06/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "PHILLIPS, JENNIFER ELAINE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 610 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV03654",
+  "h": {
+   "style": "KC LOFT CENTRAL LLC AS AG V JOSEPH PENDLETON ET AL",
+   "filed": "02/15/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "04/11/2024",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "4006 CENTRAL ST | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "PENDLETON, JOSEPH",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1009 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1009 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV29500",
+  "h": {
+   "style": "KC LOFT CENTRAL LLC AS AGENT FOR  V MELGENE MARTIN",
+   "filed": "09/11/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "10/31/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL LLC AS AGENT FOR THE OWNER BUTLER BROTHERS L",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "MARTIN, MELGENE",
+    "role": "Defendant",
+    "addr": "804 BROADWAY BLVD, UNIT 407 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV10227",
+  "h": {
+   "style": "KC LOFT CENTRAL LLC AS AGENT FO V ESTANISLAO PARDO",
+   "filed": "04/11/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "05/16/2024",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL LLC AS AGENT FOR THE OWNER NEW",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE STREET | STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "PARDO, ESTANISLAO",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE | UNIT 402 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV29995",
+  "h": {
+   "style": "KC LOFT CENTRAL LLC AS AGENT  V MICHAEL C SCHWARTZ",
+   "filed": "09/15/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "11/07/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL LLC AS AGENT FOR THE OWNER NEW ENGLAND LOFTS",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "SCHWARTZ, MICHAEL CRAIG",
+    "role": "Defendant",
+    "addr": "112 W 9TH ST APT 501 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV32844",
+  "h": {
+   "style": "KC LOFT CENTRAL LLC AS AGENT FOR T V ROBERT A DEAN",
+   "filed": "11/15/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "12/12/2024",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL LLC AS AGENT FOR THE OWNER NEW ENGLAND LOFTS",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "DEAN, ROBERT ALEXANDER",
+    "role": "Defendant",
+    "addr": "112 W 9TH ST, APT 402 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV28109",
+  "h": {
+   "style": "KC LOFT CENTRAL LLC AS AGENT FOR V CHAD MANSPEAKER",
+   "filed": "08/11/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/08/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL LLC AS AGENT FOR THE OWNER SOLO, LL",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "MANSPEAKER, CHAD",
+    "role": "Defendant",
+    "addr": "1600 GRAND BLVD | APT 202 | KANSAS CITY, MO 64108"
+   }
+  ]
+ },
+ {
+  "cn": "17CY-CV01867",
+  "h": {
+   "style": "BOARD OF TRUSTEES OF NKC HOSP V ANDREA M KEEFER",
+   "filed": "10/22/2017",
+   "ctype": "Foreign/Non-Case Document",
+   "disp": "Other Final Disposition",
+   "dispdate": "10/05/2017",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": null
+  },
+  "p": [
+   {
+    "name": "THE BOARD OF TRUSTEES OF NKC HOSPITAL",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "KEEFER, ANDREA M",
+    "role": "Defendant",
+    "addr": "1280 MISSOURI CT | APT 801 | LIBERTY, MO 64068"
+   },
+   {
+    "name": "KC LOFT CENTRAL LLC-4510",
+    "role": "Garnishee",
+    "addr": "C/O RA WS REG AGENT INC | 4510 BELLEVIEW SUITE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "2216-CV12714",
+  "h": {
+   "style": "EDIN MEHMEDOVIC V KC LOFT CENTRAL, LLC",
+   "filed": "06/08/2022",
+   "ctype": "AC Small Claims over $100",
+   "disp": "Dism Want of Pros w/o Prej CV",
+   "dispdate": "10/14/2022",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "RODECAP, JANETTE KAY"
+  },
+  "p": [
+   {
+    "name": "MEHMEDOVIC, EDIN",
+    "role": "Plaintiff Acting Pro Se",
+    "addr": "1010 E. 21ST AVE | KANSAS CITY, MO 64116"
+   },
+   {
+    "name": "KC LOFT CENTRAL, LLC",
+    "role": "Defendant",
+    "addr": "WS REGISTERED AGENT, INC | 4510 BELLEVIEW SUITE 300 | KANSAS CITY, MO 64111"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV07069",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC V THOMAS COBB",
+   "filed": "02/23/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "04/09/2026",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "COBB, THOMAS",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 608 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2316-CV30293",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGE V CYNTHIA LARSON ET AL",
+   "filed": "11/10/2023",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "12/04/2023",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR NEW YORKER LOFTS LLC",
+    "role": "Plaintiff",
+    "addr": "4006 CENTRAL ST. | KANSAS CITY, MO 64111"
+   },
+   {
+    "name": "LARSON, CYNTHIA",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE., APT. 602 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HOWELL, BERNARD",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE., APT. 602 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV18702",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGEN V PHILLIPPE L JOHNSON",
+   "filed": "06/12/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "08/01/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "JOHNSON, PHILLIPPE LAMAR",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1116 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV26051",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AG V MARQUIS C JONES ET AL",
+   "filed": "09/11/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "10/31/2024",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "JONES, MARQUIS C",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 401 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 401 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV09361",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FO V DAMETRA D BROWN",
+   "filed": "03/19/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "05/15/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "BROWN, DAMETRA DIANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1216 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV32840",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FO V PAVIELLE TUTTLE",
+   "filed": "11/15/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "01/18/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "TUTTLE, PAVIELLE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 507 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV11905",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS A V RAPHAEL A MORNES ET AL",
+   "filed": "04/11/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "07/11/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "MORNES, RAPHAEL AHMAD DANCY",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 513 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 513 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV32857",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGEN V PHILLIPPE L JOHNSON",
+   "filed": "11/15/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "01/18/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "JOHNSON, PHILLIPPE LAMAR",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1116 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV22928",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FO V K'NYA D FREEMAN",
+   "filed": "07/18/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "08/22/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "FREEMAN, K'NYA DENAE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 714 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV27868",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AG V EDWARD FITZGERALD POE",
+   "filed": "08/28/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "10/02/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "FITZGERALD POE, EDWARD",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1014 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV26045",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS  V BENJAMIN G MURPHY ET AL",
+   "filed": "09/11/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/23/2024",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "MURPHY, BENJAMIN GRANT",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1202 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 1202 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV15959",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT F V KEITH A TOWNSEND",
+   "filed": "05/20/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "06/13/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "TOWNSEND, KEITH AMEZ",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 903 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2416-CV26059",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC A V PHILLIPPE L JOHNSON ET AL",
+   "filed": "09/11/2024",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/18/2024",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "WEIR, MARY"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "JOHNSON, PHILLIPPE LAMAR",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT1116 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "DOE, JOHN/JANE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT1116 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV19064",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FOR V MELGENE MARTIN",
+   "filed": "06/13/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "08/04/2025",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "MARTIN, MELGENE",
+    "role": "Defendant",
+    "addr": "804 BROADWAY BLVD | UNIT 407 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV30180",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FO V JONATHAN L BOYD",
+   "filed": "09/17/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/22/2025",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANNDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "BOYD, JONATHAN LAMONT",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 410 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV06067",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FOR  V TERESA TABRON",
+   "filed": "02/17/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "03/06/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "TABRON, TERESA",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST APT 702 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV21302",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FOR V KELLYE FRANCIS",
+   "filed": "06/12/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "07/07/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "FRANCIS, KELLYE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 411 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV28047",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT  V THEODORE L WILSON",
+   "filed": "08/11/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "11/12/2026",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "WILSON, THEODORE LEE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 1201 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV28115",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FOR  V SHANNON SWEET",
+   "filed": "08/11/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "09/24/2026",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "SWEET, SHANNON",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 808 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV28114",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FOR V DA-AIRE CANADA",
+   "filed": "08/11/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "09/10/2026",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "CANADA, DA-AIRE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST | APT 701 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV28046",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT F V KELLYE D FRANCIS",
+   "filed": "08/11/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "10/15/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "FRANCIS, KELLYE DIONNE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 411 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2616-CV28049",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FOR  V TYECE N SMITH",
+   "filed": "08/11/2026",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/01/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "ROTHERMICH, ABBIE"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER BOT, LLC",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "SMITH, TYECE NICOLE",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST, APT 806 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV16008",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS A V ROBERT C COCHRAN ET AL",
+   "filed": "05/20/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "07/21/2025",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER NEW YORKER LOFTS",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "COCHRAN, ROBERT C",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE, UNIT 403 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "ALVARADO, ISRAEL",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE, UNIT 403 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "2516-CV27225",
+  "h": {
+   "style": "KC LOFT CENTRAL, LLC AS AGENT FOR  V THOMAS HOWELL",
+   "filed": "08/21/2025",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/ Prejudice",
+   "dispdate": "01/26/2026",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "BIRD-RILEY, KEA S"
+  },
+  "p": [
+   {
+    "name": "KC LOFT CENTRAL, LLC AS AGENT FOR THE OWNER NEW YORKER LOFTS",
+    "role": "Plaintiff",
+    "addr": "1903 WYANDOTTE ST STE 100 | KANSAS CITY, MO 64108"
+   },
+   {
+    "name": "HOWELL, THOMAS",
+    "role": "Defendant",
+    "addr": "1114 BALTIMORE AVE, UNIT 602 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1216-CV15053-01",
+  "h": {
+   "style": "LIBRARY LOFTS WEST L L C V JAMIE LENARD",
+   "filed": "08/17/2012",
+   "ctype": "CC Trial de Novo",
+   "disp": "Default Judgment",
+   "dispdate": "10/04/2012",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "POWELL, W BRENT"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST L L C",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LENARD, JAMIE",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET APT 309 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LENARD, JAMIE",
+    "role": "Defendant Acting Pro Se",
+    "addr": "127 W 10TH STREET APT 309 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1216-CV30011",
+  "h": {
+   "style": "LIBRARY LOFTS WEST L L C V TIFFANY PATRICK",
+   "filed": "11/13/2012",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "12/13/2012",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "VANDELOECHT, ANDREA RAVENS"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST L L C",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "PATRICK, TIFFANY",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET APT 508 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1016-CV34990",
+  "h": {
+   "style": "LIBRARY LOFTS WEST L L C V MARY CAMPER",
+   "filed": "11/18/2010",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "12/16/2010",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "HUDSON, STEVEN DANIEL"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST L L C",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "CAMPER, MARY",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET APT 312 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV11148",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC VS CHAD HUISMAN",
+   "filed": "04/24/2007",
+   "ctype": "AC Other Real Estate Actions",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "11/14/2008",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST L L C",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HUISMAN, CHAD",
+    "role": "Defendant",
+    "addr": "SERVE AT POE: METROPOLITAN | AMBULANCE SERVICES TRUST | 6750 EASTWOOD TRAFFICWAY | KANSAS CITY, MO 64129"
+   }
+  ]
+ },
+ {
+  "cn": "1216-CV21694",
+  "h": {
+   "style": "LIBRARY LOFTS WEST L L C V BARRY GALBRAITH",
+   "filed": "08/18/2012",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "09/20/2012",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "RAVENS, GARY E"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST L L C",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "GALBRAITH, BARRY",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET APT 1014 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "1216-CV15053",
+  "h": {
+   "style": "LIBRARY LOFTS WEST L L C V JAMIE LENARD",
+   "filed": "06/15/2012",
+   "ctype": "AC Rent and Possession",
+   "disp": "Tried by Court-Civil",
+   "dispdate": "08/09/2012",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "WILLIAMS, JAMES P"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST L L C",
+    "role": "Plaintiff",
+    "addr": "127 W 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LENARD, JAMIE",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET APT 309 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV24491",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V LAURA QUASEBARTH",
+   "filed": "09/12/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "09/28/2006",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "QUASEBARTH, LAURA",
+    "role": "Defendant",
+    "addr": "127 WEST 10TH STREET | APT 401 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV28797",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V SAMINA KHAN",
+   "filed": "10/21/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "12/19/2006",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "KHAN, SAMINA",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 516 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV05653",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC VS ALEX AMERSLAV",
+   "filed": "03/06/2007",
+   "ctype": "AC Other Real Estate Actions",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "11/14/2008",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "AMERSLAV, ALEX",
+    "role": "Defendant",
+    "addr": "SERVE AT: 1018 BROADWAY | APARTMENT 402 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV29684",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V JUSTIN MCCLAIN",
+   "filed": "10/28/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "11/22/2006",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "MCCLAIN, JUSTIN",
+    "role": "Defendant",
+    "addr": "327 NE LANDINGS DRIVE | LEES SUMMIT, MO 64064"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV23037",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V LINDSAY ROSE-BELLONE",
+   "filed": "08/25/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "02/16/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "ROSE-BELLONE, LINDSAY",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET | APT 301 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV11271",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V SHARILYNN LARSEN",
+   "filed": "05/02/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "02/16/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LARSEN, SHARILYNN",
+    "role": "Defendant",
+    "addr": "4400 BLUE PARKWAY | KANSAS CITY, MO 64130"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV09000",
+  "h": {
+   "style": "SOHO CENTER LP ET AL V DEBRA R HINSVARK ET AL",
+   "filed": "03/27/2006",
+   "ctype": "CC Tax Action Other",
+   "disp": "Dismiss by Ct w/ Prejudice",
+   "dispdate": "07/21/2009",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "YOUNGS, JAMES DALE"
+  },
+  "p": [
+   {
+    "name": "SOHO CENTER LP",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EBT LIMITED PARTNERSHIP",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LIBRARY LOFTS EAST LLC",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SOHO WEST APARTMENTS LP",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "MRP FREIGHTHOUSE LP",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SOLO LOFTS LP",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "STUART HALL RESIDENTIAL LP",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "R&S PARTNERS",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "CAMPBELL PAINT LP",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "CHESTNUT HILL LLC",
+    "role": "Plaintiff",
+    "addr": "800 W 47TH ST STE 201 | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "THE ROANOKE LLC",
+    "role": "Plaintiff",
+    "addr": "800 W 47TH ST STE 201 | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "HINSVARK, DEBRA R",
+    "role": "Defendant",
+    "addr": "SRV:  CITY CLERK CITY HALL | 414 E 12TH ST 25TH FL | KANSAS CITY, MO 64106"
+   },
+   {
+    "name": "CITY OF KANSAS CITY MO",
+    "role": "Defendant",
+    "addr": "SRV: G BEAUFORT CITY ATTY | 414 E 12TH ST 28TH FL | KANSAS CITY, MO 64106"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV35075",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC VS HENRY MAYERS",
+   "filed": "12/15/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "07/06/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "MAYERS, HENRY",
+    "role": "Defendant",
+    "addr": "15 W 10TH STREET | APARTMENT 204 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV24494",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V CHRISTOPHER PEACOCK",
+   "filed": "09/12/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "10/04/2006",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "PEACOCK, CHRISTOPHER",
+    "role": "Defendant",
+    "addr": "917 WYANDOTTE | APT 203 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV02495",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC VS DEMARCO CAMPBELL",
+   "filed": "01/25/2007",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "07/06/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "CAMPBELL, DEMARCO",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET | APARTMENT 1408 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV16664",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V EDWARD JACKSON",
+   "filed": "06/21/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "09/06/2006",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "JACKSON, EDWARD",
+    "role": "Defendant",
+    "addr": "15 W 10TH STREET | APARTMENT #203 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0816-CV19063",
+  "h": {
+   "style": "LIBRARY LOFTS WEST V ERIC HESS",
+   "filed": "06/18/2008",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "07/25/2008",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "HESS, ERIC",
+    "role": "Defendant",
+    "addr": "127 W 10TH   APT 814 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV26047",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V KRISTEN STANKIEWICZ",
+   "filed": "09/23/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "10/03/2006",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "STANKIEWICZ, KRISTEN",
+    "role": "Defendant",
+    "addr": "15 W. 10TH STREET | APARTMENT 1004 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV35063",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC VS BILL JOHNSON",
+   "filed": "12/18/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "01/05/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "JOHNSON, BILL",
+    "role": "Defendant",
+    "addr": "823 WALNUT | APARTMENT 804 | KANSAS CITY, MO 64106"
+   }
+  ]
+ },
+ {
+  "cn": "0716-CV07292",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC VS CHAD HUISMAN",
+   "filed": "03/22/2007",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "04/19/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HUISMAN, CHAD",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET | APARTMENT 702 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV17907",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V KRISTEN STANKIEWICZ",
+   "filed": "07/15/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "08/03/2006",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "STANKIEWICZ, KRISTEN",
+    "role": "Defendant",
+    "addr": "15 W 10TH STREET | APARTMENT 1004 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0516-CV07878",
+  "h": {
+   "style": "MASTER REALTY CORP ET AL V WANDA GUNTER ET AL",
+   "filed": "03/17/2005",
+   "ctype": "CC Tax Action Other",
+   "disp": "Dismiss by Ct w/ Prejudice",
+   "dispdate": "07/21/2009",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "YOUNGS, JAMES DALE"
+  },
+  "p": [
+   {
+    "name": "MASTER REALTY CORP",
+    "role": "Plaintiff",
+    "addr": " 410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SOHO CENTER L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "EBT LIMITED PARTNERSHIP",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LIBRARY LOFTS EAST LLC",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SOHO WEST APARTMENTS L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "MRP FREIGHTHOUSE L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "SOLO LOFTS L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "STUART HALL L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "B&F PROPERTIES L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "NEW HISTORIC SUITES PARTNES L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "R&S PARTNERS",
+    "role": "Plaintiff",
+    "addr": "410 W 8TH ST | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "CAMPBELL PAINT L P",
+    "role": "Plaintiff",
+    "addr": "410 WEST 8TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "CHAPEL HILL LLC",
+    "role": "Plaintiff",
+    "addr": "800 W 47TH STREET | SUITE 201 | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "4102 CLARK LLC",
+    "role": "Plaintiff",
+    "addr": "800 W 47TH STREET | SUITE 201 | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "CHESTNUT HILL LLC",
+    "role": "Plaintiff",
+    "addr": "800 W 47TH STREET | SUITE 201 | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "ROANOKE LLC",
+    "role": "Plaintiff",
+    "addr": "800 W 47TH STREET | SUITE 201 | KANSAS CITY, MO 64112"
+   },
+   {
+    "name": "GUNTER, WANDA",
+    "role": "Defendant",
+    "addr": "SERVE: CITY CLERK | 25TH FLOOR CITY HALL | 414 EAST 12TH STREET | KANSAS CITY, MO 64106"
+   },
+   {
+    "name": "CITY OF KANSAS CITY",
+    "role": "Defendant",
+    "addr": "SERVE: GALEN BEAUFORT ESQ | 28TH FLOOR CITY HALL | 414 EAST 12TH STREET | KANSAS CITY, MO 64106"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV35107",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC VS CEE JAY MOULDER ET AL",
+   "filed": "12/18/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "01/18/2007",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "MOULDER, CEE JAY",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET | APARTMENT 314 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "WOODSIDE, SHANNON",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET | APARTMENT 314 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV24484",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V BILL JOHNSON",
+   "filed": "09/12/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "10/03/2006",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "JOHNSON, BILL",
+    "role": "Defendant",
+    "addr": "823 WALNUT | APT 804 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV28794",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V LAURA QUASEBARTH",
+   "filed": "10/21/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "07/06/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "QUASEBARTH, LAURA",
+    "role": "Defendant",
+    "addr": "127 W. 10TH STREET | APARTMENT 401 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV24488",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V VIRGINIA HANSEN ET AL",
+   "filed": "09/12/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismissed by Parties",
+   "dispdate": "10/02/2006",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "HANSEN, VIRGINIA",
+    "role": "Defendant",
+    "addr": "920 BROADWAY | APT 101 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "VALERIO, OLIVIA",
+    "role": "Defendant",
+    "addr": "920 BROADWAY | APT 101 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV17912",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V BRADLEY GILMORE",
+   "filed": "07/15/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "02/16/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "GILMORE, BRADLEY",
+    "role": "Defendant",
+    "addr": "127 W 10TH STREET | APARTMENT 810 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV26692",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LLC V DERRICK BARNER",
+   "filed": "09/29/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Dismiss by Ct w/o Prejudice",
+   "dispdate": "07/06/2007",
+   "disposed": true,
+   "dismissed": "T",
+   "judge": "STITT, CHARLES L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "BARNER, DERRICK",
+    "role": "Defendant",
+    "addr": "SRV AT POE: AARON'S SALES AND | LEASING | 5830 TROOST | KANSAS CITY, MO 64110"
+   }
+  ]
+ },
+ {
+  "cn": "0616-CV11268",
+  "h": {
+   "style": "LIBRARY LOFTS V ROBERT MATTHEW KIRKLAND ET AL",
+   "filed": "05/02/2006",
+   "ctype": "AC Rent and Possession",
+   "disp": "Consent Judgment",
+   "dispdate": "05/24/2006",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "GILLIS, GREGORY B."
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LLC",
+    "role": "Plaintiff",
+    "addr": "127 WEST 10TH STREET | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "KIRKLAND, ROBERT MATTHEW",
+    "role": "Defendant",
+    "addr": "127 WEST 10TH STREET, APT 303 | KANSAS CITY, MO 64105"
+   },
+   {
+    "name": "KIRKLAND, RAYMOND",
+    "role": "Defendant",
+    "addr": "127 WEST 10TH STREET, APT 303 | KANSAS CITY, MO 64105"
+   }
+  ]
+ },
+ {
+  "cn": "0516-CV23820",
+  "h": {
+   "style": "LIBRARY LOFTS WEST LP V NORMAN K WEDDLE",
+   "filed": "08/26/2005",
+   "ctype": "AC Rent and Possession",
+   "disp": "Default Judgment",
+   "dispdate": "10/18/2005",
+   "disposed": true,
+   "dismissed": "F",
+   "judge": "SAUER, MARGARET L"
+  },
+  "p": [
+   {
+    "name": "LIBRARY LOFTS WEST LP",
+    "role": "Plaintiff",
+    "addr": ""
+   },
+   {
+    "name": "WEDDLE, NORMAN K",
+    "role": "Defendant",
+    "addr": "127 W 10TH ST #505 | KANSAS CITY, MO 64105"
+   }
+  ]
+ }
+]
